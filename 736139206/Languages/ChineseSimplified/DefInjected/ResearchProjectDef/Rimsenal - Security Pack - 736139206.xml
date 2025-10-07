@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ShardSentryTech.label>破片哨戒炮</ShardSentryTech.label>
+  <ShardSentryTech.description>制造妍华精密破片哨戒炮所需的基础技术。</ShardSentryTech.description>
+  <MicrowaveTurretTech.label>微波哨戒炮</MicrowaveTurretTech.label>
+  <MicrowaveTurretTech.description>制造妍华精密微波哨戒炮所需的基础技术。</MicrowaveTurretTech.description>
+  <SiegeEmplacementTech.label>约顿装甲炮塔</SiegeEmplacementTech.label>
+  <SiegeEmplacementTech.description>建造约顿星际重装甲炮塔所需的基础技术。</SiegeEmplacementTech.description>
+  <DefenceEmplacementTech.label>灰谷防御阵地</DefenceEmplacementTech.label>
+  <DefenceEmplacementTech.description>建造灰谷防卫模块化防御阵地所需的基础技术。</DefenceEmplacementTech.description>
+  <Smartminetech.label>智能地雷</Smartminetech.label>
+  <Smartminetech.description>制造智能地雷所需的基础技术。</Smartminetech.description>
+</LanguageData>

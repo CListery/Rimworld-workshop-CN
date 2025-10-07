@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Bion_Base.label>生化人</Bion_Base.label>
+  <Bion_Base.description>经过前额叶切除、洗脑和基因改造程序的联邦生化人，是批量培育的战斗用异种人类。这些为战争而生的存在已难以被称为真正的人类。</Bion_Base.description>
+  <Bion_Base.tools.left_fist.label>左手</Bion_Base.tools.left_fist.label>
+  <Bion_Base.tools.right_fist.label>右手</Bion_Base.tools.right_fist.label>
+  <Bion_Base.tools.head.label>头槌</Bion_Base.tools.head.label>
+  <!-- No Leather: Butcher Products -->
+  <Bion_Base.race.meatLabel>合成肉</Bion_Base.race.meatLabel>
+  <Meat_Bion_Base.label>合成肉</Meat_Bion_Base.label>
+  <Meat_Bion_Base.description>合成肉</Meat_Bion_Base.description>
+  <Corpse_Bion_Base.label>生化人尸体</Corpse_Bion_Base.label>
+  <Corpse_Bion_Base.description>生化人尸体</Corpse_Bion_Base.description>
+
+  <Bion_Hulk.label>生化巨怪</Bion_Hulk.label>
+  <Bion_Hulk.description>觉得维和者已经是异种人类滥用的极限了？看看这些家伙再说吧。"复仇者"型号生化人是联邦顶级生物工程师呕心沥血之作，专为联邦维和部队最精锐的"维和巨兽"分队量身定制。</Bion_Hulk.description>
+  <Bion_Hulk.tools.left_fist.label>左手</Bion_Hulk.tools.left_fist.label>
+  <Bion_Hulk.tools.right_fist.label>右手</Bion_Hulk.tools.right_fist.label>
+  <Bion_Hulk.tools.head.label>头槌</Bion_Hulk.tools.head.label>
+
+  <!-- No Leather: Butcher Products -->
+  <!-- Use Meat From: Bion_Base -->
+  <Corpse_Bion_Hulk.label>生化人尸体</Corpse_Bion_Hulk.label>
+  <Corpse_Bion_Hulk.description>生化人尸体</Corpse_Bion_Hulk.description>
+
+  <Bion_Stalker.label>生化潜行者</Bion_Stalker.label>
+  <Bion_Stalker.description>"潜行者"型号生化人是专为渗透侦察任务设计的异种人类。这些隐秘敏捷的生化潜行者绝非易与之辈——它们才是真正的猎手。</Bion_Stalker.description>
+  <Bion_Stalker.tools.left_fist.label>左手</Bion_Stalker.tools.left_fist.label>
+  <Bion_Stalker.tools.right_fist.label>右手</Bion_Stalker.tools.right_fist.label>
+  <Bion_Stalker.tools.head.label>头槌</Bion_Stalker.tools.head.label>
+  <!-- No Leather: Butcher Products -->
+  <!-- Use Meat From: Bion_Base -->
+  <Corpse_Bion_Stalker.label>生化人尸体</Corpse_Bion_Stalker.label>
+  <Corpse_Bion_Stalker.description>生化人尸体</Corpse_Bion_Stalker.description>
+
+  <Mech_Federator.label>联邦战士</Mech_Federator.label>
+  <Mech_Federator.description>M3A5"联邦战士"主力战斗机甲服是阿姆斯戴纳米克斯制造的尖端战斗动力装甲。专为正面突破敌军防线设计的联邦战士，其威力足以与坦克相媲美。</Mech_Federator.description>
+  <Mech_Federator.tools.left_fist.label>左手</Mech_Federator.tools.left_fist.label>
+  <Mech_Federator.tools.right_fist.label>右手</Mech_Federator.tools.right_fist.label>
+  <Mech_Federator.tools.head.label>头槌</Mech_Federator.tools.head.label>
+  <!-- No Leather: Butcher Products -->
+  <!-- Use Meat From: Bion_Base -->
+  <Corpse_Mech_Federator.label>联邦战士残骸</Corpse_Mech_Federator.label>
+  <Corpse_Mech_Federator.description>联邦战士残骸</Corpse_Mech_Federator.description>
+
+  <Mech_Seeker.label>追踪者</Mech_Seeker.label>
+  <Mech_Seeker.description>联邦制造的小型高速非武装侦察生物无人机。因生物动力炉不稳定，被摧毁时常会发生爆炸。</Mech_Seeker.description>
+  <Mech_Seeker.tools.head.label>头槌</Mech_Seeker.tools.head.label>
+  <!-- No Leather: Butcher Products -->
+  <!-- Use Meat From: Bion_Base -->
+  <Corpse_Mech_Seeker.label>追踪者残骸</Corpse_Mech_Seeker.label>
+  <Corpse_Mech_Seeker.description>追踪者残骸</Corpse_Mech_Seeker.description>
+
+
+</LanguageData>

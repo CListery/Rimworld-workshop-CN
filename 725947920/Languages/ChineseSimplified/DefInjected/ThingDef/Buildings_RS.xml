@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <GDTable.label>装备组装设施</GDTable.label>
+  <GDTable.description>用于组装和拆解灰谷装备的专用工作台。</GDTable.description>
+  
+  <YPTable.label>晶体结构铸造厂</YPTable.label>
+  <YPTable.description>用于组装妍华精密装备的专用设施。</YPTable.description>
+  
+  <JITable.label>磁锻工坊</JITable.label>
+  <JITable.description>用于组装约顿星际装备的专用设施。</JITable.description>
+  
+  <TETable.label>动能场操控仪</TETable.label>
+  <TETable.description>用于组装提西福涅企业装备的精密设备。</TETable.description>
+
+</LanguageData>

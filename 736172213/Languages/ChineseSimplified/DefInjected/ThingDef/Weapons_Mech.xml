@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+    <Bullet_PlasmaBombard.label>等离子球体</Bullet_PlasmaBombard.label>
+    <AD_PlasmaBombard.label>等离子轨道炮</AD_PlasmaBombard.label>
+    <AD_PlasmaBombard.description>阿姆斯戴纳米克斯 M414"铲平者"等离子轨道炮
+
+      "有时，整条街道都需要被抹平"
+      
+      铲平者是对古代突击炮的现代复刻，其区别在于它发射的是缓慢飞行的超高温金属等离子体而非高爆弹。这款为能量武器时代的攻城战打造的武器，将过时的蛮力与联邦式超高温等离子体融为一体。它瞄准慢、装填慢、弹道也慢。但一旦开火，四周将归于寂静，建筑将化为乌有——连同那些在等离子体弹道上逗留的蠢货。
+      
+      它既不精准，也不优雅。但"铲平者"之名，绝非虚设。</AD_PlasmaBombard.description>
+    <AD_PlasmaBombard.verbs.Verb_Shoot.label>等离子轨道炮</AD_PlasmaBombard.verbs.Verb_Shoot.label>
+    <Bullet_CrucibleCannon.label>熔炉弹</Bullet_CrucibleCannon.label>
+    <AD_CrucibleCannon.label>熔炉速射炮</AD_CrucibleCannon.label>
+    <AD_CrucibleCannon.description>阿姆斯戴纳米克斯 M88"寂灭者"大型速射熔炉炮
+
+      "有时，一击并不足够"
+      
+      专为重装备设计的寂灭者，是一款持续倾泻高能聚焦能量弩矢的大型速射熔炉炮。它喧嚣、刺目，且威力骇人，旨在让你目睹敌人如蜡般逐发熔毁。</AD_CrucibleCannon.description>
+    <AD_CrucibleCannon.verbs.Verb_Shoot.label>熔炉速射炮</AD_CrucibleCannon.verbs.Verb_Shoot.label>
+    
+</LanguageData>

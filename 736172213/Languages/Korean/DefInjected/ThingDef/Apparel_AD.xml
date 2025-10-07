@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <FedSuit.label>연방 점프슈트</FedSuit.label>
+  <FedSuit.description>푀륨이 함유된 합성 섬유로 제작한 연방 군인들의 제복입니다.</FedSuit.description>
+
+  <Apparel_Judicator.label>폭동진압복</Apparel_Judicator.label>
+  <Apparel_Judicator.description>암즈 다이내믹스가 연방의 인간 지휘관들을 위해 제작한 "주디케이터" 폭동진압복입니다. 사람들의 따가운 눈총만 견딜 수 있다면 정말 훌륭한 개인방호구입니다.</Apparel_Judicator.description>
+
+  <Apparel_JudicatorH.label>폭동진압 헬멧</Apparel_JudicatorH.label>
+  <Apparel_JudicatorH.description>연방 평화유지군 지휘관용 헬멧입니다. 튼튼하지만 쓰고 다니면 다른 사람들 눈엣 가시가 될겁니다. 다 연방의 위명 덕분이죠.</Apparel_JudicatorH.description>
+
+  <Apparel_MarksmanGear.label>저격복</Apparel_MarksmanGear.label>
+  <Apparel_MarksmanGear.description>암즈 다이내믹스 "컨데머" 저격복입니다. 관절 안정 장치로 확고한 조준을 보장합니다. 연방 피스브링어 암살 전단의 표준 장비입니다.</Apparel_MarksmanGear.description>
+
+  <Apparel_MarksmanGearH.label>저격 헬멧</Apparel_MarksmanGearH.label>
+  <Apparel_MarksmanGearH.description>'컨데머' 저격복 헬멧입니다. 내장된 조준 보조 시스템이 정밀한 사격을 보장합니다.</Apparel_MarksmanGearH.description>
+
+  <Apparel_UGCuirass.label>통합수호대 흉갑</Apparel_UGCuirass.label>
+  <Apparel_UGCuirass.description>연방 통합수호대의 튼튼한 제식 방호구입니다.</Apparel_UGCuirass.description>
+
+  <Apparel_UGHelmet.label>통합수호대 헬멧</Apparel_UGHelmet.label>
+  <Apparel_UGHelmet.description>연방 통합수호대의 튼튼한 헬멧입니다.</Apparel_UGHelmet.description>
+
+  <Apparel_UGCloak.label>통합수호대 망토</Apparel_UGCloak.label>
+  <Apparel_UGCloak.description>연방 통합 수호대의 제식 망토입니다. 실용적인 복장이라기보다 예복에 가깝습니다.</Apparel_UGCloak.description>
+
+
+</LanguageData>

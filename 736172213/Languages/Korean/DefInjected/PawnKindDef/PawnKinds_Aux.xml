@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <FPCAuxiliary.label>연방 보조병</FPCAuxiliary.label>
+  <FPCAuxiliary.labelPlural>연방 보조병들</FPCAuxiliary.labelPlural>
+
+  <FPCBomber.label>연방 자폭병</FPCBomber.label>
+  <FPCBomber.labelPlural>연방 자폭병들</FPCBomber.labelPlural>
+
+  <FPCCommander.label>연방 지휘관</FPCCommander.label>
+  <FPCCommander.labelPlural>연방 지휘관들</FPCCommander.labelPlural>
+
+  <FPCAssassin.label>연방 암살자</FPCAssassin.label>
+  <FPCAssassin.labelPlural>연방 암살자들</FPCAssassin.labelPlural>
+
+  <FPCUnityGuard.label>통합수호대</FPCUnityGuard.label>
+  <FPCUnityGuard.labelPlural>통합수호대들</FPCUnityGuard.labelPlural>
+
+
+</LanguageData>

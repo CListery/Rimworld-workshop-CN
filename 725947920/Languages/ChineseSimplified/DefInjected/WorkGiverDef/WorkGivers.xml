@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DoBillsGDTable.label>制造</DoBillsGDTable.label>
+  <DoBillsGDTable.verb>制造</DoBillsGDTable.verb>
+  <DoBillsGDTable.gerund>制造</DoBillsGDTable.gerund>
+
+  <DoBillsYPTable.label>制造</DoBillsYPTable.label>
+  <DoBillsYPTable.verb>制造</DoBillsYPTable.verb>
+  <DoBillsYPTable.gerund>制造</DoBillsYPTable.gerund>
+
+  <DoBillsJITable.label>制造</DoBillsJITable.label>
+  <DoBillsJITable.verb>制造</DoBillsJITable.verb>
+  <DoBillsJITable.gerund>制造</DoBillsJITable.gerund>
+
+  <DoBillsTETable.label>制造</DoBillsTETable.label>
+  <DoBillsTETable.verb>制造</DoBillsTETable.verb>
+  <DoBillsTETable.gerund>制造</DoBillsTETable.gerund>
+
+</LanguageData>

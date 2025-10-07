@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<ResearchProject_RTMagneticShield.label>太阳耀斑防护</ResearchProject_RTMagneticShield.label>
+	<ResearchProject_RTMagneticShield.description>允许建造磁力护盾，保护整个殖民地的电子设备免受太阳耀斑影响。
+
+待机时，护盾仅需少量电力维持其探测电路，随时准备在太阳耀斑发生时启动。一旦激活，护盾将消耗高达25千瓦的电力以形成局部磁层，中和太阳耀斑对殖民地电子设备的影响。此防护的有效范围足以覆盖整个殖民地及周边区域。
+
+即使经过护盾削弱，耀斑引起的过量电磁波动仍会使通讯台等精密设备暂时失效。</ResearchProject_RTMagneticShield.description>
+	
+</LanguageData>

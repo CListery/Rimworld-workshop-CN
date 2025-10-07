@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Bullet_Hrunting.label>熔融金属弹</Bullet_Hrunting.label>
+
+  <JI_Hrunting.label>熔解步枪</JI_Hrunting.label>
+  <JI_Hrunting.description>兼具强大威力和顶级穿甲能力的大型战斗步枪。精度较差且射速缓慢。会降低使用者的移动速度。
+  
+  约顿星际JG-1421"赫伦汀"超密度液化金属步枪。
+  
+  "赫伦汀"熔解步枪，约顿星际产品。该武器发射熔融金属而非传统子弹。赫伦汀的设计者完全忽略了人机工程学等细节，只专注于纯粹的火力。</JI_Hrunting.description>
+  
+  <Bullet_Trollsverd.label>熔融金属弹</Bullet_Trollsverd.label>
+  
+  <JI_Trollsverd.label>熔解手枪</JI_Trollsverd.label>
+  <JI_Trollsverd.description>兼具火力和穿甲能力的大型手枪。
+  
+  约顿星际JP-1844"特罗尔斯韦德"超密度液化金属手枪。
+  
+  发射熔融合金块的特罗尔斯韦德，只需一发就能解决边疆地区的大多数争端。</JI_Trollsverd.description>
+  
+  <Bullet_Fafnir.label>熔融金属弹</Bullet_Fafnir.label>
+  
+  <JI_Fafnir.label>攻城霰弹枪</JI_Fafnir.label>
+  <JI_Fafnir.description>穿甲能力卓越的大型霰弹枪。如需近距离解决重装甲目标，这是最佳选择。
+  
+  约顿星际JH-918"法夫尼尔"超密度液化金属单发枪。
+  
+  由高射炮炮管切割制成的超大型霰弹枪，专为在城市环境中对抗机械体而设计。若人类被击中，瞬间就会变成猩红的肉酱。</JI_Fafnir.description>
+  
+  <Bullet_Gramr.label>熔融金属弹</Bullet_Gramr.label>
+  
+  <JI_Gramr.label>反机械体步枪</JI_Gramr.label>
+  <JI_Gramr.description>超重型大口径狙击步枪。骇人火力与超长射程结合，可在安全距离外解决目标。但恐怖的射速与惊人的重量意味着最好别想打了就跑。
+  
+  约顿星际JG-330"格拉默"反机械体步枪。
+  
+  这款凶残的武器极其沉重且后坐力巨大，但它的火力证明了一切都值得。</JI_Gramr.description>
+  
+  <Bullet_Grendel.label>攻城炮弹</Bullet_Grendel.label>
+  
+  <JI_Grendel.label>攻城炮</JI_Grendel.label>
+  <JI_Grendel.description>便携式短程多管爆炸金属球发射器。适用于对付固定目标或密集敌军。实在没什么可多说的了。
+  
+  约顿星际JR-702"格伦德尔"突击发射器。
+  
+  约顿星际制造的"格伦德尔"，残酷机械战争的遗产，是人类可携带的最可怕攻城武器之一。发射过冷液化金属球，命中目标后迅速凝固，化作金属破片风暴四散飞溅。</JI_Grendel.description>
+  
+  <Bullet_Muspell.label>金属破片</Bullet_Muspell.label>
+  
+  <JI_Muspell.label>压制炮</JI_Muspell.label>
+  <JI_Muspell.description>高 stopping power(指火器弹药在击中目标后能迅速使目标失去行动能力的能力) 的自动武器。长连射时间期间射手会变得脆弱。适合阻止敌军推进的武器。
+  
+  约顿星际JM-7912"穆斯贝尔"破片投射器。
+  
+  "穆斯贝尔"压制炮是约顿星际为应对小型机械体群而给出的答案。无尽倾泻超高温金属破片。</JI_Muspell.description>
+
+</LanguageData>

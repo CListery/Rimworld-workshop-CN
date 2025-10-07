@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <FPCPeacekeeper.label>联邦维和者</FPCPeacekeeper.label>
+  <FPCPeacekeeper.labelPlural>联邦维和者们</FPCPeacekeeper.labelPlural>
+  <FPCPeacemaker.label>联邦制平者</FPCPeacemaker.label>
+  <FPCPeacemaker.labelPlural>联邦制平者们</FPCPeacemaker.labelPlural>
+  <FPCPeacemonger.label>联邦维和兽</FPCPeacemonger.label>
+  <FPCPeacemonger.labelPlural>联邦维和兽们</FPCPeacemonger.labelPlural>
+  <FPCPeacebringer.label>联邦和平使者</FPCPeacebringer.label>
+  <FPCPeacebringer.labelPlural>联邦和平使者们</FPCPeacebringer.labelPlural>
+  <FPCFederator.label>联邦战士</FPCFederator.label>
+  <FPCFederator.labelPlural>联邦战士们</FPCFederator.labelPlural>
+  <FPCSeeker.label>追踪者</FPCSeeker.label>
+  <FPCSeeker.labelPlural>追踪者们</FPCSeeker.labelPlural>
+
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <MRSKitR.label>模块化步枪系统转换套件</MRSKitR.label>
+  <MRSKitR.description>将"黑豹"模块化卡宾枪转换为各种步枪形态所需的零部件。要将已制造的黑豹转换为其他形态，需要先将其拆解回卡宾枪和制造套件。</MRSKitR.description>
+
+  <MRSKitM.label>模块化精确射手步枪套件</MRSKitM.label>
+  <MRSKitM.description>将"黑豹"模块化卡宾枪转换为精确射手步枪形态所需的零部件。要将已制造的黑豹转换，需要先将其拆解回卡宾枪和制造套件。</MRSKitM.description>
+
+  <MRSKitS.label>模块化机枪套件</MRSKitS.label>
+  <MRSKitS.description>将"黑豹"模块化卡宾枪转换为机枪形态所需的零部件。要将已制造的黑豹转换，需要先将其拆解回卡宾枪和制造套件。</MRSKitS.description>
+  
+  <MRSKitH.label>模块化加速器套件</MRSKitH.label>
+  <MRSKitH.description>灰谷模块化武器系统的高级转换套件。包含高容量电容器和磁加速枪管等精密部件。</MRSKitH.description>
+
+  <MSSKit.label>模块化副武器套件</MSSKit.label>
+  <MSSKit.description>制造"虎猫"模块化副武器系统所需的各种零部件。完成模块化副武器系统需要消耗更多时间和部件。</MSSKit.description>
+
+  <MBPSKit.label>模块化装甲套件</MBPSKit.label>
+  <MBPSKit.description>用于改装"战士"模块化装甲系统的各种部件。</MBPSKit.description>
+  
+</LanguageData>

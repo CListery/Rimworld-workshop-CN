@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <GD_Sabertooth.label>전투용 참도</GD_Sabertooth.label>
+  <GD_Sabertooth.description>"세이버투스"는 그레이데일 디펜스가 제작한 전투용 검으로, 나무나 적의 사지를 잘라내는데 적절한 도구입니다.</GD_Sabertooth.description>
+  <GD_Sabertooth.tools.edge.label>칼날</GD_Sabertooth.tools.edge.label>
+  <GD_Sabertooth.tools.handle.label>손잡이</GD_Sabertooth.tools.handle.label>
+
+  <YP_BingJu.label>극진동 단검</YP_BingJu.label>
+  <YP_BingJu.description>연화정밀 극진동 단검 모델 1q "빙주"
+  
+빙주는 백병전 용도로 설계된 가벼운 고주파 진동 단검입니다. 매우 날카로운 결정 복합 소재로 만든 칼날은 높은 주파수로 진동해 살점과 섬유, 가벼운 방호구까지 가볍게 잘라낼 수 있죠. 공격적 마케팅 부서의 제식 지급 장비로, 작고 치명적이면서도 조용합니다. 총은 너무 시끄럽고 목격자를 놔두기는 싫을 때 활약하는 장비죠.
+
+연화정밀: 엣지있는 효율성.</YP_BingJu.description>
+  <YP_BingJu.tools.handle.label>손잡이</YP_BingJu.tools.handle.label>
+  <YP_BingJu.tools.point.label>칼끝</YP_BingJu.tools.point.label>
+  <YP_BingJu.tools.edge.label>칼날</YP_BingJu.tools.edge.label>
+
+  <JI_Ormbane.label>공성망치</JI_Ormbane.label>
+  <JI_Ormbane.description>"오름베인"은 요툰 인터스텔라가 제작한 육중한 전투망치 입니다. 보다시피 한 번 크게 휘두르면 벽을 통째로 허물 수 있을만큼 강합니다.</JI_Ormbane.description>
+  <JI_Ormbane.tools.handle.label>손잡이</JI_Ormbane.tools.handle.label>
+
+  <TE_Eris.label>충격 너클</TE_Eris.label>
+  <TE_Eris.description>공격 속도가 빠른 너클입니다. 공격시 일정 확률로 잠시 적에게 스턴을 걸 수 있습니다.
+  
+티시폰 엔터프라이즈 5식 "에리스" 근거리 운동에너지 방출기.
+
+때로는 손수 처리해야 하는 일도 있는 법.
+
+에리스는 너클에 장착된 운동 에너지 방출기로, 접촉하면 상대를 날려버릴만큼 강력한 지향성 집속 충격파를 일으킵니다. 휘두르는 사람이 얼마나 화가 났느냐에 따라 그 이상의 일도 가능하고요. 가볍지만 무지막지하고, 짜릿한 무기입니다. 티시폰 사냥 파견대의 제식 무기죠. 왜 하필 너클이냐고요? 연방 병사를 주먹으로 죽을 때까지 패는 것만큼 만족스러운 일도 없거든요.</TE_Eris.description>
+  <TE_Eris.tools.knuckle.label>너클</TE_Eris.tools.knuckle.label>
+  <TE_Eris.tools.discharger.label>방출기</TE_Eris.tools.discharger.label>
+
+  <MeleeWeapon_TorchSword.label>토치검</MeleeWeapon_TorchSword.label>
+  <MeleeWeapon_TorchSword.description>"퓨리파이어" 토치검은 칼자루와 날이 달린 고출력 플라즈마 토치입니다. 장갑 관통 집중 모드, 큰 피해를 입해는 확산 모드, 화염 피해를 입히는 소각 모드 중 하나로 무작위로 공격합니다.</MeleeWeapon_TorchSword.description>
+  <MeleeWeapon_TorchSword.tools.focus.label>집중 모드</MeleeWeapon_TorchSword.tools.focus.label>
+  <MeleeWeapon_TorchSword.tools.dispersion.label>확산 모드</MeleeWeapon_TorchSword.tools.dispersion.label>
+  <MeleeWeapon_TorchSword.tools.incineration.label>소각 모드</MeleeWeapon_TorchSword.tools.incineration.label>
+
+
+</LanguageData>

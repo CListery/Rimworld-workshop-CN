@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Bullet_Hrunting.label>용해 금속탄</Bullet_Hrunting.label>
+
+  <JI_Hrunting.label>용해 소총</JI_Hrunting.label>
+  <JI_Hrunting.description>강력한 위력과 최고 수준의 장갑 관통 능력을 겸비한 대형 전투 소총입니다. 명중율이 떨어지고 연사속도가 느립니다. 사용자의 이동속도도 느려집니다.
+
+요튠 인터스텔라 JG-1421 "흐룬팅" ULM(Ultra-density Liquified Metal, 초밀도 액화금속) 소총.
+	
+"흐룬팅" 용해 소총. 요툰 인터스텔라 제품입니다. 이 무기는 용융된 금속을 탄환 대신 사격합니다. 흐룬팅의 설계자는 인체공학처럼 자질구레한 것은 모두 무시하고 오로지 순수한 화력에만 집중했습니다.</JI_Hrunting.description>
+  
+  <Bullet_Trollsverd.label>용해 금속탄</Bullet_Trollsverd.label>
+
+  <JI_Trollsverd.label>용해 권총</JI_Trollsverd.label>
+  <JI_Trollsverd.description>화력과 장갑관통력을 겸비한 대형 권총입니다.
+
+요튠 인터스텔라 JP-1844 "트롤스베르트" ULM(Ultra-density Liquified Metal, 초밀도 액화금속) 권총.
+	
+용융된 합금 덩어리를 발사하는 트롤스베르트는 단 한 방으로 개척지에서 벌어지는 대부분의 사건을 정리할 수 있습니다.</JI_Trollsverd.description>
+
+  <Bullet_Fafnir.label>용해 금속탄</Bullet_Fafnir.label>
+
+  <JI_Fafnir.label>공성산탄총</JI_Fafnir.label>
+  <JI_Fafnir.description>장갑관통 능력이 뛰어난 대형 산탄총입니다. 중장갑 목표물을 근거리에서 처리해야 한다면 이게 최선의 선택지입니다.
+  
+요튠 인터스텔라 JH-918 "파프니르" ULM(Ultra-density Liquified Metal, 초밀도 액화금속) 단포.
+
+대공포 포신을 잘라 만들어낸 이 초대형 산탄총은 시가지에서 메카노이드와 맞서 싸우기 위해 설계됐습니다. 만약 사람이 맞았다가는 순식간에 시뻘건 곤죽으로 변할 겁니다.</JI_Fafnir.description>
+
+  <Bullet_Gramr.label>용해 금속탄</Bullet_Gramr.label>
+
+  <JI_Gramr.label>대메카노이드 소총</JI_Gramr.label>
+  <JI_Gramr.description>초중 대물 저격 소총입니다. 소름끼치는 화력과 긴 사거리가 만나 장거리에서 안전히 목표물을 처리할 수 있습니다. 하지만 끔찍한 연사속도에 무시무시한 무게가 맞물려 적을 쏘고 튈 생각은 버리는게 나을 겁니다.
+
+요튠 인터스텔라 JG-330 "그람" 대 메카노이드 소총. 
+
+이 무지막지한 무기는 엄청나게 무겁고 반동도 어마어마하지만, 화력은 모든 것을 정당화합니다.</JI_Gramr.description>
+
+  <Bullet_Grendel.label>공성 포탄</Bullet_Grendel.label>
+
+  <JI_Grendel.label>공성포</JI_Grendel.label>
+  <JI_Grendel.description>휴대용 단거리 다연장 폭발 금속 구체 발사기입니다. 고정 목표나 밀집한 적을 처리하는데 좋습니다. 딱히 더 할 말이 없네요.
+
+요튠 인터스텔라 JR-702 "그렌델" 강습 발사기.
+	
+요툰 인터스텔라제 "그렌델". 끔찍했던 메카노이드 전쟁의 유산으로 인간이 휴대할 수 있는 가장 가공할 공성병기 중 하나입니다. 과냉각된 액화 금속 구체를 발사하며, 이 구체는 목표물에 닿으면 곧바로 고화해 산산히 비산하는 금속 파편의 폭풍으로 변합니다.</JI_Grendel.description>
+
+  <Bullet_Muspell.label>금속 박편</Bullet_Muspell.label>
+
+  <JI_Muspell.label>제압포</JI_Muspell.label>
+  <JI_Muspell.description>저지력이 높은 자동화기입니다. 연사 시간이 길어 그동안 사격자가 취약해질 수 있습니다. 적의 진격을 저지하는데 적합한 무기입니다.
+  
+  
+요튠 인터스텔라 JM-7912 "무스펠" 파편 투사기.
+
+"무스펠" 제압포는 소형 메카노이드 무리에 대응하기 위한 요툰 인터스텔라의 답입니다. 초고열 금속 박편을 끝없이 쏟아냅니다.</JI_Muspell.description>
+
+</LanguageData>

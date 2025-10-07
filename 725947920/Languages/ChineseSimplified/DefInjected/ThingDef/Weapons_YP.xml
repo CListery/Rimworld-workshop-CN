@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Bullet_SeoLi.label>晶体破片</Bullet_SeoLi.label>
+
+  <YP_SeoLi.label>破片步枪</YP_SeoLi.label>
+  <YP_SeoLi.description>高级短程突击步枪。快速连射低伤害射弹。穿甲能力高但 stopping power 近乎为零。
+
+  妍华精密破片步枪型号88c。"霜"。
+
+  解决问题不如处理掉问题来得经济。
+
+  88c型"霜"是一款近战用先进战斗平台，以骇人速度倾泻薄层碳晶破片。单个破片动能虽低，但凭借极锋利的破片和庞大的数量，足以轻松穿透大多数现代单兵护甲。专为城区打击任务设计的步枪，牺牲了射程与压制力，换取了穿透力与射速。在犹豫即意味着死亡的情况下极为实用。
+
+  妍华精密：效率永恒。</YP_SeoLi.description>
+  <YP_SeoLi.tools.stock.label>枪托</YP_SeoLi.tools.stock.label>
+  <YP_SeoLi.tools.barrel.label>枪管</YP_SeoLi.tools.barrel.label>
+
+  <Bullet_SagPung.label>纳米集群</Bullet_SagPung.label>
+
+  <YP_SagPung.label>集束枪</YP_SagPung.label>
+  <YP_SagPung.description>精度极高、射程极短的（某种）霰弹枪。在任何情况下都拥有恐怖的命中率，但穿甲能力低且火力平平，对付重装甲目标时效用下降。
+
+  妍华精密纳米集群发射器型号1331a。"朔风"。
+
+  可以逃跑。只是跑不远。
+
+  朔风是一种近程杀伤武器，发射精密制导的机械石集群。与传统霰弹枪不同，它侧重命中率而非极致火力。自适应机械石集群会彻底且执着地追踪目标。尽管穿甲能力和伤害较低，但骇人的命中率弥补了弱点。无处可躲，无处可藏，无处可逃。朔风并非摧毁装甲的武器，而是撕开装甲下脆弱血肉的武器。
+
+  妍华精密：为您扫清未来。</YP_SagPung.description>
+  <YP_SagPung.tools.stock.label>枪托</YP_SagPung.tools.stock.label>
+  <YP_SagPung.tools.barrel.label>枪管</YP_SagPung.tools.barrel.label>
+
+  <Bullet_SangAe.label>爆炸尖刺弹</Bullet_SangAe.label>
+
+  <YP_SangAe.label>尖刺炮</YP_SangAe.label>
+  <YP_SangAe.description>发射爆炸尖刺的反装甲步枪。射弹在命中后稍作延迟即爆炸。
+
+  妍华精密爆炸晶体加速器型号723a。"霜霭"。
+
+  请稍候，直至其绽放。
+
+  霜霭发射由爆炸性化合物制成的锋利晶体。每发射弹在命中目标后稍作延迟即爆炸，以最大化穿透力与内部破坏。与传统反装甲装备不同，霜霭射速较高。无需牺牲机动性即可实现持续火力投射。在各种战斗情境下对抗重装敌人时，它成为妍华精密最先启用的手段并非没有理由。
+
+  妍华精密：无物得以永恒。</YP_SangAe.description>
+  <YP_SangAe.tools.stock.label>枪托</YP_SangAe.tools.stock.label>
+  <YP_SangAe.tools.barrel.label>枪管</YP_SangAe.tools.barrel.label>
+
+  <Bullet_SeolHwa.label>晶体破片</Bullet_SeolHwa.label>
+
+  <YP_SeolHwa.label>破片手枪</YP_SeolHwa.label>
+  <YP_SeolHwa.description>拥有出色射速和卓越穿甲能力的近程武器。但极短的射程和低 stopping power 意味着使用者也需承担巨大风险。
+
+  妍华精密超高速破片喷射器型号61t。"雪火"。
+
+  倾泻而出的华丽炼狱。
+
+  原为个人防卫武器设计的型号61t雪火，一经发布便超越了其设计初衷。以其令人眩晕的射速而臭名昭著，是机密清除、秘密肃清、高层清算等各种高风险任务的必备装备。它发射厚度121微米的超薄晶体碎片，这些破片在接触目标时会如剃刀般碎裂成锐利的分形碎片，最大化内部损伤并减少过度穿透。尽管单发射程和 stopping power 较低，但其穿透力与惊人的投射量使得在密闭环境中这些缺点无足轻重。
+
+  妍华精密：为分秒必争之刻。</YP_SeolHwa.description>
+  <YP_SeolHwa.tools.grip.label>握把</YP_SeolHwa.tools.grip.label>
+  <YP_SeolHwa.tools.blade.label>刃部</YP_SeolHwa.tools.blade.label>
+
+  <Bullet_GeugGwang.label>微波</Bullet_GeugGwang.label>
+
+  <YP_GeugGwang.label>微波发射器</YP_GeugGwang.label>
+  <YP_GeugGwang.description>字面意义上点燃敌人的非致命范围压制武器。不造成伤害，但会引燃生物目标，使其陷入狂乱。
+
+  妍华精密微波发射器型号7r。"极光"。
+
+  无血无痕。唯有尖叫。
+
+  型号7r极光是一种远程区域拒止与压制系统。它被归类为非致命装备，通过发射高度聚焦的毫米波，瞬间振动皮肤水分。它在不造成永久性身体创伤的同时，带来足以让人丧失行动能力的、如同被活活炙烤的可怕痛苦。对无机物无效，但在瓦解敌阵、驱散人群、以及在不杀死有机体敌人的情况下进行压制方面表现出色——因为目标通常会放弃抵抗，转而扑打身上的火焰。
+
+  妍华精密：无需负责的掌控。</YP_GeugGwang.description>
+  <YP_GeugGwang.tools.stock.label>枪托</YP_GeugGwang.tools.stock.label>
+  <YP_GeugGwang.tools.barrel.label>枪管</YP_GeugGwang.tools.barrel.label>
+
+  <Bullet_VectorShot.label>智能弹</Bullet_VectorShot.label>
+
+  <YP_VectorShot.label>矢量射击装置</YP_VectorShot.label>
+  <YP_VectorShot.description>可进行间接射击的特殊武器。弹丸运作方式类似迫击炮弹。可以隔墙攻击，但也意味着在山体屋顶下无法射击。
+
+  妍华精密智能射弹发射系统型号2357b。"琉璃"。
+
+  墙壁毫无意义。
+
+  琉璃是为密集型城区作战设计的地形精确间接射击武器。它以高抛射角发射智能制导子炸弹，无需直视目标即可打击掩体后或建筑物内的敌人。每颗智能螺栓都搭载多波长目标瞄准装置与路径获取逻辑系统，能在飞行途中改变轨迹俯冲攻击敌人。但由于弹道高抛，难以在地下环境中使用。
+
+  妍华精密：不留藏身之处。</YP_VectorShot.description>
+  <YP_VectorShot.tools.stock.label>枪托</YP_VectorShot.tools.stock.label>
+  <YP_VectorShot.tools.barrel.label>枪管</YP_VectorShot.tools.barrel.label>
+
+</LanguageData>

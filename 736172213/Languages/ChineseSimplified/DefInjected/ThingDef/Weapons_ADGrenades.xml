@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Plasma grenade -->
+
+  <Proj_Repose.label>等离子手榴弹</Proj_Repose.label>
+
+  <AD_Repose.label>等离子手榴弹</AD_Repose.label>
+  <AD_Repose.description>"安魂曲"等离子手榴弹。相比传统手榴弹，爆炸范围较小但威力更强。</AD_Repose.description>
+  <AD_Repose.verbs.throw_plasma_grenade.label>投掷等离子手榴弹</AD_Repose.verbs.throw_plasma_grenade.label>
+
+
+</LanguageData>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <FPC.label>联邦维和部队</FPC.label>
+  <FPC.description>在遥远的过去，银河系中心曾存在一个公正伟大的星际国度，如今仅以"联邦"之名被铭记。联邦维和舰队曾是守护那个国度的崇高卫士。
+
+    但经历漫长而残酷的机械战争后，某些事物已然变质。自由与公正被以安全之名践踏。压迫与暴政被以秩序之名施加于民。
+    
+    而后，一场反抗联邦自身的漫长战争拉开了序幕。
+    
+    这场罕见的内战将联邦撕裂得支离破碎。如今在银河系中心，联邦及其凶残的维和舰队仅存为骇人传说。
+    
+    但在孤立的边缘星系，联邦及其爪牙的名号却有着截然不同的含义……</FPC.description>
+  <FPC.pawnsPlural>联邦士兵们</FPC.pawnsPlural>
+  <FPC.leaderTitle>核心战士</FPC.leaderTitle>
+  <FPC.pawnSingular>联邦士兵</FPC.pawnSingular>
+
+
+</LanguageData>

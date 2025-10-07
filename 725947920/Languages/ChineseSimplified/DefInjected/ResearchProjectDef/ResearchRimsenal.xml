@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ShardTech.label>晶体结构铸造</ShardTech.label>
+  <ShardTech.description>研究包括破片武器在内的妍华精密制装备。</ShardTech.description>
+
+  <MicrowaveTech.label>微波发射器</MicrowaveTech.label>
+  <MicrowaveTech.description>制造微波武器所需的研究项目。</MicrowaveTech.description>
+
+  <MoltenTech.label>磁熔炉</MoltenTech.label>
+  <MoltenTech.description>研究包括熔解武器在内的约顿星际制装备。</MoltenTech.description>
+
+  <SiegeTech.label>攻城武器</SiegeTech.label>
+  <SiegeTech.description>研究徒步携带用的攻城炮。</SiegeTech.description>
+
+  <KineticTech.label>动量守恒凝胶</KineticTech.label>
+  <KineticTech.description>研究包括动能武器在内的提西福涅企业制装备。</KineticTech.description>
+
+  <FocusTech.label>动能聚焦技术</FocusTech.label>
+  <FocusTech.description>制造奇点投射器和动能长矛的前置技术。</FocusTech.description>
+
+  <DefenceTech.label>模块化装备制造体系</DefenceTech.label>
+  <DefenceTech.description>研究包括模块化武器在内的灰谷防卫制装备。</DefenceTech.description>
+
+</LanguageData>

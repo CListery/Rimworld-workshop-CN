@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<HaulDefensePackToBlueprint>방어 진지 배치</HaulDefensePackToBlueprint>
+	<HaulDefensePackToBlueprintDesc>착용하고 있는 방어 진지 배낭을 건설 중인 방어 진지에 배치합니다. 이 명령으로 탈착과 운반을 자동으로 수행합니다.</HaulDefensePackToBlueprintDesc>
+</LanguageData>

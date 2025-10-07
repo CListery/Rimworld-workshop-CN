@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Proj_BaegYa.label>微波手榴弹</Proj_BaegYa.label>
+
+  <YP_BaegYa.label>微波手榴弹</YP_BaegYa.label>
+  <YP_BaegYa.description>妍华精密的"白夜"微波手榴弹。短时间内释放令人痛苦的微波。非常有效的群体控制武器。</YP_BaegYa.description>
+  <YP_BaegYa.verbs.throw_microwave_grenade.label>投掷微波手榴弹</YP_BaegYa.verbs.throw_microwave_grenade.label>
+  
+  
+  <Proj_Dunder.label>背包炸弹</Proj_Dunder.label>
+  
+  <JI_Dunder.label>背包炸弹</JI_Dunder.label>
+  <JI_Dunder.description>约顿星际的背包炸弹"雷霆"。战斗工兵最好的朋友。</JI_Dunder.description>
+  <JI_Dunder.verbs.throw_satchel_charge.label>投掷背包炸弹</JI_Dunder.verbs.throw_satchel_charge.label>
+  
+  
+  <Proj_Bobcat.label>小型手榴弹</Proj_Bobcat.label>
+  
+  <GD_Bobcat.label>小型手榴弹</GD_Bobcat.label>
+  <GD_Bobcat.description>灰谷防卫的"山猫"手榴弹体积小巧，可以同时投掷多枚。</GD_Bobcat.description>
+  <GD_Bobcat.verbs.throw_grenades.label>投掷手榴弹</GD_Bobcat.verbs.throw_grenades.label>
+  
+  
+  <Proj_Grief.label>奇点手榴弹</Proj_Grief.label>
+  
+  <TE_Grief.label>奇点手榴弹</TE_Grief.label>
+  <TE_Grief.description>爆炸时释放重力波的"悲恸"冲击手榴弹。虽然威力不如常规手榴弹，但能减缓敌人的移动速度。</TE_Grief.description>
+  <TE_Grief.verbs.throw_grenades.label>投掷冲击手榴弹</TE_Grief.verbs.throw_grenades.label>
+
+</LanguageData>

@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <Apparel_DefensePack.label>防御阵地背包</Apparel_DefensePack.label>
+  <Apparel_DefensePack.description>装有建造灰谷防卫防御阵地所需设备和部件的背包。部署防御阵地前需先卸下背包。</Apparel_DefensePack.description>
+  <Turret_ShardSentry.label>破片哨戒炮</Turret_ShardSentry.label>
+  <Turret_ShardSentry.description>射速极快的自动化炮塔。射程短且 stopping power 低，更适合用作近防武器而非远程监视设备。被摧毁时可能爆炸。</Turret_ShardSentry.description>
+  <Turret_ShardSentry.comps.5.fuelLabel>剩余破片数量</Turret_ShardSentry.comps.5.fuelLabel>
+  <Turret_ShardSentry.comps.5.fuelGizmoLabel>剩余破片</Turret_ShardSentry.comps.5.fuelGizmoLabel>
+  <Turret_ShardSentry.comps.5.outOfFuelMessage>无法射击。需要重新装填</Turret_ShardSentry.comps.5.outOfFuelMessage>
+  <Bullet_ShardSentry.label>炮塔破片</Bullet_ShardSentry.label>
+  <Gun_ShardSentry.label>炮塔破片炮</Gun_ShardSentry.label>
+  <Gun_ShardSentry.description>专为自动炮塔设计的大型破片炮。</Gun_ShardSentry.description>
+  
+  <Turret_WaveEmitter.label>微波哨戒炮</Turret_WaveEmitter.label>
+  <Turret_WaveEmitter.description>通过照射微波点燃敌人的固定式炮塔。虽不造成直接伤害，但燃烧的痛苦会让敌人难以有效战斗。被摧毁时可能爆炸。</Turret_WaveEmitter.description>
+  <Bullet_WaveEmitter.label>微波</Bullet_WaveEmitter.label>
+  <Gun_WaveEmitter.label>微波发射器</Gun_WaveEmitter.label>
+  <Gun_WaveEmitter.description>专为自动炮塔设计的大型微波发射器。</Gun_WaveEmitter.description>
+  
+  <Turret_NestHMG.label>重机枪阵地</Turret_NestHMG.label>
+  <Turret_NestHMG.description>带防护墙的机枪阵地。既是坚固掩体，也能压制小股敌军。需人工操作。</Turret_NestHMG.description>
+  <Turret_NestHMG.comps.CompRefuelable.fuelLabel>剩余射击次数</Turret_NestHMG.comps.CompRefuelable.fuelLabel>
+  <Turret_NestHMG.comps.CompRefuelable.fuelGizmoLabel>枪管耐久度</Turret_NestHMG.comps.CompRefuelable.fuelGizmoLabel>
+  <Turret_NestHMG.comps.CompRefuelable.outOfFuelMessage>无法射击。需要新枪管</Turret_NestHMG.comps.CompRefuelable.outOfFuelMessage>
+  
+  <Turret_GraydaleHMG.label>重机枪阵地</Turret_GraydaleHMG.label>
+  <Turret_GraydaleHMG.description>带防护掩体的机枪阵地。既能提供优良掩护，也具备压制敌群的足够火力。必须人工操作。</Turret_GraydaleHMG.description>
+  <Bullet_NestHMG.label>重机枪弹</Bullet_NestHMG.label>
+  <Gun_NestHMG.label>重机枪</Gun_NestHMG.label>
+  <Gun_NestHMG.description>弹链供弹的大口径机枪。</Gun_NestHMG.description>
+  
+  <Turret_NestAGS.label>自动榴弹发射器阵地</Turret_NestAGS.label>
+  <Turret_NestAGS.description>在防护墙上安装自动榴弹发射器的防御阵地。对慢速或密集敌人效果极佳，本身也是不错的掩体。必须人工操作。</Turret_NestAGS.description>
+  <Bullet_NestAGS.label>榴弹</Bullet_NestAGS.label>
+  <Gun_AGS.label>自动榴弹发射器</Gun_AGS.label>
+  <Gun_AGS.description>倾泻高爆榴弹的弹链供弹自动榴弹发射器。</Gun_AGS.description>
+  
+  <Turret_NestRR.label>无后坐力炮阵地</Turret_NestRR.label>
+  <Turret_NestRR.description>设有防护墙的无后坐力炮阵地。坚固掩体，对重装甲目标威力巨大。必须人工操作。</Turret_NestRR.description>
+  <Bullet_NestRR.label>无后坐力炮弹</Bullet_NestRR.label>
+  <Gun_RR.label>无后坐力炮</Gun_RR.label>
+  <Gun_RR.description>用于对付装甲目标的无后坐力炮。发射高爆弹。</Gun_RR.description>
+  
+  <Turret_GreydaleMMG.label>部署式机枪</Turret_GreydaleMMG.label>
+  <Turret_GreydaleMMG.description>火力与射速均衡的部署式机枪。可根据需要移动位置，但必须人工操作。</Turret_GreydaleMMG.description>
+  <Bullet_GreydaleMMG.label>机枪弹</Bullet_GreydaleMMG.label>
+  <Gun_GreydaleMMG.label>机枪</Gun_GreydaleMMG.label>
+  <Gun_GreydaleMMG.description>发射中口径弹药弹链供弹的机枪。</Gun_GreydaleMMG.description>
+  
+  <Turret_GreydaleAMR.label>部署式反器材步枪</Turret_GreydaleAMR.label>
+  <Turret_GreydaleAMR.description>部署式反器材步枪。射速慢但射程远、威力大。可自由重新部署，但需人工操作。</Turret_GreydaleAMR.description>
+  <Bullet_GreydaleAMR.label>反器材步枪弹</Bullet_GreydaleAMR.label>
+  <Gun_GreydaleAMR.label>反器材步枪</Gun_GreydaleAMR.label>
+  <Gun_GreydaleAMR.description>架设于三脚架上的大口径狙击步枪。</Gun_GreydaleAMR.description>
+  
+  <Turret_GreydaleLightMortar.label>部署式轻型迫击炮</Turret_GreydaleLightMortar.label>
+  <Turret_GreydaleLightMortar.description>轻便可重新部署的迫击炮。比标准迫击炮射程短、威力弱，但无需单独装填炮弹。与其他迫击炮一样需人工操作。</Turret_GreydaleLightMortar.description>
+  <Bullet_GreydaleLightMortar.label>轻型迫击炮弹</Bullet_GreydaleLightMortar.label>
+  <Gun_GreydaleLightMortar.label>轻型迫击炮</Gun_GreydaleLightMortar.label>
+  <Gun_GreydaleLightMortar.description>轻型步兵支援迫击炮。</Gun_GreydaleLightMortar.description>
+  
+  <PortableReactor.label>便携式反应堆</PortableReactor.label>
+  <PortableReactor.description>使用铀燃料的小型便携式野战反应堆。可快速部署的电源，被摧毁时会爆炸。</PortableReactor.description>
+  
+  <Turret_SuvTurret.label>动能狙击炮塔</Turret_SuvTurret.label>
+  <Turret_SuvTurret.description>配备远程精密动能炮的自动炮塔。射程远、精度高，但耐久低易被摧毁。被毁时可能发生动能冲击爆炸。</Turret_SuvTurret.description>
+  <Turret_SuvTurret.comps.6.fuelLabel>剩余射击次数</Turret_SuvTurret.comps.6.fuelLabel>
+  <Turret_SuvTurret.comps.6.fuelGizmoLabel>枪管耐久度</Turret_SuvTurret.comps.6.fuelGizmoLabel>
+  <Turret_SuvTurret.comps.6.outOfFuelMessage>无法射击。需要更换枪管。</Turret_SuvTurret.comps.6.outOfFuelMessage>
+  <Bullet_SuvTurret.label>冲击弹</Bullet_SuvTurret.label>
+  <Gun_SuvTurret.label>冲击炮</Gun_SuvTurret.label>
+  <Gun_SuvTurret.description>专为自动炮塔设计的远程精密动能炮。</Gun_SuvTurret.description>
+  
+  <Turret_SupTurret.label>压制炮塔</Turret_SupTurret.label>
+  <Turret_SupTurret.description>配备奇点投射器的自动炮塔。发动强力范围攻击，大幅降低受影响敌人的移动速度。被毁时可能发生动能爆炸。</Turret_SupTurret.description>
+  <Turret_SupTurret.comps.6.fuelLabel>剩余射击次数</Turret_SupTurret.comps.6.fuelLabel>
+  <Turret_SupTurret.comps.6.fuelGizmoLabel>枪管耐久度</Turret_SupTurret.comps.6.fuelGizmoLabel>
+  <Turret_SupTurret.comps.6.outOfFuelMessage>无法射击。需要更换枪管。</Turret_SupTurret.comps.6.outOfFuelMessage>
+  <Bullet_SupTurret.label>奇点球体</Bullet_SupTurret.label>
+  <Gun_SupTurret.label>奇点投射器</Gun_SupTurret.label>
+  <Gun_SupTurret.description>专为自动炮塔设计的奇点投射器。</Gun_SupTurret.description>
+  
+  <ImpactMine.label>奇点地雷</ImpactMine.label>
+  <ImpactMine.description>配备动作传感器的先进地雷。探测到敌人立即爆炸。爆炸范围内单位移动速度暂时降低。</ImpactMine.description>
+  
+  <FuelBarrel.label>燃料桶</FuelBarrel.label>
+  <FuelBarrel.description>历史悠久的标准红色油桶。显而易见，被摧毁时会爆炸。</FuelBarrel.description>
+  
+  <RSDummy.label>诱饵假人</RSDummy.label>
+  <RSDummy.description>手持假枪的诱饵假人。至少能吸引敌人火力。</RSDummy.description>
+  <Bullet_FakeRifle.label>空包弹</Bullet_FakeRifle.label>
+  <Gun_FakeRifle.label>假枪</Gun_FakeRifle.label>
+  <Gun_FakeRifle.description>假枪。</Gun_FakeRifle.description>
+  
+  <Turret_MC.label>熔解炮</Turret_MC.label>
+  <Turret_MC.description>发射大威力爆炸性液态金属炮弹的远程自动炮塔。源于对重装机械体的憎恨，淬炼为对机械集群的愤怒之锤。以出色射程和毁灭性爆炸弥补慢射速。无法攻击近程目标，被毁时很可能爆炸。</Turret_MC.description>
+  <Turret_MC.comps.6.fuelLabel>剩余弹药</Turret_MC.comps.6.fuelLabel>
+  <Turret_MC.comps.6.fuelGizmoLabel>熔解炮弹</Turret_MC.comps.6.fuelGizmoLabel>
+  <Turret_MC.comps.6.outOfFuelMessage>弹药耗尽</Turret_MC.comps.6.outOfFuelMessage>
+  <Artillery_MC.label>熔解炮</Artillery_MC.label>
+  <Artillery_MC.description>专为炮塔设计的大口径炮，发射液态金属炮弹。</Artillery_MC.description>
+  
+  <RocketTurret.label>弹幕炮</RocketTurret.label>
+  <RocketTurret.description>同时倾泻多发爆炸性熔融金属炮弹的重装甲自动炮塔。射程短、射速慢，但以同时打击大范围的毁灭性火力弥补。被毁时可能爆炸。注意友军误伤。</RocketTurret.description>
+  <RocketTurret.comps.6.fuelLabel>剩余弹药</RocketTurret.comps.6.fuelLabel>
+  <RocketTurret.comps.6.fuelGizmoLabel>熔解炮弹</RocketTurret.comps.6.fuelGizmoLabel>
+  <RocketTurret.comps.6.outOfFuelMessage>弹药耗尽</RocketTurret.comps.6.outOfFuelMessage>
+  <Bullet_RocketTurret.label>熔解炮弹</Bullet_RocketTurret.label>
+  <Gun_RocketTurret.label>弹幕炮</Gun_RocketTurret.label>
+  <Gun_RocketTurret.description>专为炮塔设计的大型多管熔解炮。</Gun_RocketTurret.description>
+  
+  <Turret_Smartmine.label>智能地雷</Turret_Smartmine.label>
+  <Turret_Smartmine.description>向周围目标发射高爆弹的AI地雷。威胁半径远大于普通地雷。可用高爆弹重新装填。敌人知晓其危险性会优先摧毁。被毁时不爆炸。</Turret_Smartmine.description>
+  <Turret_Smartmine.comps.3.fuelLabel>剩余弹药</Turret_Smartmine.comps.3.fuelLabel>
+  <Turret_Smartmine.comps.3.fuelGizmoLabel>剩余弹药</Turret_Smartmine.comps.3.fuelGizmoLabel>
+  <Turret_Smartmine.comps.3.outOfFuelMessage>无法射击。需要重新装填。</Turret_Smartmine.comps.3.outOfFuelMessage>
+  <Bullet_Smartmine.label>高爆弹</Bullet_Smartmine.label>
+  <Gun_Smartmine.label>炮弹发射器</Gun_Smartmine.label>
+  <Gun_Smartmine.description>短程高爆弹发射器。</Gun_Smartmine.description>
+  
+  <Turret_RSCannon.label>加农炮</Turret_RSCannon.label>
+  <Turret_RSCannon.description>直射炮弹的大炮。需人工操作。威力恐怖但射程有限，比迫击炮更精准快速。</Turret_RSCannon.description>
+  <Turret_RSCannon.comps.1.fuelLabel>剩余射击次数</Turret_RSCannon.comps.1.fuelLabel>
+  <Turret_RSCannon.comps.1.fuelGizmoLabel>炮管耐久度</Turret_RSCannon.comps.1.fuelGizmoLabel>
+  <Turret_RSCannon.comps.1.outOfFuelMessage>无法射击。需要更换强化炮管。</Turret_RSCannon.comps.1.outOfFuelMessage>
+  <Artillery_RSCannon.label>加农炮</Artillery_RSCannon.label>
+  <Artillery_RSCannon.description>直射炮弹的大炮。</Artillery_RSCannon.description>
+  
+  <Turret_EMPLobber.label>EMP投射炮塔</Turret_EMPLobber.label>
+  <Turret_EMPLobber.description>配备干扰电子设备的EMP榴弹发射器的便携自动炮塔。弹药耗尽需补充。受损时可能发生脉冲爆炸。注意友军误伤。</Turret_EMPLobber.description>
+  <Turret_EMPLobber.comps.5.fuelLabel>剩余射击次数</Turret_EMPLobber.comps.5.fuelLabel>
+  <Turret_EMPLobber.comps.5.fuelGizmoLabel>剩余弹药</Turret_EMPLobber.comps.5.fuelGizmoLabel>
+  <Turret_EMPLobber.comps.5.outOfFuelMessage>无法射击。需要重新装填。</Turret_EMPLobber.comps.5.outOfFuelMessage>
+  <Gun_EMPLobber.label>EMP投射器</Gun_EMPLobber.label>
+  <Gun_EMPLobber.description>专为炮塔设计的简易EMP榴弹发射器。</Gun_EMPLobber.description>
+  
+  <Turret_FireLobber.label>燃烧投射炮塔</Turret_FireLobber.label>
+  <Turret_FireLobber.description>倾泻燃烧榴弹的便携自动炮塔。弹药耗尽需补充。受损时可能发生火焰爆炸。注意友军误伤与蔓延火焰。可能瞬间陷入火海。已警告。</Turret_FireLobber.description>
+  <Turret_FireLobber.comps.5.fuelLabel>剩余射击次数</Turret_FireLobber.comps.5.fuelLabel>
+  <Turret_FireLobber.comps.5.fuelGizmoLabel>剩余弹药</Turret_FireLobber.comps.5.fuelGizmoLabel>
+  <Turret_FireLobber.comps.5.outOfFuelMessage>无法射击。需要重新装填。</Turret_FireLobber.comps.5.outOfFuelMessage>
+  <Gun_FireLobber.label>燃烧弹投射器</Gun_FireLobber.label>
+  <Gun_FireLobber.description>专为炮塔设计的简易燃烧榴弹发射器。</Gun_FireLobber.description>
+  <Proj_GrenadeIncendiary.label>燃烧榴弹</Proj_GrenadeIncendiary.label>
+  
+  <Turret_Incinerator.label>焚化炮塔</Turret_Incinerator.label>
+  <Turret_Incinerator.description>喷射火焰的大型自动火焰喷射炮塔。火焰越过友军头顶，相对减少误伤顾虑，但燃料耗尽需补充。发射的火焰迅速熄灭，仅易燃目标会着火。无法攻击近程目标，受损时必然爆炸。部署操作需格外小心。已明确警告。</Turret_Incinerator.description>
+  <Turret_Incinerator.comps.6.fuelLabel>剩余射击次数</Turret_Incinerator.comps.6.fuelLabel>
+  <Turret_Incinerator.comps.6.fuelGizmoLabel>剩余燃料</Turret_Incinerator.comps.6.fuelGizmoLabel>
+  <Turret_Incinerator.comps.6.outOfFuelMessage>无法射击。需要补充燃料。</Turret_Incinerator.comps.6.outOfFuelMessage>
+  <Gun_IncineratorTurret.label>焚化炮塔</Gun_IncineratorTurret.label>
+  <Gun_IncineratorTurret.description>专为炮塔设计的大型火焰喷射器。</Gun_IncineratorTurret.description>
+  
+  <Turret_Graser.label>伽马射线激光炮塔</Turret_Graser.label>
+  <Turret_Graser.description>耗能巨大的大型伽马射线激光炮塔，高能光束可穿透重甲烧灼目标。但无法瞄准贴身敌人，被毁时可能剧烈爆炸。</Turret_Graser.description>
+  <Gun_GraserTurret.label>伽马射线激光炮塔</Gun_GraserTurret.label>
+  <Gun_GraserTurret.description>专为炮塔设计的大型光束伽马激光器。</Gun_GraserTurret.description>
+  
+  <Turret_Rotarygun.label>转管炮炮塔</Turret_Rotarygun.label>
+  <Turret_Rotarygun.description>配备以骇人速度倾泻标准弹药的电驱动转管炮的大型炮塔。对敌群威力恐怖，但高射速导致枪管损耗需频繁更换。无法与近程目标交战，受损时可能爆炸。</Turret_Rotarygun.description>
+  <Turret_Rotarygun.comps.6.fuelLabel>剩余射击次数</Turret_Rotarygun.comps.6.fuelLabel>
+  <Turret_Rotarygun.comps.6.fuelGizmoLabel>枪管耐久度</Turret_Rotarygun.comps.6.fuelGizmoLabel>
+  <Turret_Rotarygun.comps.6.outOfFuelMessage>无法射击。需要新枪管。</Turret_Rotarygun.comps.6.outOfFuelMessage>
+  <Gun_RotarygunTurret.label>转管炮炮塔</Gun_RotarygunTurret.label>
+  <Gun_RotarygunTurret.description>专为炮塔设计的大型转管炮。</Gun_RotarygunTurret.description>
+  
+  <Bullet_MoltenShell.label>熔解弹</Bullet_MoltenShell.label>
+  
+  <Turret_MiniSlugger.label>独头弹炮塔</Turret_MiniSlugger.label>
+  <Turret_MiniSlugger.description>配备大口径独头弹枪的便携自动炮塔。射程短且仅能单发，但 stopping power 高、威力大。与其他小型炮塔不同，受损不爆炸，适合室内安保。枪管磨损需用钢材更换。AI瞄准系统简单，无法手动瞄准，可能误伤友军。</Turret_MiniSlugger.description>
+  <Turret_MiniSlugger.comps.6.fuelLabel>剩余射击次数</Turret_MiniSlugger.comps.6.fuelLabel>
+  <Turret_MiniSlugger.comps.6.fuelGizmoLabel>枪管耐久度</Turret_MiniSlugger.comps.6.fuelGizmoLabel>
+  <Turret_MiniSlugger.comps.6.outOfFuelMessage>无法射击。需要新枪管。</Turret_MiniSlugger.comps.6.outOfFuelMessage>
+  <Gun_MiniSlugger.label>独头弹枪</Gun_MiniSlugger.label>
+  <Gun_MiniSlugger.description>专为炮塔设计的简易独头弹枪。</Gun_MiniSlugger.description>
+  <Bullet_MiniSlugger.label>独头弹</Bullet_MiniSlugger.label>
+  
+  <Turret_MiniShooter.label>射手炮塔</Turret_MiniShooter.label>
+  <Turret_MiniShooter.description>配备长程步枪的便携自动炮塔。远程单发强力弹药，但AI简单可能误伤友军。被毁时可能爆炸，枪管磨损需用钢材更换。</Turret_MiniShooter.description>
+  <Turret_MiniShooter.comps.6.fuelLabel>剩余射击次数</Turret_MiniShooter.comps.6.fuelLabel>
+  <Turret_MiniShooter.comps.6.fuelGizmoLabel>枪管耐久度</Turret_MiniShooter.comps.6.fuelGizmoLabel>
+  <Turret_MiniShooter.comps.6.outOfFuelMessage>无法射击。需要新枪管。</Turret_MiniShooter.comps.6.outOfFuelMessage>
+  <Gun_MiniShooter.label>独头弹枪</Gun_MiniShooter.label>
+  <Gun_MiniShooter.description>专为炮塔设计的简易步枪。</Gun_MiniShooter.description>
+  <Bullet_MiniShooter.label>步枪弹</Bullet_MiniShooter.label>
+
+</LanguageData>

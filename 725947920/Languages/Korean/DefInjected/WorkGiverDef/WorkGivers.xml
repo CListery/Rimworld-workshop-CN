@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DoBillsGDTable.label>제작</DoBillsGDTable.label>
+  <DoBillsGDTable.verb>제작</DoBillsGDTable.verb>
+  <DoBillsGDTable.gerund>제작</DoBillsGDTable.gerund>
+
+  <DoBillsYPTable.label>제작</DoBillsYPTable.label>
+  <DoBillsYPTable.verb>제작</DoBillsYPTable.verb>
+  <DoBillsYPTable.gerund>제작</DoBillsYPTable.gerund>
+
+  <DoBillsJITable.label>제작</DoBillsJITable.label>
+  <DoBillsJITable.verb>제작</DoBillsJITable.verb>
+  <DoBillsJITable.gerund>제작</DoBillsJITable.gerund>
+
+  <DoBillsTETable.label>제작</DoBillsTETable.label>
+  <DoBillsTETable.verb>제작</DoBillsTETable.verb>
+  <DoBillsTETable.gerund>제작</DoBillsTETable.gerund>
+
+
+</LanguageData>

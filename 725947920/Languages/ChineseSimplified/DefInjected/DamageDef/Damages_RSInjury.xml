@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Microwave.label>微波</Microwave.label>
+  <Microwave.deathMessage>{0}在全身水分沸腾的痛苦中被活活烧死。</Microwave.deathMessage>
+  
+  <KineticImpact.label>动能冲击</KineticImpact.label>
+  <KineticImpact.deathMessage>{0}被碾碎致死。</KineticImpact.deathMessage>
+  
+  <Shredder.label>撕裂</Shredder.label>
+  <Shredder.deathMessage>{0}被撕成碎片而死。</Shredder.deathMessage>
+  
+  <MFlame.label>火焰</MFlame.label>
+  <MFlame.deathMessage>{0}被火焰烧死。</MFlame.deathMessage>
+
+</LanguageData>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LB_ShowBar>显示状态条</LB_ShowBar>
+  <LB_GeneralBar>通用状态条：</LB_GeneralBar>
+  <LB_SubBar>次级状态条：</LB_SubBar>
+  <LB_Shield>能量护盾</LB_Shield>
+  <LB_Food>食物</LB_Food>
+  <LB_Sleep>睡眠</LB_Sleep>
+  <LB_Mood>心情</LB_Mood>
+</LanguageData>

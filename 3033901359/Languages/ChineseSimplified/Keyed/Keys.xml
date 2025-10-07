@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ASF_XStacks>{0}堆叠</ASF_XStacks><!-- displayed in parentheses as eg. 1 / 3 stacks -->
+	<ASF_Empty>空</ASF_Empty>
+	<ASF_MapFilled>您已填满该区域地图</ASF_MapFilled>
+	<ASF_SettingContentsTabSelection>自适应存储建筑显示的内容标签：</ASF_SettingContentsTabSelection>
+	<ASF_SettingContentsTabDescription>即选中建筑时左下角面板显示的"内容"标签。选择"无"将通过右侧栏的"选择物品"小工具以原版方式显示内容，而非使用标签页。</ASF_SettingContentsTabDescription>
+	<ASF_MaxNumStacks>每格最大堆叠数</ASF_MaxNumStacks> <!-- identical to LWM's https://github.com/lilwhitemouse/RimWorld-LWM.DeepStorage/blob/master/_Mod/LWM.DeepStorage/Languages/English/Keyed/LWM.DeepStorage.Keys.xml -->
+	<ASF_MaxNumStacksDesc>单个空间可容纳的最大堆叠数量。占地两格的建筑将拥有双倍存储容量。\n\n注意：其他因素可能会降低实际存储容量。</ASF_MaxNumStacksDesc>
+	<ASF_DropSpecificCount>指定数量丢弃</ASF_DropSpecificCount>
+	<ASF_TotalStorageCapacity>总存储容量</ASF_TotalStorageCapacity>
+	<ASF_StorageCapacityDescriptionCustomized>此存储建筑所有格子合计可容纳的最大堆叠数。\n\n共{sizeX}*{sizeZ}格，每格设有独立容量上限。</ASF_StorageCapacityDescriptionCustomized>
+	<ASF_StorageCapacityDescriptionStacksPerCell>此存储建筑所有格子合计可容纳的最大堆叠数。\n\n共{sizeX}*{sizeZ}格，每格最多容纳{maxItemsInCell}个堆叠。</ASF_StorageCapacityDescriptionStacksPerCell>
+	<ASF_AutomaticallyOpenContentsTab>自动开启内容标签</ASF_AutomaticallyOpenContentsTab>
+	<ASF_AutomaticallyOpenContentsTabDescription>启用后，选中存储建筑时将自动打开其"内容"标签（若建筑为空则显示存储设置）。</ASF_AutomaticallyOpenContentsTabDescription>
+	<ASF_HideLabelsZoomSetting>缩小时隐藏标签</ASF_HideLabelsZoomSetting>
+	<ASF_HideLabelsZoomDescription>影响地图上显示的标签（如[数量]或"物品xY"）。启用后仅在高缩放级别显示。</ASF_HideLabelsZoomDescription>
+	<ASF_HideLabelsMouseOverSetting>悬停时显示标签</ASF_HideLabelsMouseOverSetting>
+	<ASF_HideLabelsMouseOverDescription>影响地图上显示的标签（如[数量]或"物品xY"）。启用后仅当鼠标指向时显示。若启用"可切换覆盖层"模组，此设置将被覆盖。</ASF_HideLabelsMouseOverDescription>
+	<ASF_DefaultLabelStyleSetting>默认标签样式</ASF_DefaultLabelStyleSetting>
+	<ASF_DefaultLabelStyleDescription>地图上存储标签的显示内容。单个建筑可在配置中覆盖此设置。</ASF_DefaultLabelStyleDescription>
+	<ASF_MaxZoomLevelSetting>最大缩放级别</ASF_MaxZoomLevelSetting>
+	<ASF_MaxZoomLevelDescription>显示标签的最大缩放级别。超过此级别将隐藏标签。</ASF_MaxZoomLevelDescription>
+	<ASF_OtherItems>其他物品</ASF_OtherItems><!-- Displayed at the bottom of long storage labels as Other items xY -->
+
+</LanguageData>

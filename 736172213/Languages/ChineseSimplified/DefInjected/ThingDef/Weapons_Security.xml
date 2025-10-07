@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Bullet_Harvester.label>熔炉弹</Bullet_Harvester.label>
+  <Gun_Harvester.label>熔炉速射炮</Gun_Harvester.label>
+  <Gun_Harvester.description>大型熔炉速射炮。</Gun_Harvester.description>
+  <Gun_Harvester.verbs.Verb_Shoot.label>熔炉速射炮</Gun_Harvester.verbs.Verb_Shoot.label>
+  <Bullet_PB.label>等离子炮弹</Bullet_PB.label>
+  <Gun_PB.label>等离子轨道炮</Gun_PB.label>
+  <Gun_PB.description>大型等离子曲射炮。</Gun_PB.description>
+  <Gun_PB.verbs.Verb_Shoot.label>等离子轨道炮</Gun_PB.verbs.Verb_Shoot.label>
+</LanguageData>

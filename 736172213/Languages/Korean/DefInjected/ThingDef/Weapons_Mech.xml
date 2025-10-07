@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Bullet_PlasmaBombard.label>플라즈마 구체</Bullet_PlasmaBombard.label>
+
+  <AD_PlasmaBombard.label>플라즈마 구포</AD_PlasmaBombard.label>
+  <AD_PlasmaBombard.description>암즈 다이내믹스 M414 "레벨러" 플라즈마 구포
+  
+"때로는 그냥 거리를 통째로 쓸어버려야 할 때도 있는 법"
+
+레벨러는 고대 돌격포의 현대적 재현입니다. 고폭탄 대신 느리게 날아드는 초고열 금속 플라즈마를 발사한다는게 다르죠. 에너지 병기 시대의 공성전을 위해 만들어진 무기로, 옛스러운 무지막지함에 연방식 초고열 플라즈마를 섞었습니다. 조준도 느리고 재장전도 느리고 날아드는 것도 느립니다. 하지만 일단 발사되기만 하면 사방이 고요해지고 건물들은 사라지죠. 아직도 플라즈마가 날아드는 자리에서 알짱거리던 멍청한 놈들도 함께요.
+
+정확한 무기도 아니고 우아한 무기도 아닙니다. 하지만 레벨러, 무너뜨리는 자라는 이름도 괜히 붙은게 아닙니다.</AD_PlasmaBombard.description>
+  <AD_PlasmaBombard.verbs.Verb_Shoot.label>플라즈마 구포</AD_PlasmaBombard.verbs.Verb_Shoot.label>
+
+  <Bullet_CrucibleCannon.label>크루시블 탄</Bullet_CrucibleCannon.label>
+
+  <AD_CrucibleCannon.label>크루시블 속사포</AD_CrucibleCannon.label>
+  <AD_CrucibleCannon.description>암즈 다이내믹스 M88 “콰이어” 대형 속사 크루시블포
+  
+"한 발로는 충분치 않은 때도 있는 법"
+
+중장비에 장착할 목적으로 설계한 콰이어는 고에너지 집속 에너지 볼트를 지속적으로 퍼붓는 대형 연사식 크루시블포입니다. 시끄럽고 눈이 멀 정도로 요란한데 위력도 장난이 아닙니다. 한 발 한 발 적들이 녹아내리는 모습을 보려고 만든 무기라 할 수 있겠네요.</AD_CrucibleCannon.description>
+  <AD_CrucibleCannon.verbs.Verb_Shoot.label>크루시블 속사포</AD_CrucibleCannon.verbs.Verb_Shoot.label>
+
+</LanguageData>

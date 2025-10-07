@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<sbz_TwoTierDisplayShelf.label>双层货架</sbz_TwoTierDisplayShelf.label>
+	<sbz_TwoTierDisplayShelf.description>可存放多达12种不同物品的货架。</sbz_TwoTierDisplayShelf.description>
+	<sbz_DisplayShelf.label>货架</sbz_DisplayShelf.label>
+	<sbz_DisplayShelf.description>可存放多达6种不同物品的货架。</sbz_DisplayShelf.description>
+	<sbz_SmallDisplayShelf.label>小型货架</sbz_SmallDisplayShelf.label>
+	<sbz_SmallDisplayShelf.description>可存放多达3种不同物品的货架。</sbz_SmallDisplayShelf.description>
+	<sbz_TallDisplayShelf.label>高架</sbz_TallDisplayShelf.label>
+	<sbz_TallDisplayShelf.description>可堆叠存放多达12种不同物品的货架。</sbz_TallDisplayShelf.description>
+	<sbz_NarrowTallDisplayShelf.label>窄高架</sbz_NarrowTallDisplayShelf.label>
+	<sbz_NarrowTallDisplayShelf.description>可堆叠存放多达6种不同物品的货架。</sbz_NarrowTallDisplayShelf.description>
+	<sbz_HangerShelf.label>窄衣橱</sbz_HangerShelf.label>
+	<sbz_HangerShelf.description>可悬挂多达4种不同衣物的衣橱。</sbz_HangerShelf.description>
+	<sbz_WideHangerShelf.label>衣橱</sbz_WideHangerShelf.label>
+	<sbz_WideHangerShelf.description>可悬挂多达8种不同衣物的衣橱。</sbz_WideHangerShelf.description>
+	<sbz_DisplayCabinet.label>陈列柜</sbz_DisplayCabinet.label>
+	<sbz_DisplayCabinet.description>可存放多达8种不同物品的陈列柜。</sbz_DisplayCabinet.description>
+	<sbz_NarrowDisplayCabinet.label>窄陈列柜</sbz_NarrowDisplayCabinet.label>
+	<sbz_NarrowDisplayCabinet.description>可存放多达4种不同物品的陈列柜。</sbz_NarrowDisplayCabinet.description>
+	<sbz_OpenShelf.label>双层搁架</sbz_OpenShelf.label>
+	<sbz_OpenShelf.description>可存放多达12种不同物品的双层搁架。</sbz_OpenShelf.description>
+	<sbz_WeaponRack.label>武器架</sbz_WeaponRack.label>
+	<sbz_WeaponRack.description>可悬挂6把武器的武器架。</sbz_WeaponRack.description>
+	<sbz_HorizontalWeaponRack.label>横式武器架</sbz_HorizontalWeaponRack.label>
+	<sbz_HorizontalWeaponRack.description>可横向悬挂12把武器的武器架。</sbz_HorizontalWeaponRack.description>
+	<sbz_VerticalWeaponRack.label>竖式武器架</sbz_VerticalWeaponRack.label>
+	<sbz_VerticalWeaponRack.description>可纵向悬挂12把武器的武器架。</sbz_VerticalWeaponRack.description>
+	<sbz_Crate.label>大箱子</sbz_Crate.label>
+	<sbz_Crate.description>可存放多达24种不同物品的大型箱子。</sbz_Crate.description>
+	<sbz_SmallCrate.label>小箱子</sbz_SmallCrate.label>
+	<sbz_SmallCrate.description>可存放多达6种不同物品的小型箱子。</sbz_SmallCrate.description>
+	<sbz_MidCrate.label>箱子</sbz_MidCrate.label>
+	<sbz_MidCrate.description>可存放多达12种不同物品的箱子。</sbz_MidCrate.description>
+	<sbz_CorpseSpot.label>尸体存放处</sbz_CorpseSpot.label>
+	<sbz_CorpseSpot.description>可存放12具尸体的场所。</sbz_CorpseSpot.description>
+	<sbz_DisplayTable.label>展示盒</sbz_DisplayTable.label>
+	<sbz_DisplayTable.description>可放置单件物品的展示盒。</sbz_DisplayTable.description>
+	<sbz_Pallet.label>托盘</sbz_Pallet.label>
+	<sbz_Pallet.description>可堆叠存放多达24种不同物品的托盘。</sbz_Pallet.description>
+	<sbz_MiniPallet.label>小托盘</sbz_MiniPallet.label>
+	<sbz_MiniPallet.description>可堆叠存放多达6种不同物品的小型托盘。</sbz_MiniPallet.description>
+	<sbz_MeatHook.label>肉钩</sbz_MeatHook.label>
+	<sbz_MeatHook.description>可悬挂多达12块肉类或尸体的肉钩。</sbz_MeatHook.description>
+	<sbz_TextileRack.label>布料架</sbz_TextileRack.label>
+	<sbz_TextileRack.description>可悬挂多达6种不同布料的布料架。</sbz_TextileRack.description>
+	<sbz_Drum.label>圆桶</sbz_Drum.label>
+	<sbz_Drum.description>可存放多达6种不同物品的圆桶。</sbz_Drum.description>
+	<sbz_Safe.label>保险箱</sbz_Safe.label>
+	<sbz_Safe.description>可存放多达6种不同物品的保险箱。</sbz_Safe.description>
+	
+</LanguageData>

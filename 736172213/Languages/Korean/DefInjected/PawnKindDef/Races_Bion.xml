@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <FPCPeacekeeper.label>연방 피스키퍼</FPCPeacekeeper.label>
+  <FPCPeacekeeper.labelPlural>연방 피스키퍼들</FPCPeacekeeper.labelPlural>
+
+  <FPCPeacemaker.label>연방 피스메이커</FPCPeacemaker.label>
+  <FPCPeacemaker.labelPlural>연방 피스메이커들</FPCPeacemaker.labelPlural>
+
+  <FPCPeacemonger.label>연방 피스몽거</FPCPeacemonger.label>
+  <FPCPeacemonger.labelPlural>연방 피스몽거들</FPCPeacemonger.labelPlural>
+
+  <FPCPeacebringer.label>연방 피스브링어</FPCPeacebringer.label>
+  <FPCPeacebringer.labelPlural>연방 피스브링어</FPCPeacebringer.labelPlural>
+
+  <FPCFederator.label>페더레이터</FPCFederator.label>
+  <FPCFederator.labelPlural>페더레이터들</FPCFederator.labelPlural>
+
+  <FPCSeeker.label>시커</FPCSeeker.label>
+  <FPCSeeker.labelPlural>시커들</FPCSeeker.labelPlural>
+
+
+</LanguageData>

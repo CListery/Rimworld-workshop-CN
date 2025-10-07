@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <MechNeck.label>颈部</MechNeck.label>
+  <MechHead.label>头部</MechHead.label>
+  <MechShoulder.label>肩部</MechShoulder.label>
+  <MechArm.label>手臂</MechArm.label>
+  <MechHand.label>手部</MechHand.label>
+  <MechFinger.label>手指</MechFinger.label>
+  <MechLeg.label>腿部</MechLeg.label>
+  <MechFoot.label>足部</MechFoot.label>
+  <MechEngine.label>引擎</MechEngine.label>
+  <MechThruster.label>推进器</MechThruster.label>
+  <MechTorso.label>主体</MechTorso.label>
+
+</LanguageData>

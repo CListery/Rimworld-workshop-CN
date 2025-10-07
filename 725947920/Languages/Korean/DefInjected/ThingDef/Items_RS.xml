@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <MRSKitR.label>모듈형 소총 체계 전환킷</MRSKitR.label>
+  <MRSKitR.description>"팬서" 모듈형 카빈을 각종 소총 형태로 전환하기 위한 각종 부품들입니다. 이미 제작된 팬서를 다른 형태로 전환하려면 다시 카빈과 제작킷으로 분해해야 합니다.</MRSKitR.description>
+
+  <MRSKitM.label>모듈형 DMR킷</MRSKitM.label>
+  <MRSKitM.description>"팬서" 모듈형 카빈을 DMR 형태로 전환하기 위한 각종 부품들입니다. 이미 제작된 팬서를 전환하려면 다시 카빈과 제작킷으로 분해해야 합니다.</MRSKitM.description>
+
+  <MRSKitS.label>모듈형 기관총킷</MRSKitS.label>
+  <MRSKitS.description>"팬서" 모듈형 카빈을 기관총 형태로 전환하기 위한 각종 부품들입니다. 이미 제작된 팬서를 전환하려면 다시 카빈과 제작킷으로 분해해야 합니다.</MRSKitS.description>
+  
+  <MRSKitH.label>모듈형 가속기 킷</MRSKitH.label>
+  <MRSKitH.description>그레이데일 모듈형 무기 시스템의 첨단 컨버전 킷입니다. 고용량 축전지와 자기 가속 총열 같은 정교한 부품들을 포함하고 있습니다.</MRSKitH.description>
+
+  <MSSKit.label>모듈형 부무장킷</MSSKit.label>
+  <MSSKit.description>"오셀롯" 모듈형 부무장 체계를 제작하기 위한 각종 부품들입니다. 모듈형 부무장 체계를 완성하려면 시간과 부품을 더 소비해야 합니다.</MSSKit.description>
+
+  <MBPSKit.label>모듈형 갑옷킷</MBPSKit.label>
+  <MBPSKit.description>"워리어" 모듈형 장갑 체계를 개조하기 위한 다양한 부품들입니다.</MBPSKit.description>
+  
+</LanguageData>

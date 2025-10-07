@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<Mechsuit.label>메크슈트</Mechsuit.label>
+<Mechsuit.corePart.parts.MechNeck.parts.MechHead.parts.left_sight_sensor.customLabel>오른쪽 시각 센서</Mechsuit.corePart.parts.MechNeck.parts.MechHead.parts.left_sight_sensor.customLabel>
+<Mechsuit.corePart.parts.MechNeck.parts.MechHead.parts.right_sight_sensor.customLabel>왼쪽 시각 센서</Mechsuit.corePart.parts.MechNeck.parts.MechHead.parts.right_sight_sensor.customLabel>
+<Mechsuit.corePart.parts.MechNeck.parts.MechHead.parts.left_hearing_sensor.customLabel>오른쪽 청각 센서</Mechsuit.corePart.parts.MechNeck.parts.MechHead.parts.left_hearing_sensor.customLabel>
+<Mechsuit.corePart.parts.MechNeck.parts.MechHead.parts.right_hearing_sensor.customLabel>왼쪽 청각 센서</Mechsuit.corePart.parts.MechNeck.parts.MechHead.parts.right_hearing_sensor.customLabel>
+<Mechsuit.corePart.parts.left_shoulder.customLabel>오른쪽 어깨</Mechsuit.corePart.parts.left_shoulder.customLabel>
+<Mechsuit.corePart.parts.left_shoulder.parts.left_arm.customLabel>오른쪽 팔</Mechsuit.corePart.parts.left_shoulder.parts.left_arm.customLabel>
+<Mechsuit.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>오른쪽 손</Mechsuit.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>
+<Mechsuit.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>오른쪽 새끼손가락</Mechsuit.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>
+<Mechsuit.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>오른쪽 가운데손가락</Mechsuit.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>
+<Mechsuit.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>오른쪽 집게손가락</Mechsuit.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>
+<Mechsuit.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>오른쪽 엄지손가락</Mechsuit.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>
+<Mechsuit.corePart.parts.right_mechanical_shoulder.customLabel>왼쪽 어깨</Mechsuit.corePart.parts.right_mechanical_shoulder.customLabel>
+<Mechsuit.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>왼쪽 팔</Mechsuit.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>
+<Mechsuit.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>왼쪽 손</Mechsuit.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>
+<Mechsuit.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>왼쪽 새끼손가락</Mechsuit.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>
+<Mechsuit.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>왼쪽 가운데손가락</Mechsuit.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>
+<Mechsuit.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>왼쪽 집게손가락</Mechsuit.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>
+<Mechsuit.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>왼쪽 엄지손가락</Mechsuit.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>
+<Mechsuit.corePart.parts.left_leg.customLabel>오른쪽 다리</Mechsuit.corePart.parts.left_leg.customLabel>
+<Mechsuit.corePart.parts.left_leg.parts.left_foot.customLabel>오른쪽 발</Mechsuit.corePart.parts.left_leg.parts.left_foot.customLabel>
+<Mechsuit.corePart.parts.right_leg.customLabel>왼쪽 다리</Mechsuit.corePart.parts.right_leg.customLabel>
+<Mechsuit.corePart.parts.right_leg.parts.right_foot.customLabel>왼쪽 발</Mechsuit.corePart.parts.right_leg.parts.right_foot.customLabel>
+<Biodrone.label>바이온</Biodrone.label>
+<Biodrone.corePart.parts.MechNeck.parts.MechHead.parts.left_sight_sensor.customLabel>오른쪽 시각 센서</Biodrone.corePart.parts.MechNeck.parts.MechHead.parts.left_sight_sensor.customLabel>
+<Biodrone.corePart.parts.MechNeck.parts.MechHead.parts.right_sight_sensor.customLabel>왼쪽 시각 센서</Biodrone.corePart.parts.MechNeck.parts.MechHead.parts.right_sight_sensor.customLabel>
+<Biodrone.corePart.parts.MechNeck.parts.MechHead.parts.left_hearing_sensor.customLabel>오른쪽 청각 센서</Biodrone.corePart.parts.MechNeck.parts.MechHead.parts.left_hearing_sensor.customLabel>
+<Biodrone.corePart.parts.MechNeck.parts.MechHead.parts.right_hearing_sensor.customLabel>왼쪽 청각 센서</Biodrone.corePart.parts.MechNeck.parts.MechHead.parts.right_hearing_sensor.customLabel>
+<Biodrone.corePart.parts.left_shoulder.customLabel>오른쪽 어깨</Biodrone.corePart.parts.left_shoulder.customLabel>
+<Biodrone.corePart.parts.left_shoulder.parts.left_arm.customLabel>오른쪽 팔</Biodrone.corePart.parts.left_shoulder.parts.left_arm.customLabel>
+<Biodrone.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>오른쪽 손</Biodrone.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>
+<Biodrone.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>오른쪽 새끼손가락</Biodrone.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>
+<Biodrone.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>오른쪽 가운데손가락</Biodrone.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>
+<Biodrone.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>오른쪽 집게손가락</Biodrone.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>
+<Biodrone.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>오른쪽 엄지손가락</Biodrone.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>
+<Biodrone.corePart.parts.right_mechanical_shoulder.customLabel>왼쪽 어깨</Biodrone.corePart.parts.right_mechanical_shoulder.customLabel>
+<Biodrone.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>왼쪽 팔</Biodrone.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>
+<Biodrone.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>왼쪽 손</Biodrone.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>
+<Biodrone.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>왼쪽 새끼손가락</Biodrone.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>
+<Biodrone.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>왼쪽 가운데손가락</Biodrone.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>
+<Biodrone.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>왼쪽 집게손가락</Biodrone.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>
+<Biodrone.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>왼쪽 엄지손가락</Biodrone.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>
+<Biodrone.corePart.parts.left_engine.customLabel>오른쪽 엔진</Biodrone.corePart.parts.left_engine.customLabel>
+<Biodrone.corePart.parts.left_engine.parts.left_thruster.customLabel>오른쪽 스러스터</Biodrone.corePart.parts.left_engine.parts.left_thruster.customLabel>
+<Biodrone.corePart.parts.right_engine.customLabel>왼쪽 엔진</Biodrone.corePart.parts.right_engine.customLabel>
+<Biodrone.corePart.parts.right_engine.parts.right_thruster.customLabel>왼쪽 스러스터</Biodrone.corePart.parts.right_engine.parts.right_thruster.customLabel>
+</LanguageData>

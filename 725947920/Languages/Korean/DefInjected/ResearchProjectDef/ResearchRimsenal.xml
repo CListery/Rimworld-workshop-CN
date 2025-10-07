@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ShardTech.label>결정 구조 주조</ShardTech.label>
+  <ShardTech.description>파편 병기를 비롯한 연화 정밀제 장비를 연구합니다.</ShardTech.description>
+
+  <MicrowaveTech.label>극초단파 방출기</MicrowaveTech.label>
+  <MicrowaveTech.description>극초단파 병기를 제작하기 위해 필요한 연구 과제입니다.</MicrowaveTech.description>
+
+  <MoltenTech.label>자기 용해로</MoltenTech.label>
+  <MoltenTech.description>용해 병기를 비롯한 요튠 인터스텔라제 장비를 연구합니다.</MoltenTech.description>
+
+  <SiegeTech.label>공성 병기</SiegeTech.label>
+  <SiegeTech.description>도수 운반용 공성포를 연구합니다.</SiegeTech.description>
+
+  <KineticTech.label>운동량 보존젤</KineticTech.label>
+  <KineticTech.description>키네틱 병기를 비롯한 티시폰 엔터프라이즈제 장비를 연구합니다.</KineticTech.description>
+
+  <FocusTech.label>운동 에너지 집속 기술</FocusTech.label>
+  <FocusTech.description>특이점 투사기와 키네틱 랜스를 제작하기 위한 선행 기술입니다.</FocusTech.description>
+
+  <DefenceTech.label>모듈식 장비 제작 체계</DefenceTech.label>
+  <DefenceTech.description>모듈형 병기를 비롯한 그레이데일 디펜스제 장비를 연구합니다.</DefenceTech.description>
+
+
+</LanguageData>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Furnace.label>熔炉</Furnace.label>
+  <Furnace.description>火炉：将房间加热到极端温度以引发燃烧的火炉，或作为大型室内空间（如地下建筑群）的加热器。</Furnace.description>
+
+  <ThermalVent.label>工业通风</ThermalVent.label>
+  <ThermalVent.description>在高温环境中用于平衡温度的工业排气口。</ThermalVent.description>
+
+</LanguageData>

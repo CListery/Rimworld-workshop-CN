@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+
+  <NamerIdeoFederation.rulePack.rulesStrings.0>r_ideoName->연방주의</NamerIdeoFederation.rulePack.rulesStrings.0>
+  <NamerIdeoFederation.rulePack.rulesStrings.1>r_ideoAdjective->연방주의적</NamerIdeoFederation.rulePack.rulesStrings.1>
+  <NamerIdeoFederation.rulePack.rulesStrings.2>r_memberName->연방주의자</NamerIdeoFederation.rulePack.rulesStrings.2>
+  
+  <NamerDeityFederation.rulePack.rulesStrings.0>제1 공리</NamerDeityFederation.rulePack.rulesStrings.0>
+  
+
+  
+  
+  
+<Federalism.label>연방주의</Federalism.label>
+
+
+</Defs>

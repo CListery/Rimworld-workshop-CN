@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <FPCAuxiliary.label>联邦辅助兵</FPCAuxiliary.label>
+  <FPCAuxiliary.labelPlural>联邦辅助兵们</FPCAuxiliary.labelPlural>
+  <FPCBomber.label>联邦自爆兵</FPCBomber.label>
+  <FPCBomber.labelPlural>联邦自爆兵们</FPCBomber.labelPlural>
+  <FPCCommander.label>联邦指挥官</FPCCommander.label>
+  <FPCCommander.labelPlural>联邦指挥官们</FPCCommander.labelPlural>
+  <FPCAssassin.label>联邦刺客</FPCAssassin.label>
+  <FPCAssassin.labelPlural>联邦刺客们</FPCAssassin.labelPlural>
+  <FPCUnityGuard.label>统合守护者</FPCUnityGuard.label>
+  <FPCUnityGuard.labelPlural>统合守护者们</FPCUnityGuard.labelPlural>
+
+</LanguageData>

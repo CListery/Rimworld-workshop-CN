@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<HaulDefensePackToBlueprint>部署防御工事</HaulDefensePackToBlueprint>
+	<HaulDefensePackToBlueprintDesc>将装备的防御工事包部署到需要的位置。使用此命令后，角色将自动卸下装备并进行搬运。</HaulDefensePackToBlueprintDesc>
+</LanguageData>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <Harvester.label>熔炉收割者</Harvester.label>
+  <Harvester.description>这类熔炉速射炮固定阵地被称为"收割者"，名副其实地能在瞬间扫清敌人。</Harvester.description>
+  <Frame_Harvester.description>这类熔炉速射炮固定阵地被称为"收割者"，名副其实地能在瞬间扫清敌人。</Frame_Harvester.description>
+  <Harmonizer.label>等离子轨道炮</Harmonizer.label>
+  <Harmonizer.description>"谐调者"等离子轨道炮是远程固定炮台，能倾泻蕴含金属等离子体的磁场球体。无需额外炮弹但消耗巨大电力。</Harmonizer.description>
+  <Frame_Harmonizer.description>"谐调者"等离子轨道炮是远程固定炮台，能倾泻蕴含金属等离子体的磁场球体。无需额外炮弹但消耗巨大电力。</Frame_Harmonizer.description>
+
+
+</LanguageData>

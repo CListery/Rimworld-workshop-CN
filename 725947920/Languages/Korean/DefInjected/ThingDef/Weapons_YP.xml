@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Bullet_SeoLi.label>결정 파편</Bullet_SeoLi.label>
+
+  <YP_SeoLi.label>파편 소총</YP_SeoLi.label>
+  <YP_SeoLi.description>고급 단거리 돌격 소총입니다. 낮은 피해량의 발사체를 빠르게 연사합니다. 장갑 관통력이 높으나 저지력은 없다시피 합니다.  
+  
+연화정밀 파편 소총 모델88c. '서리'.
+
+문제는 해결보다 처분이 싸게 먹히는 법.
+
+88c형 “서리”는 얇은 탄소 결정 파편을 무시무시한 속도로 퍼붓는 근접 전투용 첨단 전투 플랫폼입니다. 개별 파편의 운동에너지는 낮으나 매우 날카로운 파편을 어마어마한 숫자로 퍼붓기 때문에 대부분의 현대식 개인 방호구를 간단히 관통할 수 있습니다. 시가지 내 타격 작전 용도로 설계한 소총으로, 사거리와 제압력 대신 관통력과 연사속도를 선택했습니다. 망설임이 곧 죽음을 의미하는 상황에 매우 유용합니다. 
+
+연화정밀: 효율은 영원합니다.</YP_SeoLi.description>
+  <YP_SeoLi.tools.stock.label>개머리판</YP_SeoLi.tools.stock.label>
+  <YP_SeoLi.tools.barrel.label>총열</YP_SeoLi.tools.barrel.label>
+
+  <Bullet_SagPung.label>나노 군집</Bullet_SagPung.label>
+
+  <YP_SagPung.label>군집총</YP_SagPung.label>
+  <YP_SagPung.description>매우 명중률이 높고 사거리가 짧은 (일종의) 산탄총입니다. 어느 상황에서나 무지막지한 명중률을 발휘하나, 장갑 관통력이 낮고 화력도 별볼일 없어 중장갑 대상으로는 쓸모가 떨어집니다.
+  
+연화정밀 나노 군체 방출기 모델 1331a '삭풍'.
+
+도망칠 수는 있다. 멀리 가진 못할 뿐.
+
+삭풍은 정밀 유도형 메카나이트 군체를 방출하는 근거리 살상용 무기입니다. 재래식 산탄총과 달리 무지막지한 화력이 아니라 명중률에 중점을 둔 무기입니다. 적응형 메카나이트 군집은 목표를 철저하고 집요하게 추적합니다. 장갑 관통력과 피해량은 낮지만, 무시무시한 명중률이 약점을 보완합니다. 피할 수도, 숨을 수도, 도망칠 수도 없습니다. 삭풍은 갑옷을 박살내는 무기가 아니라 갑옷 아래 연약한 살점들을 뜯어내는 무기입니다.
+
+연화정밀: 깔끔하게 미래를 치워드립니다.</YP_SagPung.description>
+  <YP_SagPung.tools.stock.label>개머리판</YP_SagPung.tools.stock.label>
+  <YP_SagPung.tools.barrel.label>총열</YP_SagPung.tools.barrel.label>
+
+  <Bullet_SangAe.label>폭발성 가시탄</Bullet_SangAe.label>
+
+  <YP_SangAe.label>가시포</YP_SangAe.label>
+  <YP_SangAe.description>폭발성 가시를 발사하는 대장갑 소총입니다. 발사체는 명중 후 곧 폭발합니다.
+  
+연화정밀 폭발성 결정체 가속기 모델 723a '상애(서리 아지랑이)'.
+
+터질 때까지 잠시만 기다려 주세요.
+
+상애는 폭발성 화합물로 제작한 날카로운 결정 크리스탈을 발사합니다. 각 발사체는 목표에 명중한 후 조금 뒤 폭발하여 관통력과 내부 파괴를 최대화하죠. 재래식 대장갑 장비와 달리 상애는 연사속도가 높은 편입니다. 기동성을 희생하지 않고서도 지속적인 화력 투사가 가능하죠. 다양한 전투 상황에서 중무장한 적과 상대할 때, 연화정밀이 가장 먼저 꺼내드는 수단이 된 것도 괜한 일이 아닙니다.
+
+연화정밀: 그 무엇도 영원할 수 없습니다.</YP_SangAe.description>
+  <YP_SangAe.tools.stock.label>개머리판</YP_SangAe.tools.stock.label>
+  <YP_SangAe.tools.barrel.label>총열</YP_SangAe.tools.barrel.label>
+
+  <Bullet_SeolHwa.label>결정 파편</Bullet_SeolHwa.label>
+
+  <YP_SeolHwa.label>파편 권총</YP_SeolHwa.label>
+  <YP_SeolHwa.description>뛰어난 연사속도와 훌륭한 장갑 관통 능력을 자랑하는 근거리 화기입니다. 하지만 극도로 짧은 사거리와 낮은 저지력 덕에 사용자도 큰 위험을 감수해야합니다.  
+  
+연화정밀 초고속 파편 사출기 모델 61t. '설화'.
+
+아리땁게 쏟아지는 아수라장.
+
+본래 개인 방어용 화기로 설계된 모델 61t 설화는 출시되자마자 그 한계를 넘어섰습니다. 아찔할 정도로 빠른 연사속도로 악명 높고, 기밀 제거, 은밀 숙청, 고위 인사 청산 등 다양한 고위험 임무에서 필수 장비입니다. 두께 121㎛의 초박형 결정 조각을 발사하는데, 이 파편은 목표에 닿으면 면도날처럼 날카로운 프랙탈 조각으로 파열되어 내부 손상을 극대화하고 과관통은 최소화합니다. 사거리와 탄환 한 발당 제압력은 낮지만, 관통력과 엄청난 발사량 덕분에 밀폐된 환경에선 그 단점이 문제가 되지 않습니다.
+
+연화정밀: 1초 조차 너무 긴 때를 위해.</YP_SeolHwa.description>
+  <YP_SeolHwa.tools.grip.label>손잡이</YP_SeolHwa.tools.grip.label>
+  <YP_SeolHwa.tools.blade.label>칼날</YP_SeolHwa.tools.blade.label>
+  
+  <Bullet_GeugGwang.label>극초단파</Bullet_GeugGwang.label>
+
+  <YP_GeugGwang.label>극초단파 방출기</YP_GeugGwang.label>
+  <YP_GeugGwang.description>말 그대로 적을 불타게 만드는 비살상 범위 제압 화기입니다. 피해는 주지 않으나 생체 목표물에 불을 붙여 사방팔방 날뛰게 만듭니다.
+  
+연화정밀 극초단파 방출기 모델 7r. '극광'. 
+
+피도 흔적도 없다. 오로지 비명뿐.
+
+모델 7r 극광은 장거리 지역 거부 및 제압 체계입니다. 일단은 비살상 장비인데, 고도로 집중된 밀리미터파를 방출해 순식간에 피부의 수분을 진동시키죠. 목표에 영구적인 외상을 남기지 않으면서도 몸을 가누지 못할 만큼 끔찍한 산채로 타들어가는 고통을 안깁니다. 무기물 상대로는 아무 쓸모가 없지만, 적 진형을 무너뜨리고, 군중을 흩뜨리며, 유기체 적을 죽이지 않고 제압하는 데 있어 탁월합니다. 대상은 대개 저항을 포기하고 몸에 붙은 불을 끄려 버둥거릴테니까요.
+
+연화정밀: 책임 없는 통제.</YP_GeugGwang.description>
+  <YP_GeugGwang.tools.stock.label>개머리판</YP_GeugGwang.tools.stock.label>
+  <YP_GeugGwang.tools.barrel.label>총열</YP_GeugGwang.tools.barrel.label>
+  
+  <Bullet_VectorShot.label>스마트탄</Bullet_VectorShot.label>
+
+  <YP_VectorShot.label>벡터샷</YP_VectorShot.label>
+  <YP_VectorShot.description>간접 사격이 가능한 특수화기입니다. 탄환이 박격포탄과 같은 시스템으로 작동합니다. 벽을 넘어서 공격할 수 있지만, 산악 지붕 아래에서는 사격이 불가능하다는 뜻입니다.
+  
+연화정밀 스마트 발사체 사출 체계 모델 2357b. '누리(우박)'.
+  
+벽은 의미 없습니다.
+
+누리는 조밀한 시가지에서 사용하기 위해 만든 지형 정밀 간접 사격 병기입니다. 높은 발사각으로 스마트 유도 자탄을 발사해서 직접 상대를 바라보지 않고도 엄폐물이나 건물 안에 숨은 목표를 타격할 수 있죠. 각 스마트 볼트는 다중 파장 목표 조준 장치와 경로 획득 논리 체계를 탑재해서 날아가는 도중 궤도를 바꿔 적을 내리찍습니다. 하지만 탄이 높은 포물선 형태로 날아가기 때문에 지하 환경에서 사용하기는 어렵습니다.
+
+연화정밀: 숨을 곳을 남기지 않습니다.</YP_VectorShot.description>
+  <YP_VectorShot.tools.stock.label>개머리판</YP_VectorShot.tools.stock.label>
+  <YP_VectorShot.tools.barrel.label>총열</YP_VectorShot.tools.barrel.label>
+
+
+</LanguageData>

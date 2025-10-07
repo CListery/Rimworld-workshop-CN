@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Injuries -->
+
+  <Torn.label>撕裂伤</Torn.label>
+  <Torn.comps.HediffComp_TendDuration.labelTendedWell>绷带包扎</Torn.comps.HediffComp_TendDuration.labelTendedWell>
+  <Torn.comps.HediffComp_TendDuration.labelTendedWellInner>缝合处理</Torn.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <Torn.comps.HediffComp_TendDuration.labelSolidTendedWell>接合处理</Torn.comps.HediffComp_TendDuration.labelSolidTendedWell>
+  <Torn.comps.HediffComp_GetsPermanent.permanentLabel>撕裂疤痕</Torn.comps.HediffComp_GetsPermanent.permanentLabel>
+  <Torn.injuryProps.destroyedLabel>组织撕裂</Torn.injuryProps.destroyedLabel>
+  <Torn.injuryProps.destroyedOutLabel>组织撕脱</Torn.injuryProps.destroyedOutLabel>
+  <Torn.labelNoun>撕裂</Torn.labelNoun>
+  <Torn.labelNounPretty>{1}的{0}</Torn.labelNounPretty>
+
+</LanguageData>

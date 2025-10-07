@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <FedSuit.label>联邦跳伞服</FedSuit.label>
+  <FedSuit.description>由含钷合成纤维制成的联邦军人制服。</FedSuit.description>
+  <Apparel_Judicator.label>防暴服</Apparel_Judicator.label>
+  <Apparel_Judicator.description>阿姆斯戴纳米克斯为联邦人类指挥官设计的"审判官"防暴服。只要能承受旁人异样目光，这确实是出色的个人防护装备。</Apparel_Judicator.description>
+  <Apparel_JudicatorH.label>防暴头盔</Apparel_JudicatorH.label>
+  <Apparel_JudicatorH.description>联邦维和部队指挥官头盔。坚固耐用，但佩戴时会因联邦的"威名"而引人侧目。</Apparel_JudicatorH.description>
+  <Apparel_MarksmanGear.label>狙击服</Apparel_MarksmanGear.label>
+  <Apparel_MarksmanGear.description>阿姆斯戴纳米克斯"定罪者"狙击服。关节稳定装置确保稳固瞄准。联邦和平使者暗杀分队的标准装备。</Apparel_MarksmanGear.description>
+  <Apparel_MarksmanGearH.label>狙击头盔</Apparel_MarksmanGearH.label>
+  <Apparel_MarksmanGearH.description>"定罪者"狙击服头盔。内置瞄准辅助系统确保精准射击。</Apparel_MarksmanGearH.description>
+  <Apparel_UGCuirass.label>统合守护者胸甲</Apparel_UGCuirass.label>
+  <Apparel_UGCuirass.description>联邦统合守护者部队的坚固制式护甲。</Apparel_UGCuirass.description>
+  <Apparel_UGHelmet.label>统合守护者头盔</Apparel_UGHelmet.label>
+  <Apparel_UGHelmet.description>联邦统合守护者部队的坚固头盔。</Apparel_UGHelmet.description>
+  <Apparel_UGCloak.label>统合守护者披风</Apparel_UGCloak.label>
+  <Apparel_UGCloak.description>联邦统合守护者部队的制式披风。与其说是实用服装，不如说是礼服更恰当。</Apparel_UGCloak.description>
+
+
+</LanguageData>

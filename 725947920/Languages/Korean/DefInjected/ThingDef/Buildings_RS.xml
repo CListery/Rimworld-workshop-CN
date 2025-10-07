@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <GDTable.label>장비 조립 시설</GDTable.label>
+  <GDTable.description>그레이데일제 장비를 제작 분해하기 위한 필수 설비가 포함된 테이블입니다.</GDTable.description>
+  
+  <YPTable.label>결정 구조 주조소</YPTable.label>
+  <YPTable.description>연화 정밀제 장비를 제작하기 위한 필수 시설입니다.</YPTable.description>
+  
+  <JITable.label>자기 단조장</JITable.label>
+  <JITable.description>요튠제 장비를 제작하기 위한 필수 시설입니다.</JITable.description>
+  
+  <TETable.label>물리량 조작 설비</TETable.label>
+  <TETable.description>티시폰제 장비를 제작하기 위한 필수 시설입니다.</TETable.description>
+
+</LanguageData>

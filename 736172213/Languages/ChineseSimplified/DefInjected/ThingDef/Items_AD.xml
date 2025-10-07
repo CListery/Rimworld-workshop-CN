@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CrucibleCore.label>熔炉核心</CrucibleCore.label>
+  <CrucibleCore.description>能够以极小能量损耗实现热能-物质相互转换的能量熔炉技术，是联邦武器工程的基石。生产联邦装备需要足量的熔炉核心。</CrucibleCore.description>
+  <Foerum.label>钷金属</Foerum.label>
+  <Foerum.description>联邦广泛使用的"联邦合金"是一种轻质超硬复合材料。由于钷金属比传统塑料更易加工，在联邦几乎无处不在。说实话，这种材料的分子结构确实容易受钝器冲击破坏——但说真的，战场上遭遇这种原始攻击的几率能有多大？野蛮人的棍棒吗？</Foerum.description>
+  <Foerum.stuffProps.stuffAdjective>钷金属</Foerum.stuffProps.stuffAdjective>
+</LanguageData>

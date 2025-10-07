@@ -1,0 +1,198 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<!-- Rimsenal - Core DLC Jump patch -->
+
+	<!-- Drop Suit -->
+
+	<Operation Class="PatchOperationFindMod">
+		<success>Always</success>
+		<mods>
+	<!-- Check Mod name or workshop ID written in PublishedFileId.txt (Confirm existence of other Mod from this Mod) -->
+			<li>Royalty</li>
+		</mods>
+		<nomatch Class="PatchOperationRemove">
+			<xpath>*/thingDef[defName = "Apparel_Dropsuit"]/statBases/JumpRange</xpath>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationFindMod">
+		<success>Always</success>
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<nomatch Class="PatchOperationRemove">
+			<xpath>*/thingDef[defName = "Apparel_Dropsuit"]/comps</xpath>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationFindMod">
+		<success>Always</success>
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<nomatch Class="PatchOperationRemove">
+			<xpath>*/thingDef[defName = "Apparel_Dropsuit"]/verbs</xpath>
+		</nomatch>
+	</Operation>
+
+
+	<!-- Strike Suit -->
+
+	<Operation Class="PatchOperationFindMod">
+		<success>Always</success>
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<nomatch Class="PatchOperationRemove">
+			<xpath>*/thingDef[defName = "Apparel_Strikesuit"]/statBases/JumpRange</xpath>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationFindMod">
+		<success>Always</success>
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<nomatch Class="PatchOperationRemove">
+			<xpath>*/thingDef[defName = "Apparel_Strikesuit"]/comps</xpath>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationFindMod">
+		<success>Always</success>
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<nomatch Class="PatchOperationRemove">
+			<xpath>*/thingDef[defName = "Apparel_Strikesuit"]/verbs</xpath>
+		</nomatch>
+	</Operation>
+
+
+	<!-- Rimsenal - Core DLC Assault Armor EMPGranade patch -->
+
+	<Operation Class="PatchOperationFindMod">
+		<success>Always</success>
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<nomatch Class="PatchOperationRemove">
+			<xpath>*/thingDef[defName = "Apparel_AssaultArmor"]/comps</xpath>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationFindMod">
+		<success>Always</success>
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<nomatch Class="PatchOperationRemove">
+			<xpath>*/thingDef[defName = "Apparel_AssaultArmor"]/verbs</xpath>
+		</nomatch>
+	</Operation>
+	
+	<!-- Rimsenal - Core DLC Korp patch -->
+		
+	<Operation Class="PatchOperationFindMod">
+		<success>Always</success>
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<nomatch Class="PatchOperationRemove">
+			<xpath>*/thingDef[defName = "Apparel_Korp"]/comps</xpath>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationFindMod">
+		<success>Always</success>
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<nomatch Class="PatchOperationRemove">
+			<xpath>*/thingDef[defName = "Apparel_Korp"]/verbs</xpath>
+		</nomatch>
+	</Operation>
+
+
+	<!-- Rimsenal - Core Shard pistol patch -->
+		
+	<Operation Class="PatchOperationFindMod">
+		<success>Always</success>
+		<mods>
+			<li>Dual Wield</li>
+		</mods>
+		<match Class="PatchOperationReplace">
+			<xpath>*/thingDef[defName = "YP_SeolHwa"]</xpath>
+			<value>
+  <thingDef ParentName="BaseYPGun">
+    <defName>YP_SeolHwa</defName>
+    <label>shard pistol</label>
+    <description>Close combat firearms with high fire-rates and good armor-piercing capability. Its downsides are short range and low stopping power.
+
+Yeonhwa Precision Hyper Rapid Shard Accelerator model 61t. 'SeolHwa(Snow blossom)'.
+
+Originally built to personal defense weapon, this pistol's hair-raising fire rates carved countless bloody legends in corridors of the corporation world. The 121㎛ thickness crystalline shard of the pistol is designed to break in sharp fractal form when hit the target, causing maximum damage.</description>
+    <graphicData>
+      <texPath>Things/A16/ShardPistol</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>InteractYPWeapons</soundInteract>
+    <statBases>
+      <Mass>1.52</Mass>
+      <WorkToMake>25500</WorkToMake>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.90</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.15</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+    <weaponClasses>
+      <li>RangedLight</li>
+      <li>ShortShots</li>
+    </weaponClasses>
+    <costList>
+      <Plasteel>20</Plasteel>
+      <ComponentSpacer>1</ComponentSpacer>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_SeolHwa</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>12</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>2</ticksBetweenBurstShots>
+        <soundCast>RS_ShotShard</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>3</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>1.8</cooldownTime>
+      </li>
+      <li>
+        <label>blade</label>
+        <capacities>
+          <li>Cut</li>
+          <li>Poke</li>
+        </capacities>
+        <power>10</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+    </tools>
+  </thingDef>
+			</value>
+		</match>
+	</Operation>
+
+
+</Patch>

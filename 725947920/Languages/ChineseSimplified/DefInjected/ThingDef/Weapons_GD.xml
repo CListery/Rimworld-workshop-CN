@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Bullet_MSST.label>高速穿甲弹</Bullet_MSST.label>
+
+  <GD_MSST.label>模块化三管手枪</GD_MSST.label>
+  <GD_MSST.description>穿甲能力高的标准手枪。每次发射三发子弹。
+  
+  灰谷防卫ATX10"虎猫"系列模块化副武器系统，标准三管手枪版本。
+  
+  与山猫战术手枪等传统手枪不同，该手枪使用管式枪管兼弹匣和电击发弹药。几乎同时发射三发穿甲弹。</GD_MSST.description>
+  <GD_MSST.tools.grip.label>握把</GD_MSST.tools.grip.label>
+  <GD_MSST.tools.barrel.label>枪管</GD_MSST.tools.barrel.label>
+  
+  <Bullet_MSSS.label>霰弹</Bullet_MSSS.label>
+  
+  <GD_MSSS.label>模块化速射手枪</GD_MSSS.label>
+  <GD_MSSS.description>短距离弹幕喷射器。用庞大的弹药数量弥补平庸的火力。
+  
+  灰谷防卫ATX10"虎猫"系列模块化副武器系统，速射手枪版本。
+  
+  从弹匣兼枪管中高速倾泻大量穿甲镖的速射手枪。</GD_MSSS.description>
+  <GD_MSSS.tools.grip.label>握把</GD_MSSS.tools.grip.label>
+  <GD_MSSS.tools.barrel.label>枪管</GD_MSSS.tools.barrel.label>
+  
+  <Bullet_MSSF.label>小型榴弹</Bullet_MSSF.label>
+  
+  <GD_MSSF.label>模块化榴弹手枪</GD_MSSF.label>
+  <GD_MSSF.description>比手投更远的轻型榴弹发射器。
+  
+  灰谷防卫ATX10"虎猫"系列模块化副武器系统，榴弹手枪版本。
+  
+  灰谷防卫"虎猫"模块化副武器系统的榴弹手枪型号。原本设计为信号弹发射器，但很快转为杀伤用途，现在发射破片榴弹。</GD_MSSF.description>
+  <GD_MSSF.tools.grip.label>握把</GD_MSSF.tools.grip.label>
+  <GD_MSSF.tools.barrel.label>枪管</GD_MSSF.tools.barrel.label>
+  
+  <Bullet_MSSH.label>手枪发射体</Bullet_MSSH.label>
+  
+  <GD_MSSH.label>模块化混合手枪</GD_MSSH.label>
+  <GD_MSSH.description>具备速射功能的高级手枪。整体性能较高。
+  
+  灰谷防卫ATX10-A"极地虎猫"混合手枪。
+  
+  虎猫模块化副武器系统中最尖端的"极地虎猫"版本，通过电磁混合射击机制发射强力穿甲弹。设计特性使得混合手枪无法拆解为模块化副武器系统。</GD_MSSH.description>
+  <GD_MSSH.tools.grip.label>握把</GD_MSSH.tools.grip.label>
+  <GD_MSSH.tools.barrel.label>枪管</GD_MSSH.tools.barrel.label>
+  
+  <Bullet_TacticalPistol.label>高速穿甲弹</Bullet_TacticalPistol.label>
+  
+  <GD_TacticalPistol.label>安保手枪</GD_TacticalPistol.label>
+  <GD_TacticalPistol.description>发射穿甲弹的标准手枪。
+  
+  灰谷防卫ATX8"山猫"轻型个人防卫武器。
+  
+  坚固可靠的高性能战术手枪。灰谷财团在开发了更通用的虎猫系列后，已将此武器从警卫部队标准配发清单中移除，但因可靠性高仍被广泛使用。</GD_TacticalPistol.description>
+  <GD_TacticalPistol.tools.grip.label>握把</GD_TacticalPistol.tools.grip.label>
+  <GD_TacticalPistol.tools.barrel.label>枪管</GD_TacticalPistol.tools.barrel.label>
+  
+  <Bullet_ModularRifle.label>步枪弹</Bullet_ModularRifle.label>
+  
+  <GD_ModularCarbine.label>模块化卡宾枪</GD_ModularCarbine.label>
+  <GD_ModularCarbine.description>适合近战战斗的卡宾步枪。可在灰谷装备组装设施中将模块化步枪套件与此卡宾枪结合，制造其他模块化步枪系统武器。
+  
+  灰谷防卫ATR-12"黑豹"模块化步枪系统第六代，卡宾枪版本。
+  
+  虽然常被当作其他模块化步枪系统的材料，但这把卡宾枪本身也是不错的近战武器。坚固简单的设计使其深受安保部队喜爱。</GD_ModularCarbine.description>
+  <GD_ModularCarbine.tools.stock.label>枪托</GD_ModularCarbine.tools.stock.label>
+  <GD_ModularCarbine.tools.barrel.label>枪管</GD_ModularCarbine.tools.barrel.label>
+  
+  <GD_ModularRifle.label>模块化步枪</GD_ModularRifle.label>
+  <GD_ModularRifle.description>全能突击步枪。可在灰谷装备组装设施中拆解为模块化卡宾枪和步枪套件。
+  
+  灰谷防卫ATR-12"黑豹"模块化步枪系统第六代，突击步枪版本。
+  
+  使用无壳弹的多功能步枪。设计坚固简单，在边疆民兵中极受欢迎。枪管下方配备了微型导弹发射器。</GD_ModularRifle.description>
+  <GD_ModularRifle.tools.stock.label>枪托</GD_ModularRifle.tools.stock.label>
+  <GD_ModularRifle.tools.barrel.label>枪管</GD_ModularRifle.tools.barrel.label>
+  
+  <GD_ModularRifle.comps.0.chargeNoun>微型导弹</GD_ModularRifle.comps.0.chargeNoun>
+  <Proj_MicroMissile.label>微型导弹</Proj_MicroMissile.label>
+  <MicroMissileLauncher.label>发射微型导弹</MicroMissileLauncher.label>
+  <MicroMissileLauncher.description>向目标位置发射微型导弹。</MicroMissileLauncher.description>
+  
+  <Bullet_ModularDMR.label>步枪弹</Bullet_ModularDMR.label>
+  
+  <GD_ModularDMR.label>模块化精确射手步枪</GD_ModularDMR.label>
+  <GD_ModularDMR.description>威力较低但射速快的轻型狙击武器。适合打了就跑的战术。可在灰谷装备组装设施中拆解为模块化卡宾枪和精确射手步枪套件。
+  
+  灰谷防卫ATR-12"黑豹"模块化步枪系统第六代，精确射手步枪版本。
+  
+  为精确火力支援设计的精确射手步枪。也适用于狩猎。</GD_ModularDMR.description>
+  <GD_ModularDMR.tools.stock.label>枪托</GD_ModularDMR.tools.stock.label>
+  <GD_ModularDMR.tools.barrel.label>枪管</GD_ModularDMR.tools.barrel.label>
+  
+  <GD_ModularLMG.label>模块化轻机枪</GD_ModularLMG.label>
+  <GD_ModularLMG.description>射程比基础轻机枪更长的自动武器。比突击步枪发射更多子弹，但射击间隔较长，更适合支援而非突击。可在灰谷装备组装设施中拆解为模块化卡宾枪和轻机枪套件。
+  
+  灰谷防卫ATR-12"黑豹"模块化步枪系统第六代，轻机枪版本。
+  
+  设计坚固的轻机枪，适合通过持续火力支援部队。</GD_ModularLMG.description>
+  <GD_ModularLMG.tools.stock.label>枪托</GD_ModularLMG.tools.stock.label>
+  <GD_ModularLMG.tools.barrel.label>枪管</GD_ModularLMG.tools.barrel.label>
+  
+  <Bullet_MRSH.label>步枪发射体</Bullet_MRSH.label>
+  
+  <GD_HybridRifle.label>模块化混合步枪</GD_HybridRifle.label>
+  <GD_HybridRifle.description>多用途高级步枪。比标准电磁步枪穿甲能力更高，射弹数量更多。但停止力和火力较低。
+  
+  灰谷防卫ATR-12"黑豹"模块化步枪系统第六代mod.5"沙漠黑豹"混合步枪。
+  
+  此型号与其他黑豹MRS不同，为增强火力和穿甲能力增设了额外射击机制。击发后沿枪管电磁感应线圈加速的步枪发射体以极高速度从枪口射出。</GD_HybridRifle.description>
+  <GD_HybridRifle.tools.stock.label>枪托</GD_HybridRifle.tools.stock.label>
+  <GD_HybridRifle.tools.barrel.label>枪管</GD_HybridRifle.tools.barrel.label>
+  
+  <Bullet_HVSMG.label>高速穿甲弹</Bullet_HVSMG.label>
+  
+  <GD_HVSMG.label>安保冲锋枪</GD_HVSMG.label>
+  <GD_HVSMG.description>发射穿甲弹的冲锋枪。快速致命的近战武器。
+  
+  灰谷防卫ADW16"狞猫"超高速个人防卫武器。
+  
+  "狞猫"是灰谷防卫制造的冲锋枪。在更通用的"虎猫"系列开发后，灰谷已停止生产，但第三方枪械公司仍在生产狞猫。</GD_HVSMG.description>
+  
+  <Bullet_MultiLauncher.label>破片榴弹</Bullet_MultiLauncher.label>
+  <GD_GrenadeLauncher.label>多用途发射器</GD_GrenadeLauncher.label>
+  <GD_GrenadeLauncher.description>灰谷防卫GMG31"美洲豹"多用途支援发射器，破片榴弹发射设置。
+  
+  极其多用的支援武器"美洲豹"多用途发射器是可靠出色的武器。在灰谷装备组装设施中通过简单操作即可更改设置。发射破片榴弹的此设置在敌人手中会非常危险。
+  
+  破片弹设置：多用途发射器默认设置。进行范围攻击。
+  霰弹设置：近战战斗设置。一次性发射多发霰弹。
+  燃烧弹设置：造成火焰伤害并在目标区域点火。
+  烟雾弹设置：不造成伤害，在目标区域形成烟雾。</GD_GrenadeLauncher.description>
+  <GD_GrenadeLauncher.tools.stock.label>枪托</GD_GrenadeLauncher.tools.stock.label>
+  <GD_GrenadeLauncher.tools.barrel.label>枪管</GD_GrenadeLauncher.tools.barrel.label>
+  <GD_GrenadeLauncher.verbs.Verb_Shoot.label>多用途发射器</GD_GrenadeLauncher.verbs.Verb_Shoot.label>
+  
+  <Bullet_INGrenadeLauncher.label>燃烧榴弹</Bullet_INGrenadeLauncher.label>
+  
+  <GD_INGrenadeLauncher.label>多用途发射器(燃烧弹)</GD_INGrenadeLauncher.label>
+  <GD_INGrenadeLauncher.description>灰谷防卫GMG31"美洲豹"多用途支援发射器，燃烧榴弹发射设置。
+  
+  极其多用的支援武器"美洲豹"多用途发射器是可靠出色的武器。在灰谷装备组装设施中通过简单操作即可更改设置。从远处倾泻燃烧弹。很酷。
+  
+  破片弹设置：多用途发射器默认设置。进行范围攻击。
+  霰弹设置：近战战斗设置。一次性发射多发霰弹。
+  燃烧弹设置：造成火焰伤害并在目标区域点火。
+  烟雾弹设置：不造成伤害，在目标区域形成烟雾。</GD_INGrenadeLauncher.description>
+  <GD_INGrenadeLauncher.tools.stock.label>枪托</GD_INGrenadeLauncher.tools.stock.label>
+  <GD_INGrenadeLauncher.tools.barrel.label>枪管</GD_INGrenadeLauncher.tools.barrel.label>
+  
+  <Bullet_SKGrenadeLauncher.label>烟雾榴弹</Bullet_SKGrenadeLauncher.label>
+  
+  <GD_SKGrenadeLauncher.label>多用途发射器(烟雾弹)</GD_SKGrenadeLauncher.label>
+  <GD_SKGrenadeLauncher.description>灰谷防卫GMG31"美洲豹"多用途支援发射器，烟雾弹发射设置。
+  
+  极其多用的支援武器"美洲豹"多用途发射器是可靠出色的武器。在灰谷装备组装设施中通过简单操作即可更改设置。发射烟雾保护友军或干扰敌方射击。
+  
+  破片弹设置：多用途发射器默认设置。进行范围攻击。
+  霰弹设置：近战战斗设置。一次性发射多发霰弹。
+  燃烧弹设置：造成火焰伤害并在目标区域点火。
+  烟雾弹设置：不造成伤害，在目标区域形成烟雾。</GD_SKGrenadeLauncher.description>
+  <GD_SKGrenadeLauncher.tools.stock.label>枪托</GD_SKGrenadeLauncher.tools.stock.label>
+  <GD_SKGrenadeLauncher.tools.barrel.label>枪管</GD_SKGrenadeLauncher.tools.barrel.label>
+  
+  <Bullet_BSLauncher.label>霰弹</Bullet_BSLauncher.label>
+  
+  <GD_BSLauncher.label>多用途发射器(霰弹)</GD_BSLauncher.label>
+  <GD_BSLauncher.description>灰谷防卫GMG31"美洲豹"多用途支援发射器，霰弹发射设置。
+  
+  极其多用的支援武器"美洲豹"多用途发射器是可靠出色的武器。在灰谷装备组装设施中通过简单操作即可更改设置。与其他多用途发射器设置不同，此设置同时发射多发霰弹而非榴弹。
+  
+  破片弹设置：多用途发射器默认设置。进行范围攻击。
+  霰弹设置：近战战斗设置。一次性发射多发霰弹。
+  燃烧弹设置：造成火焰伤害并在目标区域点火。
+  烟雾弹设置：不造成伤害，在目标区域形成烟雾。</GD_BSLauncher.description>
+  <GD_BSLauncher.tools.stock.label>枪托</GD_BSLauncher.tools.stock.label>
+  <GD_BSLauncher.tools.barrel.label>枪管</GD_BSLauncher.tools.barrel.label>
+  
+</LanguageData>

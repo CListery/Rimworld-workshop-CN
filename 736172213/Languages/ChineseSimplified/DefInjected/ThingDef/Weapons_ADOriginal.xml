@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+    <Bullet_Pacificator.label>能量弩矢</Bullet_Pacificator.label>
+    <AD_FedRifle.label>熔炉步枪</AD_FedRifle.label>
+    <AD_FedRifle.description>阿姆斯戴纳米克斯 M3A5"平定者"热能投射步枪
+
+      "精准倾泻的冷酷炽焰"
+      
+      平定者是联邦维和部队的制式熔炉步枪，是法律、秩序与高温焚化行动的光辉象征。它发射的聚焦能量弩矢能瞬间汽化血肉。虽因过热严重导致射速缓慢，但其射程远超多数市标配发步枪——毕竟联邦从没打算公平较量。</AD_FedRifle.description>
+    <AD_FedRifle.verbs.Verb_Shoot.label>熔炉步枪</AD_FedRifle.verbs.Verb_Shoot.label>
+    <AD_FedRifle.tools.stock.label>枪托</AD_FedRifle.tools.stock.label>
+    <AD_FedRifle.tools.barrel.label>枪管</AD_FedRifle.tools.barrel.label>
+    <Bullet_Negotiator.label>能量弩矢</Bullet_Negotiator.label>
+    <AD_FedPistol.label>熔炉短卡宾枪</AD_FedPistol.label>
+    <AD_FedPistol.description>阿姆斯戴纳米克斯 M6 Mod.2"谈判者"热能投射卡宾枪
+
+      "空谈容易，但'谈判者'不会。"
+      
+      阿姆斯戴纳米克斯基于恶名昭彰的能量熔炉技术打造的热能卡宾枪，能精准而猛烈地倾泻炽热高能弩矢。作为卡宾枪其射速骇人地缓慢，但一旦谈判者喷吐烈焰，人们总会安静下来——或者发出惨叫。那迟缓的射速自有其毁灭性的威力来弥补。</AD_FedPistol.description>
+    <AD_FedPistol.verbs.Verb_Shoot.label>熔炉手枪</AD_FedPistol.verbs.Verb_Shoot.label>
+    <AD_FedPistol.tools.grip.label>握把</AD_FedPistol.tools.grip.label>
+    <AD_FedPistol.tools.barrel.label>枪管</AD_FedPistol.tools.barrel.label>
+    <Bullet_Arbiter.label>热射线</Bullet_Arbiter.label>
+    <AD_FedHeatCannon.label>热线炮</AD_FedHeatCannon.label>
+    <AD_FedHeatCannon.description>阿姆斯戴纳米克斯 M11A1"仲裁者"能量焚化装置
+
+      "附赠烈焰的正义。"
+      
+      仲裁者是近程焚化武器，专为将脆弱目标彻底点燃而造——毕竟目睹血肉在热射线下焦煳能迅速瓦解敌人士气。按昔日联邦维和法典，这本该是严格按规定谨慎部署的装备，如今却成了维和巨兽们肆意挥舞、焚尽众生的凶器。</AD_FedHeatCannon.description>
+    <AD_FedHeatCannon.verbs.Verb_Shoot.label>热线炮</AD_FedHeatCannon.verbs.Verb_Shoot.label>
+    <AD_FedHeatCannon.tools.stock.label>枪托</AD_FedHeatCannon.tools.stock.label>
+    <AD_FedHeatCannon.tools.barrel.label>枪管</AD_FedHeatCannon.tools.barrel.label>
+    <Bullet_Intercessor.label>能量弩矢</Bullet_Intercessor.label>
+    <AD_FedSniperRifle.label>熔炉精确步枪</AD_FedSniperRifle.label>
+    <AD_FedSniperRifle.description>阿姆斯戴纳米克斯 M818"介入者"精密能量投射系统
+
+      "三发射击，一声惨叫，没有第二次。"
+      
+      介入者是远程三连发精密能量武器，深得和平使者暗杀小组青睐。它并非以轰鸣而是以尖啸抹除问题。每发能量弩矢威力虽逊于传统狙击步枪，但三连射足以弥补。它缓慢而精准，优雅地在远距离解决目标。</AD_FedSniperRifle.description>
+    <AD_FedSniperRifle.verbs.Verb_Shoot.label>熔炉精确步枪</AD_FedSniperRifle.verbs.Verb_Shoot.label>
+    <AD_FedSniperRifle.tools.stock.label>枪托</AD_FedSniperRifle.tools.stock.label>
+    <AD_FedSniperRifle.tools.barrel.label>枪管</AD_FedSniperRifle.tools.barrel.label>
+    <Bullet_Axiom.label>等离子球体</Bullet_Axiom.label>
+    <AD_FedPlasmaCaster.label>等离子投射器</AD_FedPlasmaCaster.label>
+    <AD_FedPlasmaCaster.description>阿姆斯戴纳米克斯 M34"公理"阵地破坏用突击装备
+
+      当联邦式谈判迎来终局，这便是最后的寄语——死亡等离子球。
+      
+      公理是创造巨型杀伤区的破障装备，将你苦心经营的阵地化为悔恨与灰烬。它发射悠然飞行的等离子球体，命中之处荡然无存。虽易规避，但若被击中则生还渺茫。等离子球触地即引发骇人爆炸，将掩体堡垒一并扫平——顺带吞噬其中的 occupants。公理既不精巧也不迅捷，它只负责终结一切。</AD_FedPlasmaCaster.description>
+    <AD_FedPlasmaCaster.verbs.Verb_Shoot.label>等离子投射器</AD_FedPlasmaCaster.verbs.Verb_Shoot.label>
+    <AD_FedPlasmaCaster.tools.stock.label>枪托</AD_FedPlasmaCaster.tools.stock.label>
+    <AD_FedPlasmaCaster.tools.barrel.label>枪管</AD_FedPlasmaCaster.tools.barrel.label>
+    <AD_FedConcussionBaton.label>冲击警棍</AD_FedConcussionBaton.label>
+    <AD_FedConcussionBaton.description>奥德纳洛克 FR-24"裁决"矫正棍
+
+      看着像根普通棍子？非也。裁决是联邦维和部队标准配发的近战武器，其形、其能、其象征皆粗暴无比。看似警棍实为镇暴技术结晶，内置冲击电容与动量放大器，辅以深度强化材料，受击者必然当场支离破碎。</AD_FedConcussionBaton.description>
+    <AD_FedConcussionBaton.tools.handle.label>握柄</AD_FedConcussionBaton.tools.handle.label>
+    <AD_FedConcussionBaton.tools.head.label>棍头</AD_FedConcussionBaton.tools.head.label>
+
+</LanguageData>

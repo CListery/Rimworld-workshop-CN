@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Carbonsuit.label>스페이서 바디슈트</Carbonsuit.label>
+  <Carbonsuit.description>결정화 탄소 섬유로 제작한 전신 바디슈트입니다. 얇고 가볍지만 놀랍도록 튼튼합니다.</Carbonsuit.description>
+
+  <Apparel_SecurityArmor.label>모듈형 보안복</Apparel_SecurityArmor.label>
+  <Apparel_SecurityArmor.description>그레이데일 모듈형 장갑 체계의 기초 형태인 "워리어" 보안복은 신체 대부분을 안정적으로 보호합니다. 적절한 설비를 통해 다른 갑옷으로 재조립 할 수 있습니다.</Apparel_SecurityArmor.description>
+  
+  <Apparel_SecurityHelmet.label>보안복 헬멧</Apparel_SecurityHelmet.label>
+  <Apparel_SecurityHelmet.description>워리어 보안복의 단순하고 튼튼한 헬멧입니다.</Apparel_SecurityHelmet.description>
+
+  <Apparel_PioneerArmor.label>모듈형 공병복</Apparel_PioneerArmor.label>
+  <Apparel_PioneerArmor.description>그레이데일이 전투공병을 위해 제작한 "라코니안" 공병방호복 입니다. 내장형 도구세트가 있어 총격전 와중에 무언가를 지어야하는 상황에 이상적입니다.</Apparel_PioneerArmor.description>
+
+  <Apparel_PioneerH.label>공병복 헬멧</Apparel_PioneerH.label>
+  <Apparel_PioneerH.description>"라코니안" 공병 방호 헬멧에는 간단한 진통 시스템이 내장되어 있습니다.</Apparel_PioneerH.description>
+  
+  <Apparel_NomadArmor.label>모듈형 방랑복</Apparel_NomadArmor.label>
+  <Apparel_NomadArmor.description>"워리어" 모듈형 장갑 체계의 장거리 정찰 사양, "아키시타" 방랑복입니다. 이 장비는 착용자의 신체 노폐물과 수분을 재활용하고, 열기와 냉기로부터 착용자를 보호하며, 서보 모터와 경량 외골격으로 착용자의 움직임을 보조합니다. 이 복장을 착용하면 수면과 식량 부담이 줄어듭니다. 본래 탐험가들에게 지급할 보호장비로 개발됐지만, 변경계의 게릴라와 캐러반은 곧 이 장비의 놀라운 잠재력을 알아차렸습니다.</Apparel_NomadArmor.description>
+  
+  <Apparel_NomadH.label>방랑복 헬멧</Apparel_NomadH.label>
+  <Apparel_NomadH.description>"아키시타" 방랑복의 헬멧입니다. 장거리 관측장비는 조준용으로도 사용할 수 있습니다.</Apparel_NomadH.description>
+  
+  <Apparel_MedicArmor.label>모듈형 의무복</Apparel_MedicArmor.label>
+  <Apparel_MedicArmor.description>"호스피탈러" 의무복은 "워리어" 모듈형 장갑 체계의 의료 사양으로, 전투 의무병 지급 용도로 개발됐습니다. 다양한 의료장비와 의료용품을 내장하고 있어 야전에서도 쉽게 부상자를 치료할 수 있습니다.</Apparel_MedicArmor.description>
+
+  <Apparel_MedicH.label>의무복 헬멧</Apparel_MedicH.label>
+  <Apparel_MedicH.description>"호스피탈러" 의무복의 헬멧입니다. 내장형 인공지능 의료 지원 인터페이스가 착용자의 의료 시술을 보조합니다.</Apparel_MedicH.description>
+
+  <Apparel_Dropsuit.label>강하복</Apparel_Dropsuit.label>
+  <Apparel_Dropsuit.description>연화 정밀 강하복 모델 212f, '잔영'.
+
+잔영은 공격적 마케팅 부서 소속 궤도 투하 부대를 위해 설계된 완전 밀폐형 대기권 강하복입니다. 저궤도에서의 고속·고위험 강하를 위해 설계됐고, 적의 대공 방어망이 반응하기도 전에 심장부로 정밀 침투할 수 있습니다. 시장 진입 전 안정화 작업을 담당하는 연화정밀 강하병의 표준 장비로, 전용 장거리 점프 팩과 환경 밀봉 시스템이 탑재되어 있어 대기, 기후를 가리지 않고 어떤 조건에서도 전쟁 범죄가 가능합니다. 잔영은 단순한 슈트가 아닙니다. 전략적 재브랜딩이 시작되기 전 누군가가 들을 마지막 소리죠.
+
+연화 정밀: 떨어지는 건 피할 수 없다.</Apparel_Dropsuit.description>
+
+  <Apparel_DropsuitH.label>강하복 헬멧</Apparel_DropsuitH.label>
+  <Apparel_DropsuitH.description>외우주 환경및 궤도 강하 상황에 최적화된 최첨단 헬멧입니다. 무중력 전투 상황을 위해 온갖 특수기능을 갖추고 있으나 지표의 여러분에게는 목표 조준용 보조 인공지능을 제외하면 아무짝에도 쓸모없는 것들입니다.</Apparel_DropsuitH.description>
+
+  <Apparel_Strikesuit.label>타격복</Apparel_Strikesuit.label>
+  <Apparel_Strikesuit.description>연화 정밀 타격복 모델 183a, '창월'.
+
+이미 끝난 뒤입니다. 눈 깜박한 뒤에는요.
+
+창월은 고속 근접 강습을 위해 설계된 도심 전투용 첨단 전투복입니다. 단거리 점프 추진기를 탑재해서 심장 한 번 뛰는 사이에 기동하고 침입한 뒤 적을 죽여버릴 수 있습니다. 정밀 타격과 통제된 혼돈을 일으키기 위해 설계된 장비로, 날카로운 직감과 높은 공격성을 고루 갖춘 사용자에게 최적화됐습니다. 움직임 하나하나가 도박이자 무기입니다. 경량 복합 장갑과 반응성 신경 연결 제어계는 과감함엔 보상을, 망설임엔 처벌을 안깁니다.
+
+연화정밀: 과감함, 그 자체를 설계하다.</Apparel_Strikesuit.description>
+
+  <Apparel_StrikesuitH.label>타격복 헬멧</Apparel_StrikesuitH.label>
+  <Apparel_StrikesuitH.description>타격복과 한 세트인 섬세한 헬멧입니다. 정밀 신경 보조 체계 덕에 착용자의 반응 속도가 향상됩니다.</Apparel_StrikesuitH.description>
+
+  <Apparel_AssaultArmor.label>강습장갑복</Apparel_AssaultArmor.label>
+  <Apparel_AssaultArmor.description>견고하고 믿음직스러운 헬멧과 한쌍을 이루는 "비요른" 강습장갑복은 기본적으로 전신에 플라스틸 합금을 떡칠한 사람 모양의 걸어다니는 탱크라 할 수 있습니다.</Apparel_AssaultArmor.description>
+
+  <Apparel_AssaultArmorH.label>강습 장갑 헬멧</Apparel_AssaultArmorH.label>
+  <Apparel_AssaultArmorH.description>극도로 견고한 강습 장갑복 헬멧입니다.</Apparel_AssaultArmorH.description>
+
+  <Apparel_FSArmor.label>화력지원복</Apparel_FSArmor.label>
+  <Apparel_FSArmor.description>걸어다니는 포탑이 필요합니까? "바르그(늑대)" 화력지원복을 사용하세요. 신속 재장전 체계, 추가 탄약 컨테이너, 내장 화력 통제 체계, 바르그의 이 모든 것은 화력 지원 하나만을 위해 존재합니다. 그 대가로 백병전에는 매우 취약해졌습니다.</Apparel_FSArmor.description>
+  
+  <Apparel_Korp.label>포격복</Apparel_Korp.label>
+  <Apparel_Korp.description>본래 전장에서 임시방편으로 개조된 장비로부터 유래한 "코르프(까마귀)" 포격복은 "바르그" 화력 지원복의 변종입니다. 불필요한 장비는 모두 제거됐고, 대신 거대한 박격포, "크로우 피더"가 장착됐습니다. 이 장비의 용도는 간단합니다. 착용자를 걸어다니는 박격포로 만들어버리는 겁니다.
+
+고폭탄만 사용가능합니다.</Apparel_Korp.description>
+
+  <Apparel_FSArmorH.label>화력 지원 헬멧</Apparel_FSArmorH.label>
+  <Apparel_FSArmorH.description>바르그 화력 지원복과 한 쌍을 이루는 화력 지원 인터페이스 내장 헬멧입니다.</Apparel_FSArmorH.description>
+
+  <Apparel_ReflactorArmor.label>반사피갑복</Apparel_ReflactorArmor.label>
+  <Apparel_ReflactorArmor.description>"네메시스"는 연방 잔당을 사냥하기 위해 제작된 동력 장갑복입니다. 열 에너지 피해에 거의 면역으로, 티시폰 사냥 파견대는 정예 사냥꾼들에게 이 갑옷을 지급합니다.</Apparel_ReflactorArmor.description>
+
+  <Apparel_ReflactorArmorH.label>반사피갑 헬멧</Apparel_ReflactorArmorH.label>
+  <Apparel_ReflactorArmorH.description>열 편향 장치가 완비된 헬멧입니다.</Apparel_ReflactorArmorH.description>
+
+  <Apparel_HazardCarapace.label>위험 피갑복</Apparel_HazardCarapace.label>
+  <Apparel_HazardCarapace.description>"알렉토" 위험 피갑복은 최악의 환경에서도 작전을 계속할 수 있도록 제작되었습니다. 얼어붙은 극지대, 열파의 한가운데, 하다못해 방사능 황무지 한가운데라도 티시폰 사냥꾼들은 끝없는 사냥을 이어갑니다.</Apparel_HazardCarapace.description>
+
+  <Apparel_HazardCarapaceH.label>위험 피갑 헬멧</Apparel_HazardCarapaceH.label>
+  <Apparel_HazardCarapaceH.description>"알렉토" 위험 피갑복의 헬멧으로 적대지역 활동에 중덤을 두고 설계됐습니다.</Apparel_HazardCarapaceH.description>
+
+  <Apparel_CloseCombatArmor.label>백병전 장갑복</Apparel_CloseCombatArmor.label>
+  <Apparel_CloseCombatArmor.description>실드가 내장된 "엑셀시어" 백병전 장갑복은 기동성과 내구성, 그리고 치명성이 조합되어 있습니다.</Apparel_CloseCombatArmor.description>
+
+  <Apparel_CloseCombatHelmet.label>백병전 헬멧</Apparel_CloseCombatHelmet.label>
+  <Apparel_CloseCombatHelmet.description>"엑셀시어" 백병전 장갑복 헬멧은 근접전투를 위한 첨단 보조 인터페이스가 내장되어 있습니다.</Apparel_CloseCombatHelmet.description>
+
+  <Apparel_Dropsuit.comps.0.chargeNoun>도약</Apparel_Dropsuit.comps.0.chargeNoun>
+  <Apparel_Dropsuit.verbs.Verb_Jump.label>도약</Apparel_Dropsuit.verbs.Verb_Jump.label>
+  <Apparel_Strikesuit.comps.0.chargeNoun>도약</Apparel_Strikesuit.comps.0.chargeNoun>
+  <Apparel_Strikesuit.verbs.Verb_Jump.label>도약</Apparel_Strikesuit.verbs.Verb_Jump.label>
+  <Apparel_AssaultArmor.comps.0.chargeNoun>유탄</Apparel_AssaultArmor.comps.0.chargeNoun>
+  <Apparel_AssaultArmor.verbs.Verb_LaunchProjectileStatic.label>EMP 유탄 발사</Apparel_AssaultArmor.verbs.Verb_LaunchProjectileStatic.label>
+  <Proj_BjornGrenadeEMP.label>EMP 유탄 발사</Proj_BjornGrenadeEMP.label>
+  <Apparel_Korp.comps.0.chargeNoun>포탄</Apparel_Korp.comps.0.chargeNoun>
+  <Apparel_Korp.verbs.Verb_LaunchProjectileStatic.label>크로우 피더 발사</Apparel_Korp.verbs.Verb_LaunchProjectileStatic.label>
+  <Bullet_Crowfeeder.label>크로우 피더 포탄</Bullet_Crowfeeder.label>
+
+
+</LanguageData>

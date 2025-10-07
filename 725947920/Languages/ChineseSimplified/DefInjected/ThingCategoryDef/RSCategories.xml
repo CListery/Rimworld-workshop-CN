@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <YPWeapons.label>妍华武器</YPWeapons.label>
+  <JIWeapons.label>约顿武器</JIWeapons.label>
+  <TEWeapons.label>提西福涅武器</TEWeapons.label>
+  <GDWeapons.label>灰谷武器</GDWeapons.label>
+  <MRSKit.label>灰谷模块化系统</MRSKit.label>
+  <GDMulti.label>多用途发射器</GDMulti.label>
+  <GDMSS.label>模块化副武器系统</GDMSS.label>
+  <GDMRS.label>模块化步枪系统</GDMRS.label>
+  <RSApparels.label>星际企业装甲</RSApparels.label>
+  <RSHelmets.label>星际企业头盔</RSHelmets.label>
+  <GDMBPS.label>模块化装甲系统</GDMBPS.label>
+  <GDMBPSH.label>模块化装甲系统头盔</GDMBPSH.label>
+  
+</LanguageData>

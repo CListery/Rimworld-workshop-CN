@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Bullet_Tyrant.label>키네틱탄</Bullet_Tyrant.label>
+
+  <TE_KineticRifle.label>키네틱 소총</TE_KineticRifle.label>
+  <TE_KineticRifle.description>연사속도가 빠른 단발식 소총으로 저지력이 높고 둔기 피해를 가하는 발사체를 쏩니다. 다른 고급 소총에 비해 사거리가 짧고 피해량이 낮으나 사격 간격이 짧고 명중률이 높아 나름 쓸모가 있습니다.
+  
+티시폰 엔터프라이즈 3식 "타이런트" 키네틱 충격 소총.
+
+깔끔하게 죽이지 않습니다. 그게 포인트에요.
+
+타이런트는 티시폰 사냥 파견대 제식 소총입니다. 적에게 고속으로 둔중한 충격을 먹인다는 일념 하에 제작된 근접 전투용 총기죠. 마치 공사용 망치처럼 적을 후려패는 고속 키네틱 슬러그탄을 발사하는데, 사거리와 화력을 무자비하게 빠른 사격 속도와 바위로 후려맞는 수준의 저지력으로 벌충합니다. 타이런트에는 목표를 빠르게 조준하기 위해 첨단 목표 획득 체계와 능동 추적 체계가 달려 있습니다. 연방 놈들이 만든 폐허 속에서 놈들을 사냥할 때, 망설이는 건 위험할 뿐만 아니라 희생자들에 대한 모욕이니까요.</TE_KineticRifle.description>
+
+  <Bullet_Tormentor.label>키네틱탄</Bullet_Tormentor.label>
+
+  <TE_KineticPistol.label>키네틱 권총</TE_KineticPistol.label>
+  <TE_KineticPistol.description>티시폰 엔터프라이즈 6식 "토멘터" 키네틱 충격 권총.
+
+빠르고 잔혹하게, 사심을 담아.
+
+토멘터는 티시폰 사냥 파견대의 제식 권총입니다. 근접전, 매복, 처형 등 신속함과 악의가 필요한 작업을 수행하는데 쓰는 고속 키네틱 권총이죠. 높은 저지력과 권총 기준으로도 소름끼치게 빠른 사격 속도 덕에 찰나의 순간에 모든게 갈리는 근거리 힛 앤 런 상황에 이상적이죠. 키네틱 병기는 적을 관통하는게 아니라 둔중한 운동 에너지 충격으로 패죽입니다. 부무장이라기보다 주머니 사이즈의 벤데타라 하겠네요.</TE_KineticPistol.description>
+  <TE_KineticPistol.verbs.Verb_Shoot.label>키네틱 권총</TE_KineticPistol.verbs.Verb_Shoot.label>
+
+  <Bullet_Oppressor.label>충격통</Bullet_Oppressor.label>
+
+  <TE_ThuddGun.label>충격총</TE_ThuddGun.label>
+  <TE_ThuddGun.description>티시폰 엔터프라이즈 11식 "오프레서" 키네틱 충격통 발사기.
+	
+적들은 너무 많고 이쪽은 너무 적을 때를 위해.
+
+오프레서는 티시폰의 군중 통제 병기입니다. 통제당하는 군중의 생사 여부는 신경쓰지 않지만요. 충격파로 범위 피해를 입히는 키네틱 충격통을 발사합니다. 근거리 화기지만 최대 사거리에서도 위력을 잃지 않죠. 오프레서는 정밀 화기가 아닙니다. 그럴 이유도 없죠. 명중률은 하나하나 조준할 때나 필요한 겁니다. 오프레서는 문제를 복수 단위로 해결하고요. 오프레서는 뭉쳐있는 연방 보조병이나 몰려드는 시커등등 무리지어 오는 놈들에게 보내는 메시지입니다.
+
+골통을 발살낼 만큼 확실한 메시지죠.</TE_ThuddGun.description>
+  <TE_ThuddGun.verbs.Verb_Shoot.label>충격총</TE_ThuddGun.verbs.Verb_Shoot.label>
+
+  <Bullet_Wailer.label>키네틱탄</Bullet_Wailer.label>
+
+  <TE_KineticLongRifle.label>키네틱 장총</TE_KineticLongRifle.label>
+  <TE_KineticLongRifle.description>티시폰 엔터프라이즈 4식 "웨일러" 키네틱 충격 소총.
+
+저격수는 인내심이 필요합니다. 웨일러는 아니죠.
+
+웨일러는 하나의 목적을 위해 설계된 고속 사격 지정사수 소총입니다. 연방 놈들의 저격수가 방아쇠를 당기기 전에 머리통을 박살내는거죠. 신속하게 대저격 작전을 수행하는 용도로 제작한 웨일러는 높은 저지력과 저격 소총 답지 않은 빠른 목표 획득 능력이 결합됐습니다. 웨일러보다 사거리가 짧다면 상대하기 즐겁지 않을 겁니다. 저격수 간의 싸움을 그냥 처형식으로 만들어버릴 만큼 키네틱 슬러그탄을 빠르게 퍼부을테니까요. 적들을 증발시키는 연방 무기와 달리 웨일러는 운동에너지 충격으로 뼈와 장갑, 저격수의 자존심 등등을 모조리 작살냅니다. 저격수에 대한 분노가 물리적 형상을 이루었다고 보면 됩니다.</TE_KineticLongRifle.description>
+
+  <Bullet_Atrocity.label>특이점 구체</Bullet_Atrocity.label>
+
+  <TE_StormCannon.label>특이점 투사기</TE_StormCannon.label>
+  <TE_StormCannon.description>티시폰 엔터프라이즈 22식 "아트로시티" 광역 제압 체계.
+
+빠른 죽음을 선사하지 않습니다. 그래서 잔혹한 물건이죠.
+
+아트로시티 광역 제압 체계는 적들을 직접 죽여버리는 무기가 아닙니다. 모멘텀을 꺾고, 적의 진형을 흩어버리고, 놈들의 주도권을 박살내는 무기죠. 낮은 피해의 운동 에너지 탄환을 집중 사격하여 적의 움직임을 둔화시키고, 진형을 무너뜨리며, 돌격을 막아세웁니다. 적을 죽여버리는 게 아니라, 멈춰버리기 때문에 두려운 무기입니다. 장거리 교정 도구라고도 부를 수 있겠네요.</TE_StormCannon.description>
+
+  <Bullet_Harrower.label>키네틱빔</Bullet_Harrower.label>
+
+  <TE_KineticLance.label>키네틱 랜스</TE_KineticLance.label>
+  <TE_KineticLance.description>티시폰 엔터프라이즈 0식 "해로워" 지향성 운동파 방출기
+
+살아남기 위해 만든 무기가 아닙니다. 증오만을 담아 만들었죠.
+
+해로워는 연방의 메크슈트에 대항해 내놓은 티시폰의 대답입니다. 강력한 지속형 집속 충격파를 투사하는 근거리용 운동 에너지 랜스죠. 이 무기는 목표를 타격하지 않습니다. 그저 분해해버릴 뿐입니다. 대부분의 티시폰 병기와 달리 해로워는 위치를 잘잡고 에너지가 방출될 때까지 인내심을 가져야 합니다. 그러면서도 위험할 정도로 적과 가까이해야 하고요. 짧은 사거리와 긴 충전 시간 탓에 위험한 무기지만... 일단 발사되면, 그 모든 단점은 무의미해집니다.
+
+살점은 벗겨지고, 장갑은 뜯겨나가며, 메크슈트는 쓰러집니다. 연방의 메크슈트에 보낸 그 대답은 한 줄기 길고 고통스러운 운동 에너지의 폭력으로 이어집니다.</TE_KineticLance.description>
+</LanguageData>

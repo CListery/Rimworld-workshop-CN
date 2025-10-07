@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <GD_Sabertooth.label>战斗砍刀</GD_Sabertooth.label>
+  <GD_Sabertooth.description>"军刀虎"是灰谷防卫制造的战斗用剑，适合用于砍伐树木或切断敌人肢体。</GD_Sabertooth.description>
+  <GD_Sabertooth.tools.edge.label>刀刃</GD_Sabertooth.tools.edge.label>
+  <GD_Sabertooth.tools.handle.label>握柄</GD_Sabertooth.tools.handle.label>
+  
+  <YP_BingJu.label>极震匕首</YP_BingJu.label>
+  <YP_BingJu.description>妍华精密极震匕首型号1q"冰锥"
+  
+  冰锥是为近战设计的轻型高频振动匕首。由极其锋利的晶体复合材料制成的刀刃以高频振动，能轻松切开血肉、纤维和轻质护甲。作为侵略性市场拓展部的制式装备，它小巧致命且安静。在枪声太吵又不想留活口时，这件装备就能大显身手。
+  
+  妍华精密：锋芒毕露的效率。</YP_BingJu.description>
+  <YP_BingJu.tools.handle.label>握柄</YP_BingJu.tools.handle.label>
+  <YP_BingJu.tools.point.label>刀尖</YP_BingJu.tools.point.label>
+  <YP_BingJu.tools.edge.label>刀刃</YP_BingJu.tools.edge.label>
+  
+  <JI_Ormbane.label>攻城锤</JI_Ormbane.label>
+  <JI_Ormbane.description>"屠龙者"是约顿星际制造的沉重战锤。如您所见，它威力巨大，一次重击就足以摧毁整面墙壁。</JI_Ormbane.description>
+  <JI_Ormbane.tools.handle.label>握柄</JI_Ormbane.tools.handle.label>
+  
+  <TE_Eris.label>冲击拳套</TE_Eris.label>
+  <TE_Eris.description>攻击速度迅捷的指虎。攻击时有概率短暂击晕敌人。
+  
+  提西福涅企业五式"厄里斯"近程动能释放器。
+  
+  有些事终究需要亲手处理。
+  
+  厄里斯是安装在指虎上的动能释放器，接触时会产生定向聚焦冲击波，威力足以轰飞对手。击飞多远取决于使用者有多愤怒。这款武器轻巧却凶猛，使用体验令人血脉贲张。作为提西福涅猎杀分遣队的制式武器，为何选择指虎？因为没有什么比用拳头活活打死联邦士兵更令人满足的事了。</TE_Eris.description>
+  <TE_Eris.tools.knuckle.label>指虎</TE_Eris.tools.knuckle.label>
+  <TE_Eris.tools.discharger.label>释放器</TE_Eris.tools.discharger.label>
+  
+  <MeleeWeapon_TorchSword.label>火炬剑</MeleeWeapon_TorchSword.label>
+  <MeleeWeapon_TorchSword.description>"净化者"火炬剑是配备剑柄与剑刃的高输出等离子火炬。它会随机以穿甲聚焦模式、高伤害扩散模式或造成火焰伤害的焚化模式之一进行攻击。</MeleeWeapon_TorchSword.description>
+  <MeleeWeapon_TorchSword.tools.focus.label>聚焦模式</MeleeWeapon_TorchSword.tools.focus.label>
+  <MeleeWeapon_TorchSword.tools.dispersion.label>扩散模式</MeleeWeapon_TorchSword.tools.dispersion.label>
+  <MeleeWeapon_TorchSword.tools.incineration.label>焚化模式</MeleeWeapon_TorchSword.tools.incineration.label>
+
+</LanguageData>

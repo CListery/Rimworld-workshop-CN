@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <YPWeapons.label>연화 병기</YPWeapons.label>
+  <JIWeapons.label>요튠 병기</JIWeapons.label>
+  <TEWeapons.label>티시폰 병기</TEWeapons.label>
+  <GDWeapons.label>그레이데일 병기</GDWeapons.label>
+  <MRSKit.label>그레이데일 모듈 체계</MRSKit.label>
+  <GDMulti.label>다목적 발사기</GDMulti.label>
+  <GDMSS.label>모듈형 부무장 체계</GDMSS.label>
+  <GDMRS.label>모듈형 소총 체계</GDMRS.label>
+  <RSApparels.label>초기업 갑옷</RSApparels.label>
+  <RSHelmets.label>초기업 헬멧</RSHelmets.label>
+  <GDMBPS.label>모듈형 장갑 체계</GDMBPS.label>
+  <GDMBPSH.label>모듈형 장갑 체계 헬멧</GDMBPSH.label>
+  
+</LanguageData>

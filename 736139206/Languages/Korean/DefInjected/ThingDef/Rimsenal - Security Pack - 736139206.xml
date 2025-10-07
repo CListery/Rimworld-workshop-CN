@@ -1,0 +1,191 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Apparel_DefensePack.label>방어 진지 배낭</Apparel_DefensePack.label>
+  <Apparel_DefensePack.description>그레이데일 디펜스 방어 진지를 짓는데 필요한 장비와 부품들이 들어있는 배낭입니다. 방어 진지를 배치하려면 우선 배낭을 벗어야 합니다.</Apparel_DefensePack.description>
+  <Turret_ShardSentry.label>파편 포탑</Turret_ShardSentry.label>
+  <Turret_ShardSentry.description>극도로 연사속도가 빠른 자동화 포탑입니다. 사거리가 짧고 저지력이 낮아 장거리 감시 장비 보다는 근접 방어 병기로 쓰는데 적합합니다. 파괴시 폭발할 수 있습니다.</Turret_ShardSentry.description>
+  <Turret_ShardSentry.comps.5.fuelLabel>탄약 고갈까지 남은 파편의 수</Turret_ShardSentry.comps.5.fuelLabel>
+  <Turret_ShardSentry.comps.5.fuelGizmoLabel>남은 파편</Turret_ShardSentry.comps.5.fuelGizmoLabel>
+  <Turret_ShardSentry.comps.5.outOfFuelMessage>사격 불가. 재장전 필요</Turret_ShardSentry.comps.5.outOfFuelMessage>
+  <Bullet_ShardSentry.label>포탑 파편</Bullet_ShardSentry.label>
+  <Gun_ShardSentry.label>포탑 파편포</Gun_ShardSentry.label>
+  <Gun_ShardSentry.description>자동 포탑에 장착할 수 있도록 설계한 대형 파편포입니다.</Gun_ShardSentry.description>
+
+  <Turret_WaveEmitter.label>극초단파 포탑</Turret_WaveEmitter.label>
+  <Turret_WaveEmitter.description>적에게 극초단파를 조사하여 불을 붙이는 설치식 포탑입니다. 적에게 직접 피해를 입히지는 않지만 몸이 불타는 고통으로 제대로 싸우지 못할 것입니다. 파괴 시 폭발할 수 있습니다.</Turret_WaveEmitter.description>
+  <Bullet_WaveEmitter.label>극초단파</Bullet_WaveEmitter.label>
+  <Gun_WaveEmitter.label>극초단파 방출기</Gun_WaveEmitter.label>
+  <Gun_WaveEmitter.description>자동 포탑에 장착할 수 있도록 설계한 대형 극초단파 방출기입니다.</Gun_WaveEmitter.description>
+  
+  
+  <Turret_NestHMG.label>중기관총 진지</Turret_NestHMG.label>
+  <Turret_NestHMG.description>방어벽이 달린 기관총 진지. 단단한 엄폐물인 동시에 소규모 적부대 정도는 그대로 제압할 수 있는 화력을 발휘합니다. 사람이 직접 조작해야 합니다.</Turret_NestHMG.description>
+
+  <Turret_NestHMG.comps.CompRefuelable.fuelLabel>총열 교체까지 남은 사격 횟수</Turret_NestHMG.comps.CompRefuelable.fuelLabel>
+  <Turret_NestHMG.comps.CompRefuelable.fuelGizmoLabel>총열 내구도</Turret_NestHMG.comps.CompRefuelable.fuelGizmoLabel>
+  <Turret_NestHMG.comps.CompRefuelable.outOfFuelMessage>사격 불가. 새로운 총열 필요</Turret_NestHMG.comps.CompRefuelable.outOfFuelMessage>
+
+
+  <Turret_GraydaleHMG.label>중기관총 진지</Turret_GraydaleHMG.label>
+  <Turret_GraydaleHMG.description>방어용 엄폐물이 포함된 기관총 진지입니다. 무리지은 적을 가볍게 제압할 화력에 더불어 훌륭한 엄폐물로 기능합니다. 반드시 사람이 직접 조작해야 합니다.</Turret_GraydaleHMG.description>
+  <Bullet_NestHMG.label>중기관총탄</Bullet_NestHMG.label>
+  <Gun_NestHMG.label>중기관총</Gun_NestHMG.label>
+  <Gun_NestHMG.description>벨트 급탄식 대구경 기관총입니다.</Gun_NestHMG.description>
+
+  <Turret_NestAGS.label>유탄발사기 진지</Turret_NestAGS.label>
+  <Turret_NestAGS.description>엄폐용 방호벽 위에 자동 유탄 발사기를 설치한 방어 진지입니다. 느리게 움직이거나 뭉쳐 있는 적들 상대로 매우 뛰어난 화력을 발휘하며, 괜찮은 엄폐물이기도 합니다. 반드시 사람이 직접 조작해야 합니다.</Turret_NestAGS.description>
+  <Bullet_NestAGS.label>유탄</Bullet_NestAGS.label>
+  <Gun_AGS.label>자동 유탄 발사기</Gun_AGS.label>
+  <Gun_AGS.description>고폭 유탄을 퍼붓는 벨트 급탄식 자동 유탄 발사기입니다.</Gun_AGS.description>
+
+  <Turret_NestRR.label>무반동포 진지</Turret_NestRR.label>
+  <Turret_NestRR.description>엄폐용 방호벽을 세운 무반동포 진지입니다. 중장갑 목표물을 상대로 매우 강력한 위력을 발휘하는 튼튼한 엄폐물입니다. 반드시 사람이 직접 조작해야 합니다.</Turret_NestRR.description>
+  <Bullet_NestRR.label>무반동포탄</Bullet_NestRR.label>
+  <Gun_RR.label>무반동포</Gun_RR.label>
+  <Gun_RR.description>장갑 목표물을 처리하는데 쓰는 무반동포입니다. 고폭탄을 쏩니다.</Gun_RR.description>
+
+  <Turret_GreydaleMMG.label>설치식 기관총</Turret_GreydaleMMG.label>
+  <Turret_GreydaleMMG.description>적절한 화력과 연사속도를 발휘하는 설치식 기관총입니다. 필요에 따라 위치를 옮길 수도 있지만, 무조건 사람이 직접 조작해야 합니다.</Turret_GreydaleMMG.description>
+  <Bullet_GreydaleMMG.label>기관총탄</Bullet_GreydaleMMG.label>
+  <Gun_GreydaleMMG.label>기관총</Gun_GreydaleMMG.label>
+  <Gun_GreydaleMMG.description>중구경 탄환을 쏘는 벨트 급탄식 기관총입니다.</Gun_GreydaleMMG.description>
+
+  <Turret_GreydaleAMR.label>설치식 대물 저격총</Turret_GreydaleAMR.label>
+  <Turret_GreydaleAMR.description>설치식 대물 저격총입니다. 연사속도는 느리지만 사거리가 길고 화력도 높습니다. 필요에 따라 재배치가 자유롭지만 사람이 수동으로 조작해야 합니다.</Turret_GreydaleAMR.description>
+  <Bullet_GreydaleAMR.label>대물 저격총탄</Bullet_GreydaleAMR.label>
+  <Gun_GreydaleAMR.label>대물 저격총</Gun_GreydaleAMR.label>
+  <Gun_GreydaleAMR.description>삼각대 위에 올린 대구경 저격 소총입니다.</Gun_GreydaleAMR.description>
+
+  <Turret_GreydaleLightMortar.label>설치식 경박격포</Turret_GreydaleLightMortar.label>
+  <Turret_GreydaleLightMortar.description>가볍고 재배치 가능한 박격포입니다. 표준형 박격포보다 사거리가 짧고 화력도 약하지만, 따로 박격포탄을 장전하지 않아도 됩니다. 다른 박격포와 마찬가지로 수동으로 조작해야 합니다.</Turret_GreydaleLightMortar.description>
+  <Bullet_GreydaleLightMortar.label>경박격포탄</Bullet_GreydaleLightMortar.label>
+  <Gun_GreydaleLightMortar.label>경박격포</Gun_GreydaleLightMortar.label>
+  <Gun_GreydaleLightMortar.description>가벼운 보병 지원용 박격포입니다.</Gun_GreydaleLightMortar.description>
+
+  <PortableReactor.label>휴대용 반응로</PortableReactor.label>
+  <PortableReactor.description>우라늄을 연료로 사용하는 소형 휴대용 야전 반응로입니다. 신속히 배치할 수 있는 동력원으로, 파괴시 폭발을 일으킵니다.</PortableReactor.description>
+  
+  <Turret_SuvTurret.label>키네틱 저격 포탑</Turret_SuvTurret.label>
+  <Turret_SuvTurret.description>장거리 정밀 키네틱 포로 무장한 자동 포탑입니다. 사거리도 뛰어나고 정확도도 훌륭하지만, 내구성이 낮아 교전 시 쉽게 파괴됩니다. 파괴 시 키네틱 충격 폭발이 발생할 수 있습니다.</Turret_SuvTurret.description>
+  <Turret_SuvTurret.comps.6.fuelLabel>총열 교체까지 남은 사격 수</Turret_SuvTurret.comps.6.fuelLabel>
+  <Turret_SuvTurret.comps.6.fuelGizmoLabel>총열 내구도</Turret_SuvTurret.comps.6.fuelGizmoLabel>
+  <Turret_SuvTurret.comps.6.outOfFuelMessage>사격 불가. 총열 교체 필요.</Turret_SuvTurret.comps.6.outOfFuelMessage>
+  <Bullet_SuvTurret.label>충격탄</Bullet_SuvTurret.label>
+  <Gun_SuvTurret.label>충격포</Gun_SuvTurret.label>
+  <Gun_SuvTurret.description>자동 포탑에 설치할 수 있도록 설계한 장거리 정밀 키네틱 포입니다.</Gun_SuvTurret.description>
+
+  <Turret_SupTurret.label>억제 포탑</Turret_SupTurret.label>
+  <Turret_SupTurret.description>특이점 투사기를 장착한 자동 포탑입니다. 강력한 광역 공격을 가하여 영향을 받는 적의 이동 속도를 크게 감소시킵니다. 파괴되면 운동 에너지 폭발이 발생할 수 있습니다.</Turret_SupTurret.description>
+  <Turret_SupTurret.comps.6.fuelLabel>총열 교체까지 남은 사격 수</Turret_SupTurret.comps.6.fuelLabel>
+  <Turret_SupTurret.comps.6.fuelGizmoLabel>총열 내구도</Turret_SupTurret.comps.6.fuelGizmoLabel>
+  <Turret_SupTurret.comps.6.outOfFuelMessage>사격 불가. 총열 교체 필요.</Turret_SupTurret.comps.6.outOfFuelMessage>
+  <Bullet_SupTurret.label>특이점 구체</Bullet_SupTurret.label>
+  <Gun_SupTurret.label>특이점 투사기</Gun_SupTurret.label>
+  <Gun_SupTurret.description>자동 포탑에 설치할 수 있도록 설계한 특이점 투사기입니다.</Gun_SupTurret.description>
+
+  <ImpactMine.label>특이점 지뢰</ImpactMine.label>
+  <ImpactMine.description>동작 감지기가 장착된 첨단 지뢰입니다. 적이 감지되면 바로 폭발합니다. 폭파 반경 내에 있으면 이동속도가 잠시 감소합니다.</ImpactMine.description>
+  
+  <FuelBarrel.label>연료통</FuelBarrel.label>
+  <FuelBarrel.description>역사와 전통의 크고 빨간 드럼통입니다. 보다시피 파괴되면 폭발을 일으킵니다.</FuelBarrel.description>
+  
+  <RSDummy.label>미끼 인형</RSDummy.label>
+  <RSDummy.description>가짜 총을 들린 미끼 인형입니다. 뭐, 최소한 적의 시선은 돌릴 수 있습니다.</RSDummy.description>
+  <Bullet_FakeRifle.label>공포탄</Bullet_FakeRifle.label>
+  <Gun_FakeRifle.label>가짜 총.</Gun_FakeRifle.label>
+  <Gun_FakeRifle.description>가짜 총입니다.</Gun_FakeRifle.description>
+
+  <Turret_MC.label>용해포</Turret_MC.label>
+  <Turret_MC.description>대구경 폭발성 액체 금속 포탄을 발사하는 장거리 자동 포탑입니다. 중장갑 메카노이드에 대한 증오에서 태어나 메카노이드 클러스터에 대한 분노로 벼린 망치와도 같습니다. 느린 연사 속도를 뛰어난 사거리와 파괴적인 폭발력으로 상쇄합니다. 근거리 표적을 공격할 수 없고, 파괴 시 폭발할 가능성이 높습니다.</Turret_MC.description>
+  <Turret_MC.comps.6.fuelLabel>재장전까지 남은 탄약</Turret_MC.comps.6.fuelLabel>
+  <Turret_MC.comps.6.fuelGizmoLabel>용해 포탄</Turret_MC.comps.6.fuelGizmoLabel>
+  <Turret_MC.comps.6.outOfFuelMessage>탄약 고갈</Turret_MC.comps.6.outOfFuelMessage>
+  <Artillery_MC.label>용해포</Artillery_MC.label>
+  <Artillery_MC.description>포탑에 설치하는 대구경 포로, 액체 금속 포탄을 발사합니다.</Artillery_MC.description>
+
+  <RocketTurret.label>탄막포</RocketTurret.label>
+  <RocketTurret.description>여러 발의 폭발성 용융 금속 포탄을 동시에 퍼붓는 중장갑 자동 포탑입니다. 사거리는 짧고 연사 속도도 느리지만, 동시에 넓은 범위를 타격하는 파괴적인 화력으로 보완합니다. 파괴될 시 폭발을 일으킬 수 있습니다. 그리고 당연한 말이지만 아군 오사에도 주의해야 합니다.</RocketTurret.description>
+  <RocketTurret.comps.6.fuelLabel>재장전까지 남은 탄약</RocketTurret.comps.6.fuelLabel>
+  <RocketTurret.comps.6.fuelGizmoLabel>용해 포탄</RocketTurret.comps.6.fuelGizmoLabel>
+  <RocketTurret.comps.6.outOfFuelMessage>탄약 고갈</RocketTurret.comps.6.outOfFuelMessage>
+  <Bullet_RocketTurret.label>용해 포탄</Bullet_RocketTurret.label>
+  <Gun_RocketTurret.label>탄막포</Gun_RocketTurret.label>
+  <Gun_RocketTurret.description>포탑에 설치하는 대형 다포신 용해포입니다.</Gun_RocketTurret.description>
+
+  <Turret_Smartmine.label>스마트 지뢰</Turret_Smartmine.label>
+  <Turret_Smartmine.description>주변 목표물에 고폭탄을 발사하는 인공지능 지뢰입니다. 보통 지뢰보다 위협반경이 훨씬 넓습니다. 고폭탄으로 재장전이 가능합니다. 이 작은게 얼마나 위험한지는 널리 알려져 있기 때문에 적들은 이걸 보자마자 파괴하려 들겁니다. 파괴되도 폭발하지 않습니다.</Turret_Smartmine.description>
+  <Turret_Smartmine.comps.3.fuelLabel>재장전까지 남은 탄약</Turret_Smartmine.comps.3.fuelLabel>
+  <Turret_Smartmine.comps.3.fuelGizmoLabel>남은 탄약</Turret_Smartmine.comps.3.fuelGizmoLabel>
+  <Turret_Smartmine.comps.3.outOfFuelMessage>사결 불가. 재장전 필요.</Turret_Smartmine.comps.3.outOfFuelMessage>
+  <Bullet_Smartmine.label>고폭탄</Bullet_Smartmine.label>
+  <Gun_Smartmine.label>포탄 발사기</Gun_Smartmine.label>
+  <Gun_Smartmine.description>단거리 고폭탄 발사기입니다.</Gun_Smartmine.description>
+
+  <Turret_RSCannon.label>대포</Turret_RSCannon.label>
+  <Turret_RSCannon.description>직사로 포탄을 발사하는 대포입니다. 사람이 직접 조작해야 합니다. 무시무시한 파괴력을 발휘할 수 있지만 박격포와 달리 사거리가 제한되어 있습니다. 박격포보다 더 정확하고 빨리 사격합니다.</Turret_RSCannon.description>
+  <Turret_RSCannon.comps.1.fuelLabel>포신 교체까지 남은 발사 횟수</Turret_RSCannon.comps.1.fuelLabel>
+  <Turret_RSCannon.comps.1.fuelGizmoLabel>포신 내구도</Turret_RSCannon.comps.1.fuelGizmoLabel>
+  <Turret_RSCannon.comps.1.outOfFuelMessage>사격 불가. 강화 포신을 새로 교체해야 합니다.</Turret_RSCannon.comps.1.outOfFuelMessage>
+  <Artillery_RSCannon.label>대포.</Artillery_RSCannon.label>
+  <Artillery_RSCannon.description>직사로 포탄을 쏘는 대포입니다.</Artillery_RSCannon.description>
+
+  <Turret_EMPLobber.label>EMP 투척 포탑</Turret_EMPLobber.label>
+  <Turret_EMPLobber.description>전자 장비를 교란하는 EMP 수류탄 발사기가 달린 휴대용 자동 포탑입니다. 탄약이 소진되면 재보급이 필요합니다. 손상 시 펄스 폭발이 발생할 수 있습니다. 아군 오인 사격에 주의해야 합니다.</Turret_EMPLobber.description>
+  <Turret_EMPLobber.comps.5.fuelLabel>탄약 고갈까지 남은 발사 횟수.</Turret_EMPLobber.comps.5.fuelLabel>
+  <Turret_EMPLobber.comps.5.fuelGizmoLabel>남은 탄약</Turret_EMPLobber.comps.5.fuelGizmoLabel>
+  <Turret_EMPLobber.comps.5.outOfFuelMessage>사격 불가. 재장전 필요.</Turret_EMPLobber.comps.5.outOfFuelMessage>
+  <Gun_EMPLobber.label>EMP 투척기</Gun_EMPLobber.label>
+  <Gun_EMPLobber.description>포탑에 설치하는 단순한 EMP 유탄 발사기입니다.</Gun_EMPLobber.description>
+
+  <Turret_FireLobber.label>소이 투척 포탑</Turret_FireLobber.label>
+  <Turret_FireLobber.description>소이 유탄을 퍼붓는 휴대용 자동 포탑입니다. 탄약이 소진되면 재보급이 필요합니다. 손상 시 화염 폭발이 발생할 수 있습니다. 아군 오인 사격과 번지는 화염에 주의해야 합니다. 순식간에 사방이 불바다가 될 수도 있습니다. 경고했습니다.</Turret_FireLobber.description>
+  <Turret_FireLobber.comps.5.fuelLabel>탄약 고갈까지 남은 발사 횟수.</Turret_FireLobber.comps.5.fuelLabel>
+  <Turret_FireLobber.comps.5.fuelGizmoLabel>남은 탄약</Turret_FireLobber.comps.5.fuelGizmoLabel>
+  <Turret_FireLobber.comps.5.outOfFuelMessage>사격 불가. 재장전 필요.</Turret_FireLobber.comps.5.outOfFuelMessage>
+  <Gun_FireLobber.label>소이탄 투척기</Gun_FireLobber.label>
+  <Gun_FireLobber.description>포탑에 설치하는 단순한 소이 유탄 발사기입니다.</Gun_FireLobber.description>
+  <Proj_GrenadeIncendiary.label>소이 유탄</Proj_GrenadeIncendiary.label>
+  
+  <Turret_Incinerator.label>소각 포탑</Turret_Incinerator.label>
+  <Turret_Incinerator.description>불줄기를 분사하는 자동 대형 화염 방사 포탑입니다. 아군의 머리 위로 화염을 퍼부으므로 아군 오사 걱정에서 상대적으로 자유롭지만, 연료를 모두 소모하면 재급유해야 합니다. 이 포탑이 발사하는 화염은 순식간에 사그라들어 가연성이 높은 목표물만 불이 붙습니다. 지근거리의 적은 공격할 수 없고, 손상을 입으면 당연히 폭발합니다. 배치와 운용에 각별히 주의하십시오. 확실히 경고했습니다.</Turret_Incinerator.description>
+  <Turret_Incinerator.comps.6.fuelLabel>연료 고갈까지 남은 사격 횟수</Turret_Incinerator.comps.6.fuelLabel>
+  <Turret_Incinerator.comps.6.fuelGizmoLabel>남은 연료</Turret_Incinerator.comps.6.fuelGizmoLabel>
+  <Turret_Incinerator.comps.6.outOfFuelMessage>사격 불가. 재급유 필요.</Turret_Incinerator.comps.6.outOfFuelMessage>
+  <Gun_IncineratorTurret.label>소각 포탑</Gun_IncineratorTurret.label>
+  <Gun_IncineratorTurret.description>포탑에 장착하는 대형 화염 방사기입니다.</Gun_IncineratorTurret.description>
+  
+  <Turret_Graser.label>그레이저 포탑</Turret_Graser.label>
+  <Turret_Graser.description>막대한 에너지를 소모하는 대형 감마선 레이저 포탑으로, 집중된 고에너지 광선으로 두꺼운 장갑을 뚫고 목표를 불태울 수 있습니다. 하지만 지근거리에 붙은 적은 조준할 수 없고, 파괴시 격렬한 폭발을 일으킬 수 있습니다.</Turret_Graser.description>
+  <Gun_GraserTurret.label>그레이저 포탑</Gun_GraserTurret.label>
+  <Gun_GraserTurret.description>포탑에 장착하는 대형 빔 그레이저입니다.</Gun_GraserTurret.description>
+
+  <Turret_Rotarygun.label>회전포 포탑</Turret_Rotarygun.label>
+  <Turret_Rotarygun.description>표준 구경 탄약을 무시무시한 속도로 퍼붓는 전기 구동식 회전포를 장착한 대형 포탑입니다. 무리지은 적들 상대로 끔찍한 위력을 발휘하지만, 어마어마한 연사 속도 때문에 총열에 무리가 가므로 자주 교체해줘야 합니다. 근거리 목표물과는 교전할 수 없고, 손상을 입으면 폭발할 수도 있습니다.</Turret_Rotarygun.description>
+  <Turret_Rotarygun.comps.6.fuelLabel>총열 교체까지 남은 사격 횟수</Turret_Rotarygun.comps.6.fuelLabel>
+  <Turret_Rotarygun.comps.6.fuelGizmoLabel>총열 내구도</Turret_Rotarygun.comps.6.fuelGizmoLabel>
+  <Turret_Rotarygun.comps.6.outOfFuelMessage>사격 불가. 새로운 총열 필요.</Turret_Rotarygun.comps.6.outOfFuelMessage>
+  <Gun_RotarygunTurret.label>회전포 포탑</Gun_RotarygunTurret.label>
+  <Gun_RotarygunTurret.description>포탑에 장착하는 대형 회전포입니다.</Gun_RotarygunTurret.description>
+
+  <Bullet_MoltenShell.label>용해탄</Bullet_MoltenShell.label>
+  
+  <Turret_MiniSlugger.label>슬러그 포탑</Turret_MiniSlugger.label>
+  <Turret_MiniSlugger.description>대구경 슬러그 총을 탑재한 휴대용 자동 포탑입니다. 사거리도 짧고 단발 사격만 가능하지만, 저지력이 높고 화력도 높습니다. 다른 소형 포탑과 달리 손상을 입어도 폭발하지 않아 실내 보안 용도에 적합합니다. 총열이 사격으로 마모되면 강철로 교체해야 합니다. AI 조준 시스템이 단순해서 직접 조준이 불가능하고, 아군 오사가 발생할 수도 있습니다.</Turret_MiniSlugger.description>
+  <Turret_MiniSlugger.comps.6.fuelLabel>총열 교체까지 남은 사격 횟수</Turret_MiniSlugger.comps.6.fuelLabel>
+  <Turret_MiniSlugger.comps.6.fuelGizmoLabel>총열 내구도</Turret_MiniSlugger.comps.6.fuelGizmoLabel>
+  <Turret_MiniSlugger.comps.6.outOfFuelMessage>사격 불가. 새로운 총열 필요.</Turret_MiniSlugger.comps.6.outOfFuelMessage>
+  <Gun_MiniSlugger.label>슬러그 총</Gun_MiniSlugger.label>
+  <Gun_MiniSlugger.description>포탑에 장착하는 단순한 슬러그 총입니다.</Gun_MiniSlugger.description>
+  <Bullet_MiniSlugger.label>슬러그 탄</Bullet_MiniSlugger.label>
+
+
+  <Turret_MiniShooter.label>슈터 포탑</Turret_MiniShooter.label>
+  <Turret_MiniShooter.description>장사정 소총을 탑재한 휴대용 자동 포탑입니다. 긴 사거리로 강력한 탄환을 단발 사격하지만, AI가 단순해 아군 오사가 벌어질 수도 있습니다. 파괴될 시 폭발할 수도 있으며, 총열이 마모되면 강철로 교체해야 합니다.</Turret_MiniShooter.description>
+  <Turret_MiniShooter.comps.6.fuelLabel>총열 교체까지 남은 사격 횟수</Turret_MiniShooter.comps.6.fuelLabel>
+  <Turret_MiniShooter.comps.6.fuelGizmoLabel>총열 내구도</Turret_MiniShooter.comps.6.fuelGizmoLabel>
+  <Turret_MiniShooter.comps.6.outOfFuelMessage>사격 불가. 새로운 총열 필요.</Turret_MiniShooter.comps.6.outOfFuelMessage>
+  <Gun_MiniShooter.label>슬러그 총</Gun_MiniShooter.label>
+  <Gun_MiniShooter.description>포탑에 장착하는 단순한 소총입니다.</Gun_MiniShooter.description>
+  <Bullet_MiniShooter.label>소총탄</Bullet_MiniShooter.label>
+  
+</LanguageData>

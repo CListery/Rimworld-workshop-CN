@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+  <Bullet_Sentinel.label>等离子球体</Bullet_Sentinel.label>
+  <AD_Sentinel.label>等离子步枪</AD_Sentinel.label>
+  <AD_Sentinel.description>即便以联邦标准也属罕见骇人武器的"哨兵"，是单兵携带的等离子武器。它能连射包裹着金属等离子体的磁性球体。</AD_Sentinel.description>
+  <AD_Sentinel.verbs.Verb_Shoot.label>等离子步枪</AD_Sentinel.verbs.Verb_Shoot.label>
+  <AD_Sentinel.tools.stock.label>枪托</AD_Sentinel.tools.stock.label>
+  <AD_Sentinel.tools.barrel.label>枪管</AD_Sentinel.tools.barrel.label>
+  <Bullet_PBomb.label>等离子炸弹</Bullet_PBomb.label>
+  <AD_PBomb.label>等离子炸弹</AD_PBomb.label>
+  <AD_PBomb.description>被改装成自杀炸弹的便携式等离子反应堆。</AD_PBomb.description>
+  <AD_PBomb.verbs.Verb_ShootOneUse.label>等离子炸弹</AD_PBomb.verbs.Verb_ShootOneUse.label>
+  <Bullet_EMB.label>EMP弹</Bullet_EMB.label>
+  <AD_EMB.label>EMP发射器</AD_EMB.label>
+  <AD_EMB.description>能释放一次高强度EMP的一次性装备。</AD_EMB.description>
+  <AD_EMB.verbs.Verb_ShootOneUse.label>EMP发射器</AD_EMB.verbs.Verb_ShootOneUse.label>
+  <Bullet_AuxPistol.label>熔炉弹</Bullet_AuxPistol.label>
+  <AD_AuxPistol.label>辅助兵手枪</AD_AuxPistol.label>
+  <AD_AuxPistol.description>是更精密的"谈判者"手枪的大规模生产简化版。</AD_AuxPistol.description>
+  <AD_AuxPistol.verbs.Verb_Shoot.label>辅助兵手枪</AD_AuxPistol.verbs.Verb_Shoot.label>
+  <AD_AuxPistol.tools.grip.label>握把</AD_AuxPistol.tools.grip.label>
+  <AD_AuxPistol.tools.barrel.label>枪管</AD_AuxPistol.tools.barrel.label>
+  <Bullet_MCrucibleRifle.label>熔炉弹</Bullet_MCrucibleRifle.label>
+  <Gun_MCrucibleRifle.label>简易熔炉步枪</Gun_MCrucibleRifle.label>
+  <Gun_MCrucibleRifle.description>用损坏的联邦武器部件拼凑而成的临时熔炉武器。虽具备部分真正熔炉武器的特性，但因设计粗糙导致精度低下且射速缓慢。</Gun_MCrucibleRifle.description>
+  <Gun_MCrucibleRifle.verbs.Verb_Shoot.label>简易熔炉步枪</Gun_MCrucibleRifle.verbs.Verb_Shoot.label>
+  <Gun_MCrucibleRifle.tools.stock.label>枪托</Gun_MCrucibleRifle.tools.stock.label>
+  <Gun_MCrucibleRifle.tools.barrel.label>枪管</Gun_MCrucibleRifle.tools.barrel.label>
+
+
+</LanguageData>

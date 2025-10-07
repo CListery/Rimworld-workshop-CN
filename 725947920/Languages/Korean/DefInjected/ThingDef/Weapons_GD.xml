@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Bullet_MSST.label>고속 장갑 관통탄</Bullet_MSST.label>
+
+  <GD_MSST.label>모듈형 삼혈총</GD_MSST.label>
+  <GD_MSST.description>장갑관통 능력이 높은 표준형 권총. 한 번에 총알을 세 발씩 발사합니다.
+
+그레이데일 디펜스 ATX10 "오셀롯" 시리즈 모듈형 부무장 체계, 표준 삼혈총 버전.
+
+전작인 링스 전술 권총 같은 재래식 권총과 달리 이 권총은 튜브식 총열 겸 탄창과 전기 격발식 탄약을 사용합니다. 장갑관통탄 세 발을 거의 동시에 발사합니다.</GD_MSST.description>
+  <GD_MSST.tools.grip.label>손잡이</GD_MSST.tools.grip.label>
+  <GD_MSST.tools.barrel.label>총열</GD_MSST.tools.barrel.label>
+
+  
+  <Bullet_MSSS.label>플레솃탄</Bullet_MSSS.label>
+
+  <GD_MSSS.label>모듈형 속사권총</GD_MSSS.label>
+  <GD_MSSS.description>단거리 탄환 분무기. 그저그런 화력을 무지막지한 탄환의 숫자로 벌충합니다.
+
+그레이데일 디펜스 ATX10 "오셀롯" 시리즈 모듈형 부무장 체계, 속사 권총 버전.
+
+탄창 겸 총열 튜브에서 대량의 장갑관통 다트를 고속으로 쏟아내는 속사 권총입니다.</GD_MSSS.description>
+  <GD_MSSS.tools.grip.label>손잡이</GD_MSSS.tools.grip.label>
+  <GD_MSSS.tools.barrel.label>총열</GD_MSSS.tools.barrel.label>
+
+
+  <Bullet_MSSF.label>소형 유탄</Bullet_MSSF.label>
+  
+  <GD_MSSF.label>모듈형 유탄권총</GD_MSSF.label>
+  <GD_MSSF.description>손으로 던지는 것보다는 멀리 수류탄을 쏘는 경유탄 발사기입니다.
+
+그레이데일 디펜스 ATX10 "오셀롯" 시리즈 모듈형 부무장 체계, 유탄 권총 버전.
+
+그레이데일 디펜스 "오셀롯" 모듈식 부무장 시스템의 유탄권총 타입입니다. 본래 신호탄 발사기로 설계되었지만 금새 살상용도로 전환되어 지금은 파편 유탄을 발사하고 있습니다.</GD_MSSF.description>
+  <GD_MSSF.tools.grip.label>손잡이</GD_MSSF.tools.grip.label>
+  <GD_MSSF.tools.barrel.label>총열</GD_MSSF.tools.barrel.label>
+
+  <Bullet_MSSH.label>권총 발사체</Bullet_MSSH.label>
+  
+  <GD_MSSH.label>모듈형 하이브리드 권총</GD_MSSH.label>
+  <GD_MSSH.description>속사 기능이 있는 고급 권총입니다. 전반적인 성능이 높습니다.
+  
+  그레이데일 디펜스 ATX10-A "아크틱 오셀롯" 하이브리드 권총.
+  
+  오셀롯 모듈형 부무장 체계 중에서도 가장 최첨단 버전인 "아크틱 오셀롯"은 전자기 하이브리드 사격 메커니즘을 통해 강력한 장갑 관통탄을 발사합니다. 설계 특성상 하이브리드 권총은 모듈형 부무장 체계로 분해할 수 없습니다.</GD_MSSH.description>
+  <GD_MSSH.tools.grip.label>손잡이</GD_MSSH.tools.grip.label>
+  <GD_MSSH.tools.barrel.label>총열</GD_MSSH.tools.barrel.label>
+
+  <Bullet_TacticalPistol.label>고속 장갑 관통탄</Bullet_TacticalPistol.label>
+
+  <GD_TacticalPistol.label>보안 권총</GD_TacticalPistol.label>
+  <GD_TacticalPistol.description>장갑관통탄을 쏘는 표준형 권총입니다.
+	
+그레이데일 디펜스 ATX8 "링스" 경량 개인 방호 무기.
+	
+튼튼한 고성능 전술 권총입니다. 그레이데일 재단은 보다 다재다능한 오셀롯 시리즈의 개발 이후 이 무장을 경비 부대 표준 지급품 목록에서 제외했지만, 신뢰성이 높아 여전히 많은 사람들이 이 권총을 사용하고 있습니다.</GD_TacticalPistol.description>
+  <GD_TacticalPistol.tools.grip.label>손잡이</GD_TacticalPistol.tools.grip.label>
+  <GD_TacticalPistol.tools.barrel.label>총열</GD_TacticalPistol.tools.barrel.label>
+
+  <Bullet_ModularRifle.label>소총탄</Bullet_ModularRifle.label>
+
+  <GD_ModularCarbine.label>모듈형 카빈</GD_ModularCarbine.label>
+  <GD_ModularCarbine.description>근거리 전투에 적합한 카빈 소총입니다. 그레이데일 장비 조립 설비에서 모듈형 소총 킷과 이 카빈 소총을 결합하여 다른 모듈형 소총 체계 총기를 제작할 수 있습니다.
+
+그레이데일 디펜스 ATR-12 "팬서" 모듈형 소총 체계 6세대, 카빈 버전.
+
+비록 다른 모듈형 소총 체계의 재료 취급 당하긴 하지만 이 카빈 자체도 괜찮은 근거리 전투용 총기입니다. 튼튼하고 단순한 설계 덕에 보안 병력들이 많이 사용합니다.</GD_ModularCarbine.description>
+  <GD_ModularCarbine.tools.stock.label>개머리판</GD_ModularCarbine.tools.stock.label>
+  <GD_ModularCarbine.tools.barrel.label>총열</GD_ModularCarbine.tools.barrel.label>
+
+  <GD_ModularRifle.label>모듈형 소총</GD_ModularRifle.label>
+  <GD_ModularRifle.description>만능 돌격 소총입니다. 그레이데일 장비 조립 설비에서 모듈형 카빈과 소총킷으로 해체할 수 있습니다.
+
+그레이데일 디펜스 ATR-12 "팬서" 모듈형 소총 체계 6세대, 돌격 소총 버전.
+
+무탄피탄을 사용하는 다재다능한 소총입니다. 설계가 튼튼하고 단순해 개척지 민병대들 사이에서 매우 인기가 높습니다. 총열 아래에는 마이크로 미사일 발사기를 장착했습니다.</GD_ModularRifle.description>
+  <GD_ModularRifle.tools.stock.label>개머리판</GD_ModularRifle.tools.stock.label>
+  <GD_ModularRifle.tools.barrel.label>총열</GD_ModularRifle.tools.barrel.label>
+  
+  <GD_ModularRifle.comps.0.chargeNoun>마이크로 미사일</GD_ModularRifle.comps.0.chargeNoun>
+  <Proj_MicroMissile.label>마이크로 미사일</Proj_MicroMissile.label>
+  <MicroMissileLauncher.label>마이크로 미사일 발사</MicroMissileLauncher.label>
+  <MicroMissileLauncher.description>목표 지점에 마이크로 미사일을 발사합니다.</MicroMissileLauncher.description>
+
+  <Bullet_ModularDMR.label>소총탄</Bullet_ModularDMR.label>
+
+  <GD_ModularDMR.label>모듈형 DMR</GD_ModularDMR.label>
+  <GD_ModularDMR.description>위력이 낮지만 사격속도가 빠른 가벼운 저격 무기입니다. 힛 앤 런 전술에 적합합니다. 그레이데일 장비 조립 설비에서 모듈형 카빈과 DMR킷으로 해체할 수 있습니다.
+
+그레이데일 디펜스 ATR-12 "팬서" 모듈형 소총 체계 6세대, 지정사수 소총 버전.
+
+정밀화력 지원을 위해 설계된 지정사수 소총입니다. 사냥에도 쓸만합니다.</GD_ModularDMR.description>
+  <GD_ModularDMR.tools.stock.label>개머리판</GD_ModularDMR.tools.stock.label>
+  <GD_ModularDMR.tools.barrel.label>총열</GD_ModularDMR.tools.barrel.label>
+
+  <GD_ModularLMG.label>모듈형 기관총</GD_ModularLMG.label>
+  <GD_ModularLMG.description>기본 경기관총보다 사거리가 긴 자동화기입니다. 돌격소총보다 총알을 여러발 쏘지만, 사격 간격이 길어 돌격용 보다는 지원용으로 사용하는데 적합합니다. 그레이데일 장비 조립 설비에서 모듈형 카빈과 LMG킷으로 해체할 수 있습니다.
+
+그레이데일 디펜스 ATR-12 "팬서" 모듈형 소총 체계 6세대, 경기관총 버전.
+
+튼튼한 설계의 경기관총으로, 끊임없는 속사로 병력을 지원하기에 좋습니다.</GD_ModularLMG.description>
+  <GD_ModularLMG.tools.stock.label>개머리판</GD_ModularLMG.tools.stock.label>
+  <GD_ModularLMG.tools.barrel.label>총열</GD_ModularLMG.tools.barrel.label>
+  
+  <Bullet_MRSH.label>소총 발사체</Bullet_MRSH.label>
+  
+  <GD_HybridRifle.label>모듈형 하이브리드 소총</GD_HybridRifle.label>
+  <GD_HybridRifle.description>다목적 고급 소총입니다. 표준 전자기 소총보다 장갑관통력이 높고, 사격 발수도 많습니다. 대신 저지력과 화력이 떨어집니다.
+
+그레이데일 디펜스 ATR-12 "팬서" 모듈형 소총 체계 6세대 mod.5. "데저트 팬서" 하이브리드 소총.
+
+이 모델은 다른 팬서 MRS와 달리 화력과 장갑 관통 능력을 강화하기 위해 추가적인 사격 메커니즘이 증설되었습니다. 격발 후 총열의 전자기 유도 도선를 따라 가속된 소총 발사체는 총구에서 엄청난 속도로 사출됩니다.</GD_HybridRifle.description>
+  <GD_HybridRifle.tools.stock.label>개머리판</GD_HybridRifle.tools.stock.label>
+  <GD_HybridRifle.tools.barrel.label>총열</GD_HybridRifle.tools.barrel.label>
+
+
+  <Bullet_HVSMG.label>고속 장갑 관통탄</Bullet_HVSMG.label>
+
+  <GD_HVSMG.label>보안 기관단총</GD_HVSMG.label>
+  <GD_HVSMG.description>장갑관통탄을 쏘는 기관단총입니다. 빠르고 치명적인 근접 전투 병기입니다.
+
+그레이데일 디펜스 ADW16 "카라칼" 초고속 개인 방어 화기.
+
+"카라칼"은 그레이데일 디펜스가 제작한 기관단총입니다. 보다 다재다능한 "오셀롯" 시리즈가 개발된 이후 그레이데일에서는 생산이 중단되었으나, 서드파티 총기 회사들은 여전히 카라칼을 생산하고 있습니다.</GD_HVSMG.description>
+  <Bullet_MultiLauncher.label>파편 유탄</Bullet_MultiLauncher.label>
+  <GD_GrenadeLauncher.label>다목적 발사기</GD_GrenadeLauncher.label>
+  <GD_GrenadeLauncher.description>그레이데일 디펜스 GMG31 "재규어" 다목적 지원 발사기, 파편 유탄 발사기 설정.
+
+매우 다재다능한 지원화기인 "재규어" 다목적 발사기는 믿음직스럽고 뛰어난 무기입니다. 그레이데일 장비 조립 설비에서 간단한 조작만 가하면 설정을 변경할 수 있습니다. 파편 유탄을 쏘는 이 설정은 적의 손에 있다면 매우 위험할 수 있습니다.
+
+파편탄 설정: 다목적 발사기 기본 설정입니다. 범위 공격을 합니다.
+산탄 설정: 근접 전투 설정입니다. 다수의 산탄을 한 번에 발사합니다.
+소이탄 설정: 화염 피해를 가하고 목표 범위에 불을 붙입니다.
+연막탄 설정: 피해를 주지 않으며 목표 범위에 연막을 형성합니다.</GD_GrenadeLauncher.description>
+  <GD_GrenadeLauncher.tools.stock.label>개머리판</GD_GrenadeLauncher.tools.stock.label>
+  <GD_GrenadeLauncher.tools.barrel.label>총열</GD_GrenadeLauncher.tools.barrel.label>
+  <GD_GrenadeLauncher.verbs.Verb_Shoot.label>다목적 발사기</GD_GrenadeLauncher.verbs.Verb_Shoot.label>
+
+<Bullet_INGrenadeLauncher.label>소이 유탄</Bullet_INGrenadeLauncher.label>
+
+  <GD_INGrenadeLauncher.label>다목적 발사기(소이탄)</GD_INGrenadeLauncher.label>
+  <GD_INGrenadeLauncher.description>그레이데일 디펜스 GMG31 "재규어" 다목적 지원 발사기, 소이 유탄 발사기 설정.
+
+매우 다재다능한 지원화기인 "재규어" 다목적 발사기는 믿음직스럽고 뛰어난 무기입니다. 그레이데일 장비 조립 설비에서 간단한 조작만 가하면 설정을 변경할 수 있습니다. 멀리서 소이탄을 갈깁니다. 멋지네요.
+
+파편탄 설정: 다목적 발사기 기본 설정입니다. 범위 공격을 합니다.
+산탄 설정: 근접 전투 설정입니다. 다수의 산탄을 한 번에 발사합니다.
+소이탄 설정: 화염 피해를 가하고 목표 범위에 불을 붙입니다.
+연막탄 설정: 피해를 주지 않으며 목표 범위에 연막을 형성합니다.</GD_INGrenadeLauncher.description>
+  <GD_INGrenadeLauncher.tools.stock.label>개머리판</GD_INGrenadeLauncher.tools.stock.label>
+  <GD_INGrenadeLauncher.tools.barrel.label>총열</GD_INGrenadeLauncher.tools.barrel.label>
+  
+  <Bullet_SKGrenadeLauncher.label>연막 유탄</Bullet_SKGrenadeLauncher.label>
+
+  <GD_SKGrenadeLauncher.label>다목적 발사기(연막탄)</GD_SKGrenadeLauncher.label>
+  <GD_SKGrenadeLauncher.description>그레이데일 디펜스 GMG31 "재규어" 다목적 지원 발사기, 연막탄 발사기 설정.
+
+매우 다재다능한 지원화기인 "재규어" 다목적 발사기는 믿음직스럽고 뛰어난 무기입니다. 그레이데일 장비 조립 설비에서 간단한 조작만 가하면 설정을 변경할 수 있습니다. 연막을 발사해 아군을 보호하거나 적의 사격을 교란할 수 있습니다.
+
+파편탄 설정: 다목적 발사기 기본 설정입니다. 범위 공격을 합니다.
+산탄 설정: 근접 전투 설정입니다. 다수의 산탄을 한 번에 발사합니다.
+소이탄 설정: 화염 피해를 가하고 목표 범위에 불을 붙입니다.
+연막탄 설정: 피해를 주지 않으며 목표 범위에 연막을 형성합니다.</GD_SKGrenadeLauncher.description>
+  <GD_SKGrenadeLauncher.tools.stock.label>개머리판</GD_SKGrenadeLauncher.tools.stock.label>
+  <GD_SKGrenadeLauncher.tools.barrel.label>총열</GD_SKGrenadeLauncher.tools.barrel.label>
+
+  <Bullet_BSLauncher.label>산탄</Bullet_BSLauncher.label>
+
+  <GD_BSLauncher.label>다목적 발사기(산탄)</GD_BSLauncher.label>
+  <GD_BSLauncher.description>그레이데일 디펜스 GMG31 "재규어" 다목적 지원 발사기, 산탄 발사기 설정.
+
+매우 다재다능한 지원화기인 "재규어" 다목적 발사기는 믿음직스럽고 뛰어난 무기입니다. 그레이데일 장비 조립 설비에서 간단한 조작만 가하면 설정을 변경할 수 있습니다. 다른 다목적 발사기 설정과는 달리 유탄 대신 여러 발의 산탄을 동시 발사합니다.
+
+파편탄 설정: 다목적 발사기 기본 설정입니다. 범위 공격을 합니다.
+산탄 설정: 근접 전투 설정입니다. 다수의 산탄을 한 번에 발사합니다.
+소이탄 설정: 화염 피해를 가하고 목표 범위에 불을 붙입니다.
+연막탄 설정: 피해를 주지 않으며 목표 범위에 연막을 형성합니다.</GD_BSLauncher.description>
+  <GD_BSLauncher.tools.stock.label>개머리판</GD_BSLauncher.tools.stock.label>
+  <GD_BSLauncher.tools.barrel.label>총열</GD_BSLauncher.tools.barrel.label>
+
+</LanguageData>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <MapPreview.Title>地图预览</MapPreview.Title>
+
+  <MapPreview.Settings.Tab.Preview>预览</MapPreview.Settings.Tab.Preview>
+  <MapPreview.Settings.Tab.Toolbar>工具列</MapPreview.Settings.Tab.Toolbar>
+  <MapPreview.Settings.EnableMapPreview>启用地图预览</MapPreview.Settings.EnableMapPreview>
+  <MapPreview.Settings.EnableToolbar>启用世界地图工具栏</MapPreview.Settings.EnableToolbar>
+  <MapPreview.Settings.LockWindowPositions>固定视窗位置</MapPreview.Settings.LockWindowPositions>
+  <MapPreview.Settings.AutoOpenPreviewOnWorldMap>切至世界地图自动打开预览视窗</MapPreview.Settings.AutoOpenPreviewOnWorldMap>
+  <MapPreview.Settings.EnableSeedRerollFeature>随机生成功能已启用</MapPreview.Settings.EnableSeedRerollFeature>
+  <MapPreview.Settings.EnableSeedRerollFeature.MapRerollConflict>显示地图种子重置按钮（因为安裝了Map Reroll模组，此功能不可用）</MapPreview.Settings.EnableSeedRerollFeature.MapRerollConflict>
+  <MapPreview.Settings.EnableWorldSeedRerollFeature>显示世界种子重置按钮</MapPreview.Settings.EnableWorldSeedRerollFeature>
+  <MapPreview.Settings.PreviewWindowSize>预览窗大小</MapPreview.Settings.PreviewWindowSize>
+  <MapPreview.Settings.IncludeCaves>预览生成洞穴（关闭可加快速度）</MapPreview.Settings.IncludeCaves>
+  <MapPreview.Settings.EnableTrueTerrainColors>使用真实的地形颜色（启用对mod添加的地形的支持，也适用于 Map Reroll）</MapPreview.Settings.EnableTrueTerrainColors>
+  <MapPreview.Settings.SkipRiverFlowCalc>使用河流生成器优化（更快，但与Core略有不同）</MapPreview.Settings.SkipRiverFlowCalc>
+
+  <MapPreview.World.WaitForPreview>当前正在生成地图预览，请稍候再继续...</MapPreview.World.WaitForPreview>
+  <MapPreview.World.ShowHidePreview>切换地图预览。</MapPreview.World.ShowHidePreview>
+  <MapPreview.World.RerollMapSeed>重掷這张地图的种子。</MapPreview.World.RerollMapSeed>
+  <MapPreview.World.ResetMapSeed>撤消并將重置为原始。</MapPreview.World.ResetMapSeed>
+  <MapPreview.World.RerollWorldSeed>用随机种子生成一个新世界。</MapPreview.World.RerollWorldSeed>
+  <MapPreview.World.OpenSettings>打开设置。</MapPreview.World.OpenSettings>
+
+  <MapPreview.PreviewGenerationFailed>与某个模组发生冲突，地图预览生成失败。请到创意工坊到回报此问题，以便创建兼容性修补。关闭后，请上传您的日志文件，并在错误报告中包含该链接。</MapPreview.PreviewGenerationFailed>
+
+  <MapPreview.Integration.MapDesigner.OpenSettings>开启地图设计器。</MapPreview.Integration.MapDesigner.OpenSettings>
+  <MapPreview.Integration.MapDesigner.Enabled>显示「地图设计器」按钮</MapPreview.Integration.MapDesigner.Enabled>
+
+  <MapPreview.Integration.PrepareLanding.Open>开启「准备着陆」</MapPreview.Integration.PrepareLanding.Open>
+  <MapPreview.Integration.PrepareLanding.Enabled>显示「准备着陆」按钮</MapPreview.Integration.PrepareLanding.Enabled>
+
+  <MapPreview.Integration.WorldEdit.Open>开启「世界编辑」</MapPreview.Integration.WorldEdit.Open>
+  <MapPreview.Integration.WorldEdit.Enabled>显示「世界编辑」按钮</MapPreview.Integration.WorldEdit.Enabled>
+
+</LanguageData>

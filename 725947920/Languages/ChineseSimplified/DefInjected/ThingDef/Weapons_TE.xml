@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Bullet_Tyrant.label>动能弹</Bullet_Tyrant.label>
+
+  <TE_KineticRifle.label>动能步枪</TE_KineticRifle.label>
+  <TE_KineticRifle.description>射速迅捷的半自动步枪，发射高 stopping power 且造成钝器伤害的射弹。与其他高级步枪相比射程较短、伤害较低，但射击间隔短且精度高，自有其用武之地。
+
+  提西福涅企业三式"暴君"动能冲击步枪。
+
+  不求干脆利落。这正是关键所在。
+
+  暴君是提西福涅猎杀分遣队的制式步枪。为近距离战斗设计，秉持着对敌人施加高速沉重冲击的理念。它发射高速动能独头弹，如同施工大锤般猛击敌人，以无情的高速射速和磐石般的 stopping power 弥补了射程与火力的不足。暴君配备先进目标捕获与主动追踪系统，用于快速瞄准。在联邦杂种制造的废墟中猎杀他们时，犹豫不仅危险，更是对受害者的侮辱。</TE_KineticRifle.description>
+
+  <Bullet_Tormentor.label>动能弹</Bullet_Tormentor.label>
+
+  <TE_KineticPistol.label>动能手枪</TE_KineticPistol.label>
+  <TE_KineticPistol.description>提西福涅企业六式"折磨者"动能冲击手枪。
+
+  迅捷而残忍，饱含恶意。
+
+  折磨者是提西福涅猎杀分遣队的制式手枪。一把高速动能手枪，用于执行需要速度与恶意的任务，如近战、伏击、处决。凭借高 stopping power 和即便对于手枪也堪称骇人的射速，它在瞬息万变的近距"打了就跑"战斗中堪称完美。动能武器不靠穿透杀伤，而是以沉重的动能冲击将目标摧垮。它并非副武器，更像是口袋尺寸的行刑者。</TE_KineticPistol.description>
+  <TE_KineticPistol.verbs.Verb_Shoot.label>动能手枪</TE_KineticPistol.verbs.Verb_Shoot.label>
+
+  <Bullet_Oppressor.label>冲击罐</Bullet_Oppressor.label>
+
+  <TE_ThuddGun.label>冲击枪</TE_ThuddGun.label>
+  <TE_ThuddGun.description>提西福涅企业十一式"压迫者"动能冲击罐发射器。
+
+  为敌众我寡之时准备。
+
+  压迫者是提西福涅的群体控制武器——尽管他们并不在意被控制群体的死活。它发射能造成范围冲击波伤害的动能冲击罐。虽是近程武器，但其威力在最大射程处亦不衰减。压迫者并非精密武器，也无此必要。精度是逐个瞄准时才需要的。压迫者则以复数单位解决问题。它是对成群结队的联邦辅助兵或蜂拥而至的追踪虫等集群敌人发出的讯息。
+
+  一个足以轰碎脑壳的明确讯息。</TE_ThuddGun.description>
+  <TE_ThuddGun.verbs.Verb_Shoot.label>冲击枪</TE_ThuddGun.verbs.Verb_Shoot.label>
+
+  <Bullet_Wailer.label>动能弹</Bullet_Wailer.label>
+
+  <TE_KineticLongRifle.label>动能长步枪</TE_KineticLongRifle.label>
+  <TE_KineticLongRifle.description>提西福涅企业四式"哀嚎者"动能冲击步枪。
+
+  狙击手需要耐心。哀嚎者则不然。
+
+  哀嚎者是为单一目的设计的高速射击精确射手步枪：在联邦杂种的狙击手扣动扳机前轰碎他们的脑袋。为快速执行反狙击任务而打造的哀嚎者，结合了高 stopping power 与对于狙击步枪而言异常迅捷的目标捕获能力。若射程不及哀嚎者，与之对抗将绝非乐事——它能如此快速地倾泻动能独头弹，足以将狙击手间的对决变成单方面的处刑。与那些将敌人蒸发的联邦武器不同，哀嚎者通过动能冲击摧垮骨骼、装甲乃至狙击手的自尊。可谓是对狙击手之怒火的物理具现。</TE_KineticLongRifle.description>
+
+  <Bullet_Atrocity.label>奇点球体</Bullet_Atrocity.label>
+
+  <TE_StormCannon.label>奇点投射器</TE_StormCannon.label>
+  <TE_StormCannon.description>提西福涅企业二十二式"暴行"广域压制系统。
+
+  不给予速死。正因如此才显残忍。
+
+  暴行广域压制系统并非直接杀死敌人的武器。它是用来挫伤其势头、打散其阵型、粉碎其主动权的武器。通过集中射击低伤害的动能射弹来减缓敌人移动、瓦解阵型、阻滞冲锋。敌人畏惧它，并非因为会被杀死，而是因为会停滞不前。或可称之为远程矫正工具。</TE_StormCannon.description>
+
+  <Bullet_Harrower.label>动能束</Bullet_Harrower.label>
+
+  <TE_KineticLance.label>动能长矛</TE_KineticLance.label>
+  <TE_KineticLance.description>提西福涅企业零式"苦难者"定向动能波释放器
+
+  非为求生而造。仅为承载憎恶而生。
+
+  苦难者是提西福涅为对抗联邦机甲服所给出的答案。一种近程动能长矛，可投射强大的持续聚焦冲击波。此武器并非打击目标，而是将其分解。与大多数提西福涅武器不同，使用苦难者需站稳脚跟，耐心等待能量释放，同时亦需危险地贴近敌人。短射程与长充能时间使其成为危险的武器……但一旦发射，所有缺点皆归于无意义。
+
+  血肉剥离，装甲崩解，机甲服倾覆。对联邦机甲服的回敬，化作一道漫长而痛苦的动能暴力洪流。</TE_KineticLance.description>
+
+</LanguageData>

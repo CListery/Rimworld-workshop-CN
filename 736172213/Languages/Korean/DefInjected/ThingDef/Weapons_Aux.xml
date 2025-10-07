@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Bullet_Sentinel.label>플라즈마 구체</Bullet_Sentinel.label>
+
+  <AD_Sentinel.label>플라즈마 소총</AD_Sentinel.label>
+  <AD_Sentinel.description>연방 기준으로도 희귀하고 소름끼치는 무기인 '센티넬'은 개인 휴대용 플라즈마 화기입니다. 이 무기는 금속 플라즈마를 담고 있는 자기 구체를 속사합니다.</AD_Sentinel.description>
+  <AD_Sentinel.verbs.Verb_Shoot.label>플라즈마 소총</AD_Sentinel.verbs.Verb_Shoot.label>
+  <AD_Sentinel.tools.stock.label>개머리판</AD_Sentinel.tools.stock.label>
+  <AD_Sentinel.tools.barrel.label>총열</AD_Sentinel.tools.barrel.label>
+
+  <Bullet_PBomb.label>플라즈마 폭탄</Bullet_PBomb.label>
+
+  <AD_PBomb.label>플라즈마 폭탄</AD_PBomb.label>
+  <AD_PBomb.description>자살 폭탄으로 개조된 휴대용 플라즈마 반응로입니다.</AD_PBomb.description>
+  <AD_PBomb.verbs.Verb_ShootOneUse.label>플라즈마 폭탄</AD_PBomb.verbs.Verb_ShootOneUse.label>
+
+  <Bullet_EMB.label>EMP탄</Bullet_EMB.label>
+
+  <AD_EMB.label>EMP 방출기</AD_EMB.label>
+  <AD_EMB.description>주변에 막대한 출력의 EMP를 방출하는 1회용 장비입니다.</AD_EMB.description>
+  <AD_EMB.verbs.Verb_ShootOneUse.label>EMP 방출기</AD_EMB.verbs.Verb_ShootOneUse.label>
+
+  <Bullet_AuxPistol.label>크루시블 탄</Bullet_AuxPistol.label>
+
+  <AD_AuxPistol.label>보조병 권총</AD_AuxPistol.label>
+  <AD_AuxPistol.description>보다 정교한 네고시에이터 권총의 대량 생산용 열화판입니다.</AD_AuxPistol.description>
+  <AD_AuxPistol.verbs.Verb_Shoot.label>보조병 권총</AD_AuxPistol.verbs.Verb_Shoot.label>
+  <AD_AuxPistol.tools.grip.label>손잡이</AD_AuxPistol.tools.grip.label>
+  <AD_AuxPistol.tools.barrel.label>총열</AD_AuxPistol.tools.barrel.label>
+
+  <Bullet_MCrucibleRifle.label>크루시블 탄</Bullet_MCrucibleRifle.label>
+
+  <Gun_MCrucibleRifle.label>급조 크루시블 소총</Gun_MCrucibleRifle.label>
+  <Gun_MCrucibleRifle.description>부서진 연방 무기 부품으로 제작된 급조 크루시블 화기입니다. 진짜 크루시블 화기와 특징을 어느정도 공유하지만, 설계 자체가 조악해 명중률이 떨어지고 연사속도도 느립니다.</Gun_MCrucibleRifle.description>
+  <Gun_MCrucibleRifle.verbs.Verb_Shoot.label>급조 크루시블 소총</Gun_MCrucibleRifle.verbs.Verb_Shoot.label>
+  <Gun_MCrucibleRifle.tools.stock.label>개머리판</Gun_MCrucibleRifle.tools.stock.label>
+  <Gun_MCrucibleRifle.tools.barrel.label>총열</Gun_MCrucibleRifle.tools.barrel.label>
+
+
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguagData>
+	<VPEP.TargetCannotBeSameFactionAsCaster>目标不能是殖民者。</VPEP.TargetCannotBeSameFactionAsCaster>
+	<VPEP.TargetMustBeSameFactionAsCaster>目标必须是囚犯或殖民者。</VPEP.TargetMustBeSameFactionAsCaster>
+	<VPEP.TargetMustBePrisonerOrSlave>目标必须是囚犯或奴隶。</VPEP.TargetMustBePrisonerOrSlave>
+	<VPEP.DegradePsycast>这是由退化灵能导致的。</VPEP.DegradePsycast>
+	<VPEP.TargetMustHaveBrainLeech>目标必须被施法者植入脑蛭。</VPEP.TargetMustHaveBrainLeech>
+	<VPEP.TargetIsPuppetAlready>目标已是傀儡。</VPEP.TargetIsPuppetAlready>
+	<VPEP.CannotHaveMorePuppets>已达傀儡数量上限。</VPEP.CannotHaveMorePuppets>
+	<VPEP.Puppets>傀儡</VPEP.Puppets>
+	<VPEP.PuppetsGizmoTip>操控者需足够灵能容量才能维持傀儡。通过施展意识分裂可提升灵能容量以维持更多傀儡，但请注意这将使操控者及其所有傀儡陷入{0}昏迷。\n\n当前灵能容量：{1}</VPEP.PuppetsGizmoTip>
+	<VPEP.PuppetsUsage>现有傀儡：</VPEP.PuppetsUsage>
+	<VPEP.TargetMustBePuppetOfCaster>目标必须是施法者的傀儡。</VPEP.TargetMustBePuppetOfCaster>
+	<VPEP.NoPuppets>暂无傀儡。</VPEP.NoPuppets>
+	<VPEP.MindJumpTitle>意识跃迁</VPEP.MindJumpTitle>
+	<VPEP.MindJumpText>{操控者姓名}已死亡。在{操控者代词}死前，{操控者代词}对{新操控者姓名}使用了意识跃迁能力。现在{新操控者姓名}成为新的操控者。</VPEP.MindJumpText>
+	
+</LanguagData>

@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Bullet_Warbringer.label>에너지 볼트</Bullet_Warbringer.label>
+
+  <AD_CrucibleRifle.label>크루시블 소총</AD_CrucibleRifle.label>
+  <AD_CrucibleRifle.description>티시폰 엔터프라이즈 C72식 “워브링어” 열에너지 투사 소총
+  
+'놈들의 화염을 다시 돌려줘라'
+
+워브링어는 연방의 악명높은 퍼시피케이터 소총을 역설계한 열에너지 투사 소총입니다. 섬세하기보다 증오어린 손길 아래 재탄생한 이 소총은 대부분의 사용자들이 이해하지 못하는 원리로 크루시블 반응 약실에서 집중된 열 에너지 볼트를 쏟아냅니다. 전자기 소총보다 연사속도가 느리지만, 더 멀리, 정확한 사격을 갈깁니다. 워브링어의 폭력적인 설계는 우아한 연방 물건과는 다릅니다. 매 사격마다 연방에게서 훔쳐낸 화염으로 놈들을 불태워준다는 메시지를 담았으니까요. 중요한 건 그거죠.
+
+연방놈들이 보기에는 복제품이겠지만 티시폰은 마땅한 응징이라고 부를 겁니다.</AD_CrucibleRifle.description>
+  <AD_CrucibleRifle.verbs.Verb_Shoot.label>크루시블 소총</AD_CrucibleRifle.verbs.Verb_Shoot.label>
+  <AD_CrucibleRifle.tools.stock.label>개머리판</AD_CrucibleRifle.tools.stock.label>
+  <AD_CrucibleRifle.tools.barrel.label>총열</AD_CrucibleRifle.tools.barrel.label>
+
+  <Bullet_Hellmaker.label>에너지 볼트</Bullet_Hellmaker.label>
+
+  <AD_CruciblePistol.label>크루시블 권총</AD_CruciblePistol.label>
+  <AD_CruciblePistol.description>티시폰 엔터프라이즈 C75식 “헬메이커” 열 에너지 투사 권총
+  
+'작고도 섬세한 무자비함'
+
+연방 네고시에이터 스넙 카빈은 기반으로 제작한 헬메이커는 근거리에서 효율적으로 적들을 처단하기 위해 설계한 소형 크루시블 권총입니다. 한 발 한 발이 고통스러운 집속 열 에너지 볼트를 짧게 속사합니다. 헬메이커는 매우 정교한 기계지만 위력은 무시무시합니다. 정밀하고, 강력하면서도 주머니에 쏙 들어가는 초소형 전쟁 범죄라고 할 수 있겠네요. 헬메이커라는 이름은 다 이유가 있어서 붙은 겁니다. 왜냐고 물어볼만큼 가까이 다가갔다면 이미 그 이유를 알아차리는 물건이죠.</AD_CruciblePistol.description>
+  <AD_CruciblePistol.verbs.Verb_Shoot.label>크루시블 권총</AD_CruciblePistol.verbs.Verb_Shoot.label>
+  <AD_CruciblePistol.tools.grip.label>손잡이</AD_CruciblePistol.tools.grip.label>
+  <AD_CruciblePistol.tools.barrel.label>총열</AD_CruciblePistol.tools.barrel.label>
+
+  <Bullet_Coercer.label>열선</Bullet_Coercer.label>
+
+  <AD_HeatProjector.label>열선 투사기</AD_HeatProjector.label>
+  <AD_HeatProjector.description>티시폰 엔터프라이즈 H32식 "코어서" 소이 에너지 투사 장비
+  
+'어디 마음껏 도망쳐봐라, 그래봐야 더 빨리 타들어갈 뿐이니.'
+
+코어서는 티시폰의 야전용 소이 에너지 투사기입니다. 연방제 아비터보다 정밀함은 덜하지만 지독하긴 매한가지인 물건이죠. 연방제 원본보다 사거리와 정확도는 떨어지지만, 순수한 악의로 벌충합니다. 동시에 열에너지 탄을 여러발 쏟아내니까요. 전략보다는 복수심이 더 중요한 사람들에게 잘 맞는 무기입니다. 분류상으로는 지원화기지만 실질적으로는 양손으로 들고 휘두르는 지옥도입니다.</AD_HeatProjector.description>
+  <AD_HeatProjector.verbs.Verb_Shoot.label>열선포</AD_HeatProjector.verbs.Verb_Shoot.label>
+  <AD_HeatProjector.tools.stock.label>개머리판</AD_HeatProjector.tools.stock.label>
+  <AD_HeatProjector.tools.barrel.label>총열</AD_HeatProjector.tools.barrel.label>
+
+  <Bullet_Screamshot.label>에너지 볼트</Bullet_Screamshot.label>
+
+  <AD_Intercessor.label>크루시블 정밀 소총</AD_Intercessor.label>
+  <AD_Intercessor.description>티시폰 엔터프라이즈 C11식 "스크림샷" 장사정 열에너지 투사 소총
+  
+"총성 세 발, 메시지는 하나."
+
+연방의 무시무시한 정밀 크루시블 소총에 대항해 티시폰 엔터프라이즈는 증오를 담아 이를 역설계한 장비를 선보였습니다. 집속 열에너지를 삼점사 하는 정밀 소총으로, 섬뜩한 비명 소리와 함께 목표의 내장을 불태웁니다. 개활지 전투라면 스크림샷의 뛰어난 사거리와 정확도가 가장 빛을 발할 겁니다. 하지만 폐열 배출 속도가 느려 재빨리 쏘고 튀는 방식으로 운용하기는 어렵습니다.</AD_Intercessor.description>
+  <AD_Intercessor.verbs.Verb_Shoot.label>크루시블 정밀 소총</AD_Intercessor.verbs.Verb_Shoot.label>
+  <AD_Intercessor.tools.stock.label>개머리판</AD_Intercessor.tools.stock.label>
+  <AD_Intercessor.tools.barrel.label>총열</AD_Intercessor.tools.barrel.label>
+
+  <Bullet_Abnegator.label>플라즈마 구체</Bullet_Abnegator.label>
+
+  <AD_PlasmaCaliver.label>플라즈마 캘리버</AD_PlasmaCaliver.label>
+  <AD_PlasmaCaliver.description>티시폰 엔터프라이즈 P55식 "애브니게이터" 플라즈마 방출기
+  
+"플라즈마를 먹여줘라. 숨이 막힐 때까지."
+
+애브니게이터는 정확도 대신 압도적인 화력을 선택한 휴대용 플라즈마포입니다. 설계의 근본은 악명높은 연방제 액시옴으로 이어지지만 접근 방식은 티시폰답게 이루어졌죠. 커다란 플라즈마 구체를 한 발 쏘는 대신 작은 플라즈마 구체를 동시에 여러발 퍼붓는 겁니다. 이 작은 구체로도 사람 하나 담그는 데 충분하죠. 개인용 공성 병기인 애브니게이터는 진지를 날려버리고, 엄폐물을 쓸어버리고, 적들이 어디 틀어박힌다는 결정을 후회하게 만들기 위해 만들어진 물건입니다.</AD_PlasmaCaliver.description>
+  <AD_PlasmaCaliver.verbs.Verb_Shoot.label>플라즈마 캘리버</AD_PlasmaCaliver.verbs.Verb_Shoot.label>
+  <AD_PlasmaCaliver.tools.stock.label>개머리판</AD_PlasmaCaliver.tools.stock.label>
+  <AD_PlasmaCaliver.tools.barrel.label>총열</AD_PlasmaCaliver.tools.barrel.label>
+
+  <Bullet_CrucibleCarbine.label>보조병 권총</Bullet_CrucibleCarbine.label>
+
+  <AD_CrucibleCarbine.label>크루시블 카빈</AD_CrucibleCarbine.label>
+  <AD_CrucibleCarbine.description>암즈 다이내믹스 M21 "트랭퀼라이저" 열에너지 투사 카빈
+  
+"평화는 아무도 대항할 자가 없을 때 이루어지는 법."
+
+M21 트랭퀼라이저는 근접전과 군중 통제용으로 제작된 열 에너지 기반 소총입니다. 화력보다는 신뢰성을 중심으로 설계한 장비로, 질서 유지와 불평분자 진압 임무를 수행하는 연방 통합 수호대의 표준 무장이죠. 다른 크루시블 무기보다 화력은 떨어지지만, 생산과 관리가 쉽고 싸게 잔뜩 만들 수 있습니다. 전쟁에서 승리하려고 만든 물건이 아니라 저항 세력을 억누르고 연방의 이상을 수호하기 위해 제작했다고 보면 됩니다. 사실 불만 있는 놈 배떼지에 에너지 볼트 몇 방 갈기는 게 통합 수호하는 가장 쉬운 방법이거든요.</AD_CrucibleCarbine.description>
+  <AD_CrucibleCarbine.verbs.Verb_Shoot.label>크루시블 카빈</AD_CrucibleCarbine.verbs.Verb_Shoot.label>
+  <AD_CrucibleCarbine.tools.stock.label>개머리판</AD_CrucibleCarbine.tools.stock.label>
+  <AD_CrucibleCarbine.tools.barrel.label>총열</AD_CrucibleCarbine.tools.barrel.label>
+
+
+</LanguageData>

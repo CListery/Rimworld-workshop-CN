@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Carbonsuit.label>碳纤维太空服</Carbonsuit.label>
+  <Carbonsuit.description>由塑钢晶体纤维制成的全身防护服。轻薄如羽，却坚不可摧。</Carbonsuit.description>
+
+  <Apparel_SecurityArmor.label>模块化安保装甲</Apparel_SecurityArmor.label>
+  <Apparel_SecurityArmor.description>作为灰谷模块化人体防护系统的标准配置，"战士"安保装甲为大多数身体部位提供均衡防护。配合专用设备可重组为其他装甲构型。</Apparel_SecurityArmor.description>
+  
+  <Apparel_SecurityHelmet.label>安保头盔</Apparel_SecurityHelmet.label>
+  <Apparel_SecurityHelmet.description>"战士"安保装甲套装的配套头盔。简洁而坚固的防护装备。配合专用设备可重组为其他装甲构型。</Apparel_SecurityHelmet.description>
+
+  <Apparel_PioneerArmor.label>模块化先锋装甲</Apparel_PioneerArmor.label>
+  <Apparel_PioneerArmor.description>专为战斗工兵设计的灰谷"拉科尼亚"先锋装甲，配备一体化工具组。让你在枪林弹雨中也能高效施工。</Apparel_PioneerArmor.description>
+
+  <Apparel_PioneerH.label>先锋头盔</Apparel_PioneerH.label>
+  <Apparel_PioneerH.description>拉科尼亚先锋装甲套装的配套头盔，配备简易集成式痛觉抑制系统。</Apparel_PioneerH.description>
+  
+  <Apparel_NomadArmor.label>模块化游牧装甲</Apparel_NomadArmor.label>
+  <Apparel_NomadArmor.description>"阿基西塔"是"战士"模块化人体防护系统的远程侦察变体。该装备可循环使用穿着者的身体废物与水分，提供冷热防护，抑制噪音，并通过伺服电机与轻质外骨骼辅助移动。穿着者所需睡眠更少，移动更迅捷，狩猎更安静。原本为探险者设计的防护装备，很快被边缘世界的游击队员和商队认识到其惊人潜力。</Apparel_NomadArmor.description>
+  
+  <Apparel_NomadH.label>游牧头盔</Apparel_NomadH.label>
+  <Apparel_NomadH.description>阿基西塔游牧装甲套装的配套头盔，其远程观测设备也可用于瞄准。</Apparel_NomadH.description>
+  
+  <Apparel_MedicArmor.label>模块化医疗装甲</Apparel_MedicArmor.label>
+  <Apparel_MedicArmor.description>专为战地医护兵设计的"医护骑士"装甲是"战士"模块化人体防护系统的医疗变体。配备多种医疗工具与补给，让穿着者能在战场前线救治伤员。</Apparel_MedicArmor.description>
+
+  <Apparel_MedicH.label>医疗头盔</Apparel_MedicH.label>
+  <Apparel_MedicH.description>"医护骑士"医疗装甲套装的配套头盔，内置AI医疗界面可在医疗程序中辅助穿着者。</Apparel_MedicH.description>
+
+  <Apparel_Dropsuit.label>空降作战服</Apparel_Dropsuit.label>
+  <Apparel_Dropsuit.description>妍华精密212f型"残影"全封闭式空降作战服（暗影余痕）
+    他们悄然而至 唯留残迹示人
+    
+    212f型"残影"是为侵略性市场拓展部的轨道空降单位设计的全封闭式大气层突入装备。该装备支持从近地轨道实施高速高危突入，能在防御系统作出反应前精准投送至敌区纵深地带。
+    
+    配备专利远程跳跃装置与环境隔离系统，操作员可在任何大气环境、气候条件或战争罪级场景中展开部署。作为负责市场维稳的企业空降兵标准制式装备，"残影"不仅是作战服——更是战略品牌重塑行动降临前的最后警兆。
+    
+    妍华精密：降临无可避免</Apparel_Dropsuit.description>
+
+  <Apparel_DropsuitH.label>空降头盔</Apparel_DropsuitH.label>
+  <Apparel_DropsuitH.description>装载炫目设备的尖端EVA头盔——其中大部分在地表毫无用处。幸运的是，辅助瞄准伪AI系统仍能正常运作。</Apparel_DropsuitH.description>
+
+  <Apparel_Strikesuit.label>突击作战服</Apparel_Strikesuit.label>
+  <Apparel_Strikesuit.description>妍华精密183a型"苍月"突击作战服（湛蓝月影）
+
+    瞬移。破袭。浴血。
+    
+    183a型"苍月"是为高速近距突击设计的先进城市作战服。配备短程定向跳跃推进器，让操作员能在心跳间隙完成突入、位移与歼灭。
+    
+    为精准打击与可控混乱而造的"苍月"，专为直觉敏锐、无畏进攻的使用者打造。每个动作都是一场赌博——亦是一件武器。轻质复合装甲与神经链接操控系统奖励勇猛，惩罚犹豫。作为侵略性市场拓展部突入小组的标准装备，"苍月"不为生存设计——它为攻势而生。
+    
+    妍华精密：勇毅工程学</Apparel_Strikesuit.description>
+
+  <Apparel_StrikesuitH.label>突击头盔</Apparel_StrikesuitH.label>
+  <Apparel_StrikesuitH.description>精密突击作战服的配套头盔，其精密的神经辅助系统能提升穿着者的反应速度。</Apparel_StrikesuitH.description>
+
+  <Apparel_AssaultArmor.label>强袭装甲</Apparel_AssaultArmor.label>
+  <Apparel_AssaultArmor.description>超重型防护装甲"比约恩"由复合塑钢编织层与反应装甲板包裹。穿着者几乎成为行走的坦克。它以机动性为代价提供巨大防护，并配备集成式短程EMP榴弹发射器。</Apparel_AssaultArmor.description>
+
+  <Apparel_AssaultArmorH.label>强袭头盔</Apparel_AssaultArmorH.label>
+  <Apparel_AssaultArmorH.description>强袭装甲套装中坚固可靠的头盔。</Apparel_AssaultArmorH.description>
+
+  <Apparel_FSArmor.label>火力支援装甲</Apparel_FSArmor.label>
+  <Apparel_FSArmor.description>瓦格火力支援装甲将穿戴者变为移动武器平台。专为重火力压制配备，主宰交火节奏——只需别让敌人靠得太近。</Apparel_FSArmor.description>
+  
+  <Apparel_Korp.label>炮兵装甲</Apparel_Korp.label>
+  <Apparel_Korp.description>瓦格火力支援装甲的变体，"渡鸦"炮兵装甲源自前线临时改装。所有非必要设备均被移除以搭载巨型迫击炮："鸦饲"。其目的简单直接——将穿戴者变为行走的炮兵。
+
+    该迫击炮仅发射高爆炮弹。</Apparel_Korp.description>
+
+  <Apparel_FSArmorH.label>火力支援头盔</Apparel_FSArmorH.label>
+  <Apparel_FSArmorH.description>瓦格火力支援装甲套装的配套头盔，与主装甲共享相同特性。</Apparel_FSArmorH.description>
+
+  <Apparel_ReflactorArmor.label>反射装甲</Apparel_ReflactorArmor.label>
+  <Apparel_ReflactorArmor.description>"复仇女神"是针对联邦残余清剿任务设计的高性能动力装甲。具备近乎完全的热能武器抗性，仅配发给提西福涅猎杀部队的精英中的精英。</Apparel_ReflactorArmor.description>
+
+  <Apparel_ReflactorArmorH.label>反射头盔</Apparel_ReflactorArmorH.label>
+  <Apparel_ReflactorArmorH.description>配备完整热偏转系统的头盔。</Apparel_ReflactorArmorH.description>
+
+  <Apparel_HazardCarapace.label>危险环境装甲</Apparel_HazardCarapace.label>
+  <Apparel_HazardCarapace.description>"阿勒克托"危险环境装甲专为在最严酷环境中执行任务设计。无论是极寒、酷热还是放射性废土，提西福涅猎手都能持续无情追猎。</Apparel_HazardCarapace.description>
+
+  <Apparel_HazardCarapaceH.label>危险环境头盔</Apparel_HazardCarapaceH.label>
+  <Apparel_HazardCarapaceH.description>阿勒克托危险环境甲壳套装的组成部分，为极端高温、严寒与辐射提供卓越防护。</Apparel_HazardCarapaceH.description>
+
+  <Apparel_CloseCombatArmor.label>近战装甲</Apparel_CloseCombatArmor.label>
+  <Apparel_CloseCombatArmor.description>"精益"是专为残酷近距交战优化的护盾动力装甲。迅捷、坚固且致命——为那些率先冲入险境者打造。</Apparel_CloseCombatArmor.description>
+
+  <Apparel_CloseCombatHelmet.label>近战头盔</Apparel_CloseCombatHelmet.label>
+  <Apparel_CloseCombatHelmet.description>"精益"套装的配套头盔，其神经增强系统能提升反射速度与近战表现。</Apparel_CloseCombatHelmet.description>
+
+  <Apparel_Dropsuit.comps.0.chargeNoun>跳跃</Apparel_Dropsuit.comps.0.chargeNoun>
+  <Apparel_Dropsuit.verbs.Verb_Jump.label>跳跃</Apparel_Dropsuit.verbs.Verb_Jump.label>
+  <Apparel_Strikesuit.comps.0.chargeNoun>跳跃</Apparel_Strikesuit.comps.0.chargeNoun>
+  <Apparel_Strikesuit.verbs.Verb_Jump.label>跳跃</Apparel_Strikesuit.verbs.Verb_Jump.label>
+  <Apparel_AssaultArmor.comps.0.chargeNoun>榴弹</Apparel_AssaultArmor.comps.0.chargeNoun>
+  <Apparel_AssaultArmor.verbs.Verb_LaunchProjectileStatic.label>发射EMP榴弹</Apparel_AssaultArmor.verbs.Verb_LaunchProjectileStatic.label>
+  <Proj_BjornGrenadeEMP.label>EMP榴弹</Proj_BjornGrenadeEMP.label>
+  <Apparel_Korp.comps.0.chargeNoun>炮弹</Apparel_Korp.comps.0.chargeNoun>
+  <Apparel_Korp.verbs.Verb_LaunchProjectileStatic.label>发射鸦饲迫击炮</Apparel_Korp.verbs.Verb_LaunchProjectileStatic.label>
+  <Bullet_Crowfeeder.label>鸦饲炮弹</Bullet_Crowfeeder.label>
+
+
+</LanguageData>

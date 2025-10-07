@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DisassembleMRS-R.label>拆解模块化步枪系统</DisassembleMRS-R.label>
+  <DisassembleMRS-R.description>将模块化步枪系统拆解为转换套件和卡宾枪。</DisassembleMRS-R.description>
+  <DisassembleMRS-R.jobString>正在拆解模块化步枪</DisassembleMRS-R.jobString>
+
+  <DisassembleMRS-S.label>拆解模块化机枪</DisassembleMRS-S.label>
+  <DisassembleMRS-S.description>将模块化机枪拆解为机枪套件和卡宾枪。</DisassembleMRS-S.description>
+  <DisassembleMRS-S.jobString>正在拆解模块化机枪</DisassembleMRS-S.jobString>
+
+  <DisassembleMRS-M.label>拆解模块化精确射手步枪</DisassembleMRS-M.label>
+  <DisassembleMRS-M.description>将模块化精确射手步枪分离为精确射手步枪套件和卡宾枪。</DisassembleMRS-M.description>
+  <DisassembleMRS-M.jobString>正在拆解模块化精确射手步枪</DisassembleMRS-M.jobString>
+
+  <DisassembleMRS-H.label>拆解模块化混合步枪</DisassembleMRS-H.label>
+  <DisassembleMRS-H.description>将模块化混合步枪分离为加速器套件和卡宾枪。</DisassembleMRS-H.description>
+  <DisassembleMRS-H.jobString>正在拆解模块化混合步枪</DisassembleMRS-H.jobString>
+  
+  
+  <ResetMultiLauncher.label>重置多用途发射器设置</ResetMultiLauncher.label>
+  <ResetMultiLauncher.description>将多用途发射器设置重置为破片模式。</ResetMultiLauncher.description>
+  <ResetMultiLauncher.jobString>正在重置多用途发射器设置</ResetMultiLauncher.jobString>
+
+  <DisassembleMSS.label>拆解模块化副武器</DisassembleMSS.label>
+  <DisassembleMSS.description>将模块化副武器重新拆解为副武器套件。</DisassembleMSS.description>
+  <DisassembleMSS.jobString>正在拆解模块化副武器</DisassembleMSS.jobString>
+
+
+  <DisassembleMBPS.label>拆解模块化装甲</DisassembleMBPS.label>
+  <DisassembleMBPS.description>将模块化装甲重新拆解为安保服和装甲套件。</DisassembleMBPS.description>
+  <DisassembleMBPS.jobString>正在拆解模块化装甲</DisassembleMBPS.jobString>
+
+  <DisassembleMBPSH.label>拆解模块化头盔</DisassembleMBPSH.label>
+  <DisassembleMBPSH.description>将模块化头盔重新拆解为安保头盔和模块化装甲套件。</DisassembleMBPSH.description>
+  <DisassembleMBPSH.jobString>正在拆解模块化头盔</DisassembleMBPSH.jobString>
+
+</LanguageData>

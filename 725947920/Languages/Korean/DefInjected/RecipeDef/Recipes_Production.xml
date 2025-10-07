@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DisassembleMRS-R.label>모듈형 소총 체계 해체</DisassembleMRS-R.label>
+  <DisassembleMRS-R.description>모듈형 소총 체계를 전환킷과 카빈으로 해체합니다.</DisassembleMRS-R.description>
+  <DisassembleMRS-R.jobString>모듈형 소총 해체중</DisassembleMRS-R.jobString>
+
+  <DisassembleMRS-S.label>모듈형 기관총 해체</DisassembleMRS-S.label>
+  <DisassembleMRS-S.description>모듈형 기관총을 기관총킷과 카빈으로 해체합니다.</DisassembleMRS-S.description>
+  <DisassembleMRS-S.jobString>모듈형 기관총 해체중</DisassembleMRS-S.jobString>
+
+  <DisassembleMRS-M.label>모듈형 DMR 해체</DisassembleMRS-M.label>
+  <DisassembleMRS-M.description>모듈형 DMR을 DMR킷과 카빈으로 분리합니다.</DisassembleMRS-M.description>
+  <DisassembleMRS-M.jobString>모듈형 DMR 해체중</DisassembleMRS-M.jobString>
+
+  <DisassembleMRS-H.label>모듈형 하이브리드 소총 해체</DisassembleMRS-H.label>
+  <DisassembleMRS-H.description>모듈형 하이브리드 소총을 가속기킷과 카빈으로 분리합니다.</DisassembleMRS-H.description>
+  <DisassembleMRS-H.jobString>모듈형 하이브리드 해체중</DisassembleMRS-H.jobString>
+  
+  
+  <ResetMultiLauncher.label>다목적 발사기 설정 초기화</ResetMultiLauncher.label>
+  <ResetMultiLauncher.description>다목적 발사기 설정을 파편 모드로 초기화합니다.</ResetMultiLauncher.description>
+  <ResetMultiLauncher.jobString>다목적 발사기 설정 초기화</ResetMultiLauncher.jobString>
+
+  <DisassembleMSS.label>모듈형 부무장 해체</DisassembleMSS.label>
+  <DisassembleMSS.description>모듈형 부무장을 부무장킷으로 다시 해체합니다.</DisassembleMSS.description>
+  <DisassembleMSS.jobString>모듈형 부무장 해체중</DisassembleMSS.jobString>
+
+
+  <DisassembleMBPS.label>모듈형 갑옷 해체</DisassembleMBPS.label>
+  <DisassembleMBPS.description>모듈형 갑옷을 보안복과 갑옷킷으로 다시 해체합니다.</DisassembleMBPS.description>
+  <DisassembleMBPS.jobString>모듈형 갑옷 해체중</DisassembleMBPS.jobString>
+
+  <DisassembleMBPSH.label>모듈형 헬멧 해체.</DisassembleMBPSH.label>
+  <DisassembleMBPSH.description>모듈형 헬멧을 보안 헬멧과 모듈형 갑옷킷으로 다시 해체합니다.</DisassembleMBPSH.description>
+  <DisassembleMBPSH.jobString>모듈형 헬멧 해체중.</DisassembleMBPSH.jobString>
+
+</LanguageData>

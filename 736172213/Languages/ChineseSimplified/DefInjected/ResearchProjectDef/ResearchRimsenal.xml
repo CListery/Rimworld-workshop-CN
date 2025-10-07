@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <CrucibleTech.label>能量熔炉</CrucibleTech.label>
+  <CrucibleTech.description>生产联邦武器与装甲所必需的尖端技术。</CrucibleTech.description>
+  <PlasmaTech.label>磁控等离子栅格</PlasmaTech.label>
+  <PlasmaTech.description>解锁联邦制等离子武器的制造能力。</PlasmaTech.description>
+  <PlasmaMortarTech.label>等离子加速器</PlasmaMortarTech.label>
+  <PlasmaMortarTech.description>可制造等离子轨道炮。</PlasmaMortarTech.description>
+
+
+</LanguageData>

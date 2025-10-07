@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Bullet_Pacificator.label>에너지 볼트</Bullet_Pacificator.label>
+  <AD_FedRifle.label>크루시블 소총</AD_FedRifle.label>
+  <AD_FedRifle.description>암즈 다이내믹스 M3A5 “퍼시피케이터” 열에너지 투사 소총
+
+"정밀하게 쏟아내는 냉혹한 열기"
+
+퍼시피케이터는 연방 평화유지전단의 제식 크루시블 소총입니다. 법과 질서, 초고열 소각 작전의 빛나는 상징이죠. 맞으면 살점이고 뭐고 다 태워버리는 집속 에너지 볼트를 발사합니다. 과열이 심해 연사속도가 느리지만, 대부분의 번화계 제식 소총보다 사거리가 깁니다. 연방은 정정당당히 싸워줄 생각이 없거든요.</AD_FedRifle.description>
+  <AD_FedRifle.verbs.Verb_Shoot.label>크루시블 소총</AD_FedRifle.verbs.Verb_Shoot.label>
+  <AD_FedRifle.tools.stock.label>개머리판</AD_FedRifle.tools.stock.label>
+  <AD_FedRifle.tools.barrel.label>총열</AD_FedRifle.tools.barrel.label>
+
+
+  <Bullet_Negotiator.label>에너지 볼트</Bullet_Negotiator.label>
+  <AD_FedPistol.label>크루시블 스넙 카빈</AD_FedPistol.label>
+  <AD_FedPistol.description>암즈 다이내믹스 M6 Mod.2 “네고시에이터” 열에너지 투사 카빈
+
+"말은 쉽지만, 네고시에이터는 아니다."
+
+암즈 다이내믹스가 악명높은 에너지 도가니 기술을 기반으로 제작한 열에너지 카빈 소총입니다. 타오르는 고에너지 볼트를 정밀하고 강력하게 퍼붓습니다. 카빈 치고는 끔찍하게 연사속도가 느리지만, 일단 네고시에이터가 불을 뿜으면 사람들은 조용해지기 마련입니다. 뭐, 아니면 비명 지르던가요. 느린 연사속도는 그 화력이 벌충할 겁니다.</AD_FedPistol.description>
+  <AD_FedPistol.verbs.Verb_Shoot.label>크루시블 권총</AD_FedPistol.verbs.Verb_Shoot.label>
+  <AD_FedPistol.tools.grip.label>손잡이</AD_FedPistol.tools.grip.label>
+  <AD_FedPistol.tools.barrel.label>총열</AD_FedPistol.tools.barrel.label>
+
+  <Bullet_Arbiter.label>열선</Bullet_Arbiter.label>
+  <AD_FedHeatCannon.label>열선포</AD_FedHeatCannon.label>
+  <AD_FedHeatCannon.description>암즈 다이내믹스 M11A1 “아비터” 에너지 소각 장비
+
+"화염을 곁들인 정의."
+
+아비터는 단거리 소각 병기입니다. 취약한 목표물을 아예 불태워버리는 용도로 만들어졌죠. 살점이 열선에 맞고 타들어가는 걸 보면 적의 사기는 금새 무너지니까요. 예전 좋았던 시절의 연방 평화유지법에 따르면 철저히 규정에 따라 조심스럽게 배치해야 하는 물건이지만, 지금은 피스몽거들이 마음껏 휘두르며 사람들을 불태우고 있습니다.</AD_FedHeatCannon.description>
+  <AD_FedHeatCannon.verbs.Verb_Shoot.label>열선포</AD_FedHeatCannon.verbs.Verb_Shoot.label>
+  <AD_FedHeatCannon.tools.stock.label>개머리판</AD_FedHeatCannon.tools.stock.label>
+  <AD_FedHeatCannon.tools.barrel.label>총열</AD_FedHeatCannon.tools.barrel.label>
+
+
+  <Bullet_Intercessor.label>에너지 볼트</Bullet_Intercessor.label>
+  <AD_FedSniperRifle.label>크루시블 정밀 소총</AD_FedSniperRifle.label>
+  <AD_FedSniperRifle.description>암즈 다이내믹스 M818 "인터세서" 정밀 에너지 투사 체계
+
+"세 발의 사격, 한 번의 비명, 두 번은 없다."
+
+인터세서는 장사정 삼연발 정밀 에너지 병기입니다. 피스브링어 암살단이 좋아하는 무기죠. 우렁찬 포효 소리가 아니라 비명소리와 함께 문제를 싹 지워버리는 무기입니다. 각 에너지 볼트의 위력 자체는 재래식 저격 소총보다 떨어지지만, 한 번에 세 발 쏘는 걸로 벌충합니다. 느리지만 정밀하고, 멀리서 우아하게 적을 처리합니다.</AD_FedSniperRifle.description>
+  <AD_FedSniperRifle.verbs.Verb_Shoot.label>크루시블 정밀 소총</AD_FedSniperRifle.verbs.Verb_Shoot.label>
+  <AD_FedSniperRifle.tools.stock.label>개머리판</AD_FedSniperRifle.tools.stock.label>
+  <AD_FedSniperRifle.tools.barrel.label>총열</AD_FedSniperRifle.tools.barrel.label>
+
+  <Bullet_Axiom.label>플라즈마 구체</Bullet_Axiom.label>
+  <AD_FedPlasmaCaster.label>플라즈마 캐스터</AD_FedPlasmaCaster.label>
+  <AD_FedPlasmaCaster.description>암즈 다이내믹스 M34 “액시옴” 진지 파괴용 돌파 장비
+
+연방식 협상이 끝을 맞이하면 날아드는 마지막 전언입니다. 죽음의 플라즈마 구체죠.
+
+액시옴은 거대한 킬존 철거용 장비로, 여러분이 세운 진지를 후회와 잿더미로 탈바꿈합니다. 유유자적하게 날아가는 플라즈마 구체를 발사하는데, 일단 명중하면 남아나는게 없죠. 피하기는 쉽지만 그러다 한대 맞는다면 살아남긴 요원합니다. 플라즈마 구체가 착탄하면 끔찍한 플라즈마 폭발을 일으켜 벙커고 요새고 싹 쓸어버립니다. 그러면 안에 있던 사람도 같이 쓸려나가는 경향이 있어요. 액시옴은 섬세한 무기도 아니고 신속한 무기도 아닙니다. 그저 모든 걸 끝내버릴 뿐이죠.</AD_FedPlasmaCaster.description>
+  <AD_FedPlasmaCaster.verbs.Verb_Shoot.label>플라즈마 캐스터</AD_FedPlasmaCaster.verbs.Verb_Shoot.label>
+  <AD_FedPlasmaCaster.tools.stock.label>개머리판</AD_FedPlasmaCaster.tools.stock.label>
+  <AD_FedPlasmaCaster.tools.barrel.label>총열</AD_FedPlasmaCaster.tools.barrel.label>
+
+  <AD_FedConcussionBaton.label>충격 진압봉</AD_FedConcussionBaton.label>
+  <AD_FedConcussionBaton.description>오드나록 FR-24 "버딕트" 교정봉
+  
+그냥 막대기로 보이죠? 아닙니다. 버딕트는 연방 평화유지전단의 표준 지급 백병전 병기입니다. 생긴거나 기능이나 상징하는거나 하나같이 무지막지하죠. 척 보기에는 그냥 몽둥이 같은데, 사실 군중진압 기술의 정수입니다. 충격용 축전기와 운동량 증폭기가 내장되어 있고 심도 특수 소재로 강화해서 얻어맞으면 그대로 어디 하나 작살나는 겁니다.</AD_FedConcussionBaton.description>
+  <AD_FedConcussionBaton.tools.handle.label>자루</AD_FedConcussionBaton.tools.handle.label>
+  <AD_FedConcussionBaton.tools.head.label>머리</AD_FedConcussionBaton.tools.head.label>
+
+
+</LanguageData>

@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Bion_Base.label>바이온</Bion_Base.label>
+  <Bion_Base.description>전두엽 절제, 세뇌, 유전자 조작 절차를 거친 연방 바이온들은 대량 배양 생산되는 전투용 제노 휴먼입니다. 오로지 전쟁을 위해 설계된 그들은 사실상 인간이라 부를 수 없습니다.</Bion_Base.description>
+  <Bion_Base.tools.left_fist.label>왼손</Bion_Base.tools.left_fist.label>
+  <Bion_Base.tools.right_fist.label>오른손</Bion_Base.tools.right_fist.label>
+  <Bion_Base.tools.head.label>박치기</Bion_Base.tools.head.label>
+  <!-- No Leather: Butcher Products -->
+  <Bion_Base.race.meatLabel>합성육</Bion_Base.race.meatLabel>
+  <Meat_Bion_Base.label>합성육</Meat_Bion_Base.label>
+  <Meat_Bion_Base.description>합성육</Meat_Bion_Base.description>
+  <Corpse_Bion_Base.label>바이온 시체</Corpse_Bion_Base.label>
+  <Corpse_Bion_Base.description>바이온 시체</Corpse_Bion_Base.description>
+
+  <Bion_Hulk.label>바이온 헐크</Bion_Hulk.label>
+  <Bion_Hulk.description>피스키퍼가 최악의 제노휴먼 오남용 사례라고 생각하십니까? 이들을 보고도 그런 말이 나올까요? 연방 최고의 생체 공학자들이 최고의 노력을 기울여 설계한 '빈디케이터' 모델 바이온은 연방 평화유지군 최정예 부대, 피스 몽거를 위해 특별 제작되었습니다.</Bion_Hulk.description>
+  <Bion_Hulk.tools.left_fist.label>왼손</Bion_Hulk.tools.left_fist.label>
+  <Bion_Hulk.tools.right_fist.label>오른손</Bion_Hulk.tools.right_fist.label>
+  <Bion_Hulk.tools.head.label>박치기</Bion_Hulk.tools.head.label>
+  <!-- No Leather: Butcher Products -->
+  <!-- Use Meat From: Bion_Base -->
+  <Corpse_Bion_Hulk.label>바이온 시체</Corpse_Bion_Hulk.label>
+  <Corpse_Bion_Hulk.description>바이온 시체</Corpse_Bion_Hulk.description>
+
+  <Bion_Stalker.label>바이온 스토커</Bion_Stalker.label>
+  <Bion_Stalker.description>'스토커' 모델 바이온은 잠입 작전과 정찰 용도로 특별 설계된 제노 휴먼입니다. 은밀하고 기민한 바이온 스토커는 쉬운 사냥감이 아닙니다. 오히려 이쪽을 사냥하죠.</Bion_Stalker.description>
+  <Bion_Stalker.tools.left_fist.label>왼손</Bion_Stalker.tools.left_fist.label>
+  <Bion_Stalker.tools.right_fist.label>오른손</Bion_Stalker.tools.right_fist.label>
+  <Bion_Stalker.tools.head.label>박치기</Bion_Stalker.tools.head.label>
+  <!-- No Leather: Butcher Products -->
+  <!-- Use Meat From: Bion_Base -->
+  <Corpse_Bion_Stalker.label>바이온 시체</Corpse_Bion_Stalker.label>
+  <Corpse_Bion_Stalker.description>바이온 시체</Corpse_Bion_Stalker.description>
+
+  <Mech_Federator.label>페더레이터</Mech_Federator.label>
+  <Mech_Federator.description>M3A5 '페더레이터' 주력 전투 메크슈트는 암즈 다이내믹스가 제작한 최첨단 전투 장갑복입니다. 적의 방어진지를 정면으로 돌파하도록 설계된 페더레이터는 가히 전차와 비견할만한 위력을 발휘합니다.</Mech_Federator.description>
+  <Mech_Federator.tools.left_fist.label>왼손</Mech_Federator.tools.left_fist.label>
+  <Mech_Federator.tools.right_fist.label>오른손</Mech_Federator.tools.right_fist.label>
+  <Mech_Federator.tools.head.label>박치기</Mech_Federator.tools.head.label>
+  <!-- No Leather: Butcher Products -->
+  <!-- Use Meat From: Bion_Base -->
+  <Corpse_Mech_Federator.label>페더레이터 잔해</Corpse_Mech_Federator.label>
+  <Corpse_Mech_Federator.description>페더레이터 잔해</Corpse_Mech_Federator.description>
+
+  <Mech_Seeker.label>시커</Mech_Seeker.label>
+  <Mech_Seeker.description>연방이 제작한 작고 빠른 비무장 정찰용 바이오드론입니다. 생체 동력로가 불안정해 파괴시 폭발을 일으키곤 합니다.</Mech_Seeker.description>
+  <Mech_Seeker.tools.head.label>박치기</Mech_Seeker.tools.head.label>
+  <!-- No Leather: Butcher Products -->
+  <!-- Use Meat From: Bion_Base -->
+  <Corpse_Mech_Seeker.label>시커 잔해</Corpse_Mech_Seeker.label>
+  <Corpse_Mech_Seeker.description>시커 잔해</Corpse_Mech_Seeker.description>
+
+
+</LanguageData>

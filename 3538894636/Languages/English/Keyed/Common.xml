@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LB_ShowBar>Show bar</LB_ShowBar>
+  <LB_GeneralBar>General bar:</LB_GeneralBar>
+  <LB_SubBar>Sub bar:</LB_SubBar>
+
+  <LB_Shield>Energy shield</LB_Shield>
+  <LB_Food>Food</LB_Food>
+  <LB_Sleep>Sleep</LB_Sleep>
+  <LB_Mood>Mood</LB_Mood>
+</LanguageData>

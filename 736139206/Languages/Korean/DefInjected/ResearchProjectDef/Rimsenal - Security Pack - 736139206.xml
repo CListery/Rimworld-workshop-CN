@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ShardSentryTech.label>파편 포탑</ShardSentryTech.label>
+  <ShardSentryTech.description>연화 정밀제 파편 포탑을 제작하는데 필요한 기반 기술입니다.</ShardSentryTech.description>
+  <MicrowaveTurretTech.label>극초단파 포탑</MicrowaveTurretTech.label>
+  <MicrowaveTurretTech.description>연화 정밀제 극초단파 포탑을 제작하는데 필요한 기반 기술입니다.</MicrowaveTurretTech.description>
+  <SiegeEmplacementTech.label>요툰 장갑 포탑</SiegeEmplacementTech.label>
+  <SiegeEmplacementTech.description>요툰 인터스텔라의 중장갑 포탑을 건설하는데 필요한 기반 기술입니다.</SiegeEmplacementTech.description>
+  <DefenceEmplacementTech.label>그레이데일 방어 진지</DefenceEmplacementTech.label>
+  <DefenceEmplacementTech.description>그레이데일 디펜스의 모듈형 방어 진지를 건설하는데 필요한 기반 기술입니다.</DefenceEmplacementTech.description>
+  <Smartminetech.label>스마트 지뢰</Smartminetech.label>
+  <Smartminetech.description>스마트 지뢰를 제작하는데 필요한 기반 기술입니다.</Smartminetech.description>
+</LanguageData>

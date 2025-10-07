@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LegendaryBoss_ShowBar>Показать полосу</LegendaryBoss_ShowBar>
+  <LegendaryBoss_GeneralBar>Основной показатель:</LegendaryBoss_GeneralBar>
+  <LegendaryBoss_SubBar>Дополнительный показатель:</LegendaryBoss_SubBar>
+
+  <LB_ShowBar>Показать полосу</LB_ShowBar>
+  <LB_GeneralBar>Основной показатель:</LB_GeneralBar>
+  <LB_SubBar>Дополнительный показатель:</LB_SubBar>
+
+  <LB_Shield>Энергощит</LB_Shield>
+  <LB_Food>Сытость</LB_Food>
+  <LB_Sleep>Отдых</LB_Sleep>
+  <LB_Mood>Настроение</LB_Mood>
+</LanguageData>

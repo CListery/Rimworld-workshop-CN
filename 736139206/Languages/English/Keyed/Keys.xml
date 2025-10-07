@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<HaulDefensePackToBlueprint>Deploy Emplacements</HaulDefensePackToBlueprint>
+	<HaulDefensePackToBlueprintDesc>Deploy equipped fortification pack to emplacements that need it. With this command the pawn will automatically unequip and haul.</HaulDefensePackToBlueprintDesc>
+</LanguageData>

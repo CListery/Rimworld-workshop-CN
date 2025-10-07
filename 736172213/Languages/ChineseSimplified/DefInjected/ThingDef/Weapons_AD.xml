@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Bullet_Warbringer.label>能量弩矢</Bullet_Warbringer.label>
+  <AD_CrucibleRifle.label>熔炉步枪</AD_CrucibleRifle.label>
+  <AD_CrucibleRifle.description>提西福涅企业C72式"战焰使者"热能投射步枪
+  
+    '以彼之焰，还施彼身'
+  
+    战焰使者是通过逆向工程解析联邦恶名昭彰的"平定者"步枪而成的热能投射武器。在憎恨而非精工之下重生的它，通过多数使用者难以理解的原理，从熔炉反应腔中倾泻聚焦热能弩矢。虽比电磁步枪射速缓慢，但射程更远且精准致命。战焰使者粗粝的设计迥异于联邦造物的优雅——每一击都在用窃自联邦的烈焰焚烧敌人，这才是关键。
+    
+    在联邦眼中这是仿制品，而提西福涅称之为正义复仇。</AD_CrucibleRifle.description>
+  <AD_CrucibleRifle.verbs.Verb_Shoot.label>熔炉步枪</AD_CrucibleRifle.verbs.Verb_Shoot.label>
+  <AD_CrucibleRifle.tools.stock.label>枪托</AD_CrucibleRifle.tools.stock.label>
+  <AD_CrucibleRifle.tools.barrel.label>枪管</AD_CrucibleRifle.tools.barrel.label>
+  <Bullet_Hellmaker.label>能量弩矢</Bullet_Hellmaker.label>
+  <AD_CruciblePistol.label>熔炉手枪</AD_CruciblePistol.label>
+  <AD_CruciblePistol.description>提西福涅企业C75式"铸苦者"热能投射手枪
+
+    '精致入微的残忍'
+    
+    以联邦"谈判者"短卡宾枪为基础打造的铸苦者，是专为近距离高效处决设计的紧凑型熔炉手枪。它连射着每一发都蕴含痛楚的聚焦热能弩矢。虽为精密机械却威力骇人，堪称能揣进口袋的精准而暴烈的微型战争罪行。其名"铸苦者"绝非虚设——若近到能问出此问，你早已亲身体验其缘由。</AD_CruciblePistol.description>
+  <AD_CruciblePistol.verbs.Verb_Shoot.label>熔炉手枪</AD_CruciblePistol.verbs.Verb_Shoot.label>
+  <AD_CruciblePistol.tools.grip.label>握把</AD_CruciblePistol.tools.grip.label>
+  <AD_CruciblePistol.tools.barrel.label>枪管</AD_CruciblePistol.tools.barrel.label>
+  <Bullet_Coercer.label>热射线</Bullet_Coercer.label>
+  <AD_HeatProjector.label>热线投射器</AD_HeatProjector.label>
+  <AD_HeatProjector.description>提西福涅企业H32式"焚核者"燃烧能量投射装置
+
+    '尽管逃吧，只会让你烧得更快。'
+    
+    焚核者是提西福涅的野战用燃烧能量投射器。虽不如联邦"仲裁者"精准，但凶残程度毫不逊色。以倾泻多发热能弹的纯粹恶意，弥补了相较于联邦原版在射程与精度上的不足。这是一把为更重复仇而非战略之人打造的重武器，名义上是支援武器，实为双手持握的地狱之火。</AD_HeatProjector.description>
+  <AD_HeatProjector.verbs.Verb_Shoot.label>热线炮</AD_HeatProjector.verbs.Verb_Shoot.label>
+  <AD_HeatProjector.tools.stock.label>枪托</AD_HeatProjector.tools.stock.label>
+  <AD_HeatProjector.tools.barrel.label>枪管</AD_HeatProjector.tools.barrel.label>
+  <Bullet_Screamshot.label>能量弩矢</Bullet_Screamshot.label>
+  <AD_Intercessor.label>熔炉精确步枪</AD_Intercessor.label>
+  <AD_Intercessor.description>提西福涅企业C11式"尖啸射击"远程热能投射步枪
+
+'三声枪响，一个讯息。'
+
+为对抗联邦令人胆寒的精密熔炉步枪，提西福涅企业满怀憎恶地逆向工程并推出了这款装备。这把精确步枪能进行三发点射聚焦热能，伴随骇人尖啸灼烧目标内脏。在开阔地战斗中，尖啸射击的卓越射程与精度将大放异彩，但排热较慢使其难以快射快撤。</AD_Intercessor.description>
+  <AD_Intercessor.verbs.Verb_Shoot.label>熔炉精确步枪</AD_Intercessor.verbs.Verb_Shoot.label>
+  <AD_Intercessor.tools.stock.label>枪托</AD_Intercessor.tools.stock.label>
+  <AD_Intercessor.tools.barrel.label>枪管</AD_Intercessor.tools.barrel.label>
+  <Bullet_Abnegator.label>等离子球体</Bullet_Abnegator.label>
+  <AD_PlasmaCaliver.label>等离子投射器</AD_PlasmaCaliver.label>
+  <AD_PlasmaCaliver.description>提西福涅企业P55式"湮灭者"等离子释放装置
+
+    '喂他们等离子，直到窒息。'
+    
+    湮灭者是牺牲精度换取压倒性火力的便携式等离子炮。其设计谱系可追溯至恶名昭著的联邦"公理"等离子炮，但实现方式充满提西福涅风格——不发射单发大型等离子球，而是同时倾泻多发小型等离子球，每一发都足以吞噬一个人。这款个人攻城武器旨在摧毁工事、扫清掩体，让敌人后悔任何固守的决定。</AD_PlasmaCaliver.description>
+  <AD_PlasmaCaliver.verbs.Verb_Shoot.label>等离子投射器</AD_PlasmaCaliver.verbs.Verb_Shoot.label>
+  <AD_PlasmaCaliver.tools.stock.label>枪托</AD_PlasmaCaliver.tools.stock.label>
+  <AD_PlasmaCaliver.tools.barrel.label>枪管</AD_PlasmaCaliver.tools.barrel.label>
+  <Bullet_CrucibleCarbine.label>辅助兵手枪</Bullet_CrucibleCarbine.label>
+  <AD_CrucibleCarbine.label>熔炉卡宾枪</AD_CrucibleCarbine.label>
+  <AD_CrucibleCarbine.description>阿姆斯戴纳米克斯M21"镇抚者"热能投射卡宾枪
+
+    '当无人敢于反抗，和平自会降临。'
+    
+    M21镇抚者是专为近距交战与人群控制设计的热能基步枪。侧重可靠性而非火力，是负责维持秩序与镇压异议的联邦统合守护者部队的标准装备。虽威力不及其他熔炉武器，但易于生产维护且成本低廉。它并非为赢得战争而生，而是为镇压抵抗、守护联邦理想而造——毕竟，向不满的乌合之众倾泻几发电弩矢，是维护"统合"最便捷的方式。</AD_CrucibleCarbine.description>
+  <AD_CrucibleCarbine.verbs.Verb_Shoot.label>熔炉卡宾枪</AD_CrucibleCarbine.verbs.Verb_Shoot.label>
+  <AD_CrucibleCarbine.tools.stock.label>枪托</AD_CrucibleCarbine.tools.stock.label>
+  <AD_CrucibleCarbine.tools.barrel.label>枪管</AD_CrucibleCarbine.tools.barrel.label>
+
+</LanguageData>

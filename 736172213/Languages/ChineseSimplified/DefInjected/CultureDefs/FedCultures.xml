@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <NamerIdeoFederation.rulePack.rulesStrings.0>r_ideoName->联邦主义</NamerIdeoFederation.rulePack.rulesStrings.0>
+  <NamerIdeoFederation.rulePack.rulesStrings.1>r_ideoAdjective->联邦主义的</NamerIdeoFederation.rulePack.rulesStrings.1>
+  <NamerIdeoFederation.rulePack.rulesStrings.2>r_memberName->联邦主义者</NamerIdeoFederation.rulePack.rulesStrings.2>
+  <NamerDeityFederation.rulePack.rulesStrings.0>第一公理</NamerDeityFederation.rulePack.rulesStrings.0>
+  <Federalism.label>联邦主义</Federalism.label>
+</Defs>
