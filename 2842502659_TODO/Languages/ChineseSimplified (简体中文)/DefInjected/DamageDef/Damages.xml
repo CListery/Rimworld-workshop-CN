@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: neural heat blast -->
+  <VPE_NeuralHeatBlast.label>TODO</VPE_NeuralHeatBlast.label>
+  <!-- EN: {0} has been killed. -->
+  <VPE_NeuralHeatBlast.deathMessage>TODO</VPE_NeuralHeatBlast.deathMessage>
+  
+  <!-- EN: rot -->
+  <VPE_Rot.label>TODO</VPE_Rot.label>
+  <!-- EN: {0} has been rotted to death. -->
+  <VPE_Rot.deathMessage>TODO</VPE_Rot.deathMessage>
+  
+</LanguageData>

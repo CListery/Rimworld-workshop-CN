@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: emerging -->
+  <VPE_BrambleSpawner.label>TODO</VPE_BrambleSpawner.label>
+  
+  <!-- EN: darkness -->
+  <VPE_Darkness.label>TODO</VPE_Darkness.label>
+  
+  <!-- EN: decoy -->
+  <VPE_Decoy.label>TODO</VPE_Decoy.label>
+  
+  <!-- EN: fire beam -->
+  <VPE_FireBeam.label>TODO</VPE_FireBeam.label>
+  
+  <!-- EN: fire tornado -->
+  <VPE_FireTornado.label>TODO</VPE_FireTornado.label>
+  
+  <!-- EN: hurricane maker -->
+  <VPE_HurricaneMaker.label>TODO</VPE_HurricaneMaker.label>
+  
+  <!-- EN: flying -->
+  <VPE_JumpingPawn.label>TODO</VPE_JumpingPawn.label>
+  
+  <!-- EN: large shrineshield -->
+  <VPE_Shrineshield_Large.label>TODO</VPE_Shrineshield_Large.label>
+  
+  <!-- EN: small shrineshield -->
+  <VPE_Shrineshield_Small.label>TODO</VPE_Shrineshield_Small.label>
+  
+  <!-- EN: sky changer -->
+  <VPE_SkyChanger.label>TODO</VPE_SkyChanger.label>
+  
+  <!-- EN: time sphere -->
+  <VPE_TimeSphere.label>TODO</VPE_TimeSphere.label>
+  
+  <!-- EN: emerging -->
+  <VPE_TreeSpawner.label>TODO</VPE_TreeSpawner.label>
+  
+  <!-- EN: vortex -->
+  <VPE_Vortex.label>TODO</VPE_Vortex.label>
+  
+  <!-- EN: emerging -->
+  <VPE_WildPlantSpawner.label>TODO</VPE_WildPlantSpawner.label>
+  
+</LanguageData>

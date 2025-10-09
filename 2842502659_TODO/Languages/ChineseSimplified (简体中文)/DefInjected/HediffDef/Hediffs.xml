@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: age sickness -->
+  <VPE_AgeSickness.label>TODO</VPE_AgeSickness.label>
+  <!-- EN: Age-related psychic sickness greatly reducing manipulation and consciousness. -->
+  <VPE_AgeSickness.description>TODO</VPE_AgeSickness.description>
+  
+  <!-- EN: animal shield -->
+  <VPE_AnimalOvershield.label>TODO</VPE_AnimalOvershield.label>
+  <!-- EN: An overshield that protects the animal from any ranged attacks. -->
+  <VPE_AnimalOvershield.description>TODO</VPE_AnimalOvershield.description>
+  
+  <!-- EN: bliss -->
+  <VPE_Bliss.label>TODO</VPE_Bliss.label>
+  <!-- EN: Waves of serenity emanate deep from within, bringing peace of mind and lowering consciousness. -->
+  <VPE_Bliss.description>TODO</VPE_Bliss.description>
+  
+  <!-- EN: blizzard -->
+  <VPE_Blizzard.label>TODO</VPE_Blizzard.label>
+  <!-- EN: A huge wind with extreme snow that lowers sight, manipulation and movement speed. -->
+  <VPE_Blizzard.description>TODO</VPE_Blizzard.description>
+  
+  <!-- EN: casting blizzard -->
+  <VPE_BlizzardSource.label>TODO</VPE_BlizzardSource.label>
+  <!-- EN: This entity is casting blizzard. -->
+  <VPE_BlizzardSource.description>TODO</VPE_BlizzardSource.description>
+  
+  <!-- EN: bodies consumed -->
+  <VPE_BodiesConsumed.label>TODO</VPE_BodiesConsumed.label>
+  <!-- EN: The amount of bodies that were consumed using the Consume Bodies psycast. Each body consumed increases a maximum neural heat by 1. -->
+  <VPE_BodiesConsumed.description>TODO</VPE_BodiesConsumed.description>
+  
+  <!-- EN: corpse talk -->
+  <VPE_CorpseTalk.label>TODO</VPE_CorpseTalk.label>
+  <!-- EN: Psychically-induced link with a spirit of a deceased individual. -->
+  <VPE_CorpseTalk.description>TODO</VPE_CorpseTalk.description>
+  
+  <!-- EN: darkvision -->
+  <VPE_Darkvision.label>TODO</VPE_Darkvision.label>
+  <!-- EN: Psychically-induced ability to see through the darkness and shadows. -->
+  <VPE_Darkvision.description>TODO</VPE_Darkvision.description>
+  
+  <!-- EN: darkvision -->
+  <VPE_Darkvision_Display.label>TODO</VPE_Darkvision_Display.label>
+  <!-- EN: Psychically-induced night vision. -->
+  <VPE_Darkvision_Display.description>TODO</VPE_Darkvision_Display.description>
+  
+  <!-- EN: death shield -->
+  <VPE_DeathShield.label>TODO</VPE_DeathShield.label>
+  <!-- EN: Psychically-induced immortality that lasts for one day. -->
+  <VPE_DeathShield.description>TODO</VPE_DeathShield.description>
+  
+  <!-- EN: Essence of -->
+  <VPE_Essence.label>TODO</VPE_Essence.label>
+  <!-- EN: Psychically-split fragment of someone's personality imbued in this very being. -->
+  <VPE_Essence.description>TODO</VPE_Essence.description>
+  
+  <!-- EN: frost ray -->
+  <VPE_FrostRay.label>TODO</VPE_FrostRay.label>
+  <!-- EN: A heavily damaging and freezing ray of frost. -->
+  <VPE_FrostRay.description>TODO</VPE_FrostRay.description>
+  
+  <!-- EN: psychic vitality -->
+  <VPE_GainedVitality.label>TODO</VPE_GainedVitality.label>
+  <!-- EN: Psychically-induced vitality stolen from another person. -->
+  <VPE_GainedVitality.description>TODO</VPE_GainedVitality.description>
+  
+  <!-- EN: ghostwalk -->
+  <VPE_Ghostwalk.label>TODO</VPE_Ghostwalk.label>
+  <!-- EN: Psychically-induced matter phasing. -->
+  <VPE_Ghostwalk.description>TODO</VPE_Ghostwalk.description>
+  
+  <!-- EN: group link -->
+  <VPE_GroupLink.label>TODO</VPE_GroupLink.label>
+  <!-- EN: Psychically-induced link between several entities. Any 'word of' psycast will resonate between all linked individuals. -->
+  <VPE_GroupLink.description>TODO</VPE_GroupLink.description>
+  
+  <!-- EN: hallucination -->
+  <VPE_Hallucination.label>TODO</VPE_Hallucination.label>
+  <!-- EN: Strong psychic suggestion that reshapes reality in the eyes of the affected individuals, making them perceive their every day life as that of a luxury. -->
+  <VPE_Hallucination.description>TODO</VPE_Hallucination.description>
+  
+  <!-- EN: haywire -->
+  <VPE_Haywire.label>TODO</VPE_Haywire.label>
+  <!-- EN: Psychically hacked programming that disrupts the IFF operations. -->
+  <VPE_Haywire.description>TODO</VPE_Haywire.description>
+  
+  <!-- EN: hurricane -->
+  <VPE_Hurricane.label>TODO</VPE_Hurricane.label>
+  <!-- EN: A hurricane is causing difficulty moving and seeing. -->
+  <VPE_Hurricane.description>TODO</VPE_Hurricane.description>
+  
+  <!-- EN: frozen solid -->
+  <VPE_IceBlock.label>TODO</VPE_IceBlock.label>
+  <!-- EN: This entity is completely frozen in a block of ice, and will not be able to move until it melts. -->
+  <VPE_IceBlock.description>TODO</VPE_IceBlock.description>
+  
+  <!-- EN: ice shield -->
+  <VPE_IceShield.label>TODO</VPE_IceShield.label>
+  <!-- EN: A psychic shield that protects from hypothermia and freezer enemies that interact with it. -->
+  <VPE_IceShield.description>TODO</VPE_IceShield.description>
+  
+  <!-- EN: powering -->
+  <VPE_InfinitePower.label>TODO</VPE_InfinitePower.label>
+  <!-- EN: Generating infinite electricity supply to a given structure. -->
+  <VPE_InfinitePower.description>TODO</VPE_InfinitePower.description>
+  
+  <!-- EN: liferot -->
+  <VPE_Liferot.label>TODO</VPE_Liferot.label>
+  <!-- EN: Psychically-induced mass necrosis, causing living and healthy limbs and organs to rot on the victim. -->
+  <VPE_Liferot.description>TODO</VPE_Liferot.description>
+  
+  <!-- EN: psychic weakness -->
+  <VPE_LostVitality.label>TODO</VPE_LostVitality.label>
+  <!-- EN: Psychically-induced weakness caused by vitality being stolen by another person. -->
+  <VPE_LostVitality.description>TODO</VPE_LostVitality.description>
+  
+  <!-- EN: obscured -->
+  <VPE_Obscured.label>TODO</VPE_Obscured.label>
+  <!-- EN: Psychically-induced invisibility. -->
+  <VPE_Obscured.description>TODO</VPE_Obscured.description>
+  
+  <!-- EN: psychic productivity -->
+  <VPE_Productivity.label>TODO</VPE_Productivity.label>
+  <!-- EN: Psychically-induced improvement to work speed. -->
+  <VPE_Productivity.description>TODO</VPE_Productivity.description>
+  
+  <!-- EN: psychic protection -->
+  <VPE_Protection.label>TODO</VPE_Protection.label>
+  <!-- EN: Psychically-induced physical protection from incoming damage. -->
+  <VPE_Protection.description>TODO</VPE_Protection.description>
+  
+  <!-- EN: psychic drone -->
+  <VPE_PsychicDrone.label>TODO</VPE_PsychicDrone.label>
+  <!-- EN: A strong psychic force affecting every enemy humanlike in the area, making them feel more disturbed, terrified, and paranoid. -->
+  <VPE_PsychicDrone.description>TODO</VPE_PsychicDrone.description>
+  
+  <!-- EN: psychic pain -->
+  <VPE_PsychicPain.label>TODO</VPE_PsychicPain.label>
+  <!-- EN: Psychically-induced extreme physical pain. -->
+  <VPE_PsychicPain.description>TODO</VPE_PsychicPain.description>
+  
+  <!-- EN: psychic soothe -->
+  <VPE_PsychicSoothe.label>TODO</VPE_PsychicSoothe.label>
+  <!-- EN: Psychically-induced, self-satisfying perceptual distortions, giving a temporary mood boost. -->
+  <VPE_PsychicSoothe.description>TODO</VPE_PsychicSoothe.description>
+  
+  <!-- EN: recharge -->
+  <VPE_Recharge.label>TODO</VPE_Recharge.label>
+  <!-- EN: Electricity is being channeled to a nearby battery. -->
+  <VPE_Recharge.description>TODO</VPE_Recharge.description>
+  
+  <!-- EN: rot -->
+  <VPE_Rot.label>TODO</VPE_Rot.label>
+  <!-- EN: A rot. -->
+  <VPE_Rot.description>TODO</VPE_Rot.description>
+  <!-- EN: Rotted away -->
+  <VPE_Rot.injuryProps.destroyedLabel>TODO</VPE_Rot.injuryProps.destroyedLabel>
+  <!-- EN: Rotted away -->
+  <VPE_Rot.injuryProps.destroyedOutLabel>TODO</VPE_Rot.injuryProps.destroyedOutLabel>
+  <!-- EN: a rot -->
+  <VPE_Rot.labelNoun>TODO</VPE_Rot.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <VPE_Rot.labelNounPretty>TODO</VPE_Rot.labelNounPretty>
+  
+  <!-- EN: sacrificed -->
+  <VPE_Sacrificed.label>TODO</VPE_Sacrificed.label>
+  <!-- EN: Psychically-induced limb removal caused by a powerful psycast. This body part will not regrow under any circumstances, even after using powerful healing artifacts. -->
+  <VPE_Sacrificed.description>TODO</VPE_Sacrificed.description>
+  
+  <!-- EN: shadowfocus -->
+  <VPE_Shadowfocus.label>TODO</VPE_Shadowfocus.label>
+  <!-- EN: Psychically-induced increase to psychic sensitivity based on the lack of light around the psycaster. -->
+  <VPE_Shadowfocus.description>TODO</VPE_Shadowfocus.description>
+  
+  <!-- EN: smartbuzz -->
+  <VPE_Smartbuzz.label>TODO</VPE_Smartbuzz.label>
+  <!-- EN: Psychically-induced feelings of clarity and curiosity. This improves research speed as well as skill gain speed. -->
+  <VPE_Smartbuzz.description>TODO</VPE_Smartbuzz.description>
+  
+  <!-- EN: vortex -->
+  <VPE_Vortex.label>TODO</VPE_Vortex.label>
+  <!-- EN: An electirical vortex is causing difficulty moving. -->
+  <VPE_Vortex.description>TODO</VPE_Vortex.description>
+  
+</LanguageData>

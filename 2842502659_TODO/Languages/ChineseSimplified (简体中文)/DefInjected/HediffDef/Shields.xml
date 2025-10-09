@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: fire shield -->
+  <VPE_FireShield.label>TODO</VPE_FireShield.label>
+  <!-- EN: A shield of fire, sets melee attackers on fire -->
+  <VPE_FireShield.description>TODO</VPE_FireShield.description>
+  
+  <!-- EN: static aura -->
+  <VPE_StaticAura.label>TODO</VPE_StaticAura.label>
+  <!-- EN: An aura of static electricity, causes EMP damage to everything around -->
+  <VPE_StaticAura.description>TODO</VPE_StaticAura.description>
+  
+</LanguageData>

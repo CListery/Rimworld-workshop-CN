@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Vanilla Psycasts Expanded -->
+  <VanillaPsycastsExpanded>香草灵能扩展</VanillaPsycastsExpanded>
+    <!-- EN: Psycaster XP per Psyfocus % gained -->
+  <VPE.XPPerPercent>每获得1%灵能专注度提供的灵能者经验</VPE.XPPerPercent>
+    <!-- EN: Basilicus Bestower Psycaster spawn chance -->
+  <VPE.PsycasterSpawnBaseChance>巴兹里库斯授予者灵能者生成概率</VPE.PsycasterSpawnBaseChance>
+    <!-- EN: Basilicus Bestower Psycaster strength factor -->
+  <VPE.PsycasterSpawnAdditional>巴兹里库斯授予者灵能者强度系数</VPE.PsycasterSpawnAdditional>
+    <!-- EN: Allow shrinking? -->
+  <VPE.AllowShrink>允许缩小界面？</VPE.AllowShrink>
+    <!-- EN: Allow psycast gizmos to be shrunken to half size when there are a lot of them. -->
+  <VPE.AllowShrink.Desc>当灵能技能图标过多时，允许将其缩小至一半尺寸</VPE.AllowShrink.Desc>
+    <!-- EN: UI small mode -->
+  <VPE.SmallMode>界面精简模式</VPE.SmallMode>
+    <!-- EN: In small mode, the stats are moved to a tooltip and the psysets are moved to a separate dialog. If checked, this will force small mode. If X'ed, this will ban small mode. If partial (yellow line), this will allow default behavior (small mode will be active if your vertical resolution is less than 1080). -->
+  <VPE.SmallMode.Desc>在精简模式下，属性信息将移至提示框，灵能技能组将移至独立窗口。勾选强制启用，打叉禁用，部分选中（黄线）则保持默认行为（垂直分辨率低于1080时自动启用）。</VPE.SmallMode.Desc>
+    <!-- EN: Mute Skipdoor Sound -->
+  <VPE.MuteSkipdoor>静音瞬移门声音</VPE.MuteSkipdoor>
+    <!-- EN: Maximum psycaster level -->
+  <VPE.MaxLevel>最大灵能者等级</VPE.MaxLevel>
+    <!-- EN: Scale base psyfocus gain with stat points? -->
+  <VPE.ChangeFocusGain>是否根据属性点调整基础灵能专注获取？</VPE.ChangeFocusGain>
+    <!-- EN: If enabled, then the base psyfocus gain before any foci can be increased by spending stat points. -->
+  <VPE.ChangeFocusGain.Desc>若启用，可通过分配属性点提升无冥想焦点时的基础灵能专注获取速度。</VPE.ChangeFocusGain.Desc>
+</LanguageData>

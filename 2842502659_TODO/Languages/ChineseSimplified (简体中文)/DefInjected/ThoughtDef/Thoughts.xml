@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: bliss -->
+  <VPE_Bliss.stages.bliss-0.label>TODO</VPE_Bliss.stages.bliss-0.label>
+  <!-- EN: Maybe it isn't all bad. -->
+  <VPE_Bliss.stages.bliss-0.description>TODO</VPE_Bliss.stages.bliss-0.description>
+  <!-- EN: bliss -->
+  <VPE_Bliss.stages.bliss-1.label>TODO</VPE_Bliss.stages.bliss-1.label>
+  <!-- EN: I think things are getting better. -->
+  <VPE_Bliss.stages.bliss-1.description>TODO</VPE_Bliss.stages.bliss-1.description>
+  <!-- EN: bliss -->
+  <VPE_Bliss.stages.bliss-2.label>TODO</VPE_Bliss.stages.bliss-2.label>
+  <!-- EN: Everything is improving, slowly but surely. -->
+  <VPE_Bliss.stages.bliss-2.description>TODO</VPE_Bliss.stages.bliss-2.description>
+  <!-- EN: bliss -->
+  <VPE_Bliss.stages.bliss-3.label>TODO</VPE_Bliss.stages.bliss-3.label>
+  <!-- EN: I'm feeling good right now, things are looking up. -->
+  <VPE_Bliss.stages.bliss-3.description>TODO</VPE_Bliss.stages.bliss-3.description>
+  <!-- EN: bliss -->
+  <VPE_Bliss.stages.bliss-4.label>TODO</VPE_Bliss.stages.bliss-4.label>
+  <!-- EN: I feel warm and fuzzy, just being alive feels great. -->
+  <VPE_Bliss.stages.bliss-4.description>TODO</VPE_Bliss.stages.bliss-4.description>
+  <!-- EN: bliss -->
+  <VPE_Bliss.stages.bliss-5.label>TODO</VPE_Bliss.stages.bliss-5.label>
+  <!-- EN: I'm just about to burst with excitement. I love this colony, I love this world and all the lives on it. -->
+  <VPE_Bliss.stages.bliss-5.description>TODO</VPE_Bliss.stages.bliss-5.description>
+  <!-- EN: bliss -->
+  <VPE_Bliss.stages.bliss-6.label>TODO</VPE_Bliss.stages.bliss-6.label>
+  <!-- EN: All the colors of this world are so vivid, the sounds are so tranquil, the air is so crisp. This life leaves me breathless. -->
+  <VPE_Bliss.stages.bliss-6.description>TODO</VPE_Bliss.stages.bliss-6.description>
+  <!-- EN: bliss -->
+  <VPE_Bliss.stages.bliss-7.label>TODO</VPE_Bliss.stages.bliss-7.label>
+  <!-- EN: This is it, isn't it? I've truly reached nirvana itself. Life itself is the very embodiment of happiness. -->
+  <VPE_Bliss.stages.bliss-7.description>TODO</VPE_Bliss.stages.bliss-7.description>
+  
+  <!-- EN: I know my future! -->
+  <VPE_Future.stages.I_know_my_future.label>TODO</VPE_Future.stages.I_know_my_future.label>
+  <!-- EN: I know my future, and things are looking good! -->
+  <VPE_Future.stages.I_know_my_future.description>TODO</VPE_Future.stages.I_know_my_future.description>
+  
+  <!-- EN: mind wiped -->
+  <VPE_MindWiped.stages.mind_wiped.label>TODO</VPE_MindWiped.stages.mind_wiped.label>
+  <!-- EN: I don’t remember anything, I’m exploring everything anew! -->
+  <VPE_MindWiped.stages.mind_wiped.description>TODO</VPE_MindWiped.stages.mind_wiped.description>
+  
+  <!-- EN: Thrall -->
+  <VPE_Thrall.stages.Thrall.label>TODO</VPE_Thrall.stages.Thrall.label>
+  <!-- EN: Ughhh ugghhh aaaahhhh -->
+  <VPE_Thrall.stages.Thrall.description>TODO</VPE_Thrall.stages.Thrall.description>
+  
+  <!-- EN: time quake -->
+  <VPE_TimeQuake.stages.time_quake.label>TODO</VPE_TimeQuake.stages.time_quake.label>
+  <!-- EN: Everyone I knew has changed so much. This timequake really did a number on me. -->
+  <VPE_TimeQuake.stages.time_quake.description>TODO</VPE_TimeQuake.stages.time_quake.description>
+  
+</LanguageData>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ball lightning -->
+  <VPE_BallLightning.label>TODO</VPE_BallLightning.label>
+  
+  <!-- EN: bolt -->
+  <VPE_Bolt.label>TODO</VPE_Bolt.label>
+  <!-- EN: A bolt launched by a staticlord -->
+  <VPE_Bolt.description>TODO</VPE_Bolt.description>
+  
+  <!-- EN: chain bolt -->
+  <VPE_ChainBolt.label>TODO</VPE_ChainBolt.label>
+  
+  <!-- EN: eye blast -->
+  <VPE_EyeBlast.label>TODO</VPE_EyeBlast.label>
+  
+  <!-- EN: fire breath -->
+  <VPE_FireBreath.label>TODO</VPE_FireBreath.label>
+  
+  <!-- EN: flameball -->
+  <VPE_Flameball.label>TODO</VPE_Flameball.label>
+  <!-- EN: A ball of flame launched by a conflagrator -->
+  <VPE_Flameball.description>TODO</VPE_Flameball.description>
+  
+  <!-- EN: frost ray -->
+  <VPE_FrostRay.label>TODO</VPE_FrostRay.label>
+  
+  <!-- EN: ice breathe -->
+  <VPE_IceBreathe.label>TODO</VPE_IceBreathe.label>
+  
+  <!-- EN: ice spike -->
+  <VPE_IceSpike.label>TODO</VPE_IceSpike.label>
+  <!-- EN: A spike of ice launched by the frostshaper. -->
+  <VPE_IceSpike.description>TODO</VPE_IceSpike.description>
+  
+</LanguageData>

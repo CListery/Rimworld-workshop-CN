@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: psychic rush -->
+  <VPE_AdrenalineRush.label>TODO</VPE_AdrenalineRush.label>
+  <!-- EN: Psychically induced adrenaline rush, increasing sight, hearing and movement capabilities. -->
+  <VPE_AdrenalineRush.description>TODO</VPE_AdrenalineRush.description>
+  
+  <!-- EN: blade focus -->
+  <VPE_BladeFocus.label>TODO</VPE_BladeFocus.label>
+  <!-- EN: Psychically induced combat focus, greatly enhancing melee combat capabilities. -->
+  <VPE_BladeFocus.description>TODO</VPE_BladeFocus.description>
+  
+  <!-- EN: psychic frenzy -->
+  <VPE_ControlledFrenzy.label>TODO</VPE_ControlledFrenzy.label>
+  <!-- EN: Temporary, psychically induced frenzy. The energy restores itself with each consecutive kill. -->
+  <VPE_ControlledFrenzy.description>TODO</VPE_ControlledFrenzy.description>
+  
+  <!-- EN: firing focus -->
+  <VPE_FiringFocus.label>TODO</VPE_FiringFocus.label>
+  <!-- EN: Psychically induced combat focus, greatly enhancing ranged combat capabilities. -->
+  <VPE_FiringFocus.description>TODO</VPE_FiringFocus.description>
+  
+  <!-- EN: guided shot -->
+  <VPE_GuidedShot.label>TODO</VPE_GuidedShot.label>
+  <!-- EN: Psychically induced insane accuracy. -->
+  <VPE_GuidedShot.description>TODO</VPE_GuidedShot.description>
+  
+  <!-- EN: psychic agility -->
+  <VPE_SpeedBoost.label>TODO</VPE_SpeedBoost.label>
+  <!-- EN: Psychically induced agility boost, greatly increasing movement speed. -->
+  <VPE_SpeedBoost.description>TODO</VPE_SpeedBoost.description>
+  
+</LanguageData>

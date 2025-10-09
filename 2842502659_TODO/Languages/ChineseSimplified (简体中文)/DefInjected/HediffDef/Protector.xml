@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: psychic stabilization -->
+  <VPE_BlockBleeding.label>TODO</VPE_BlockBleeding.label>
+  <!-- EN: Psychically-induced stasis that stops any bleeding. -->
+  <VPE_BlockBleeding.description>TODO</VPE_BlockBleeding.description>
+  
+  <!-- EN: guardian skipbarrier -->
+  <VPE_GuardianSkipBarrier.label>TODO</VPE_GuardianSkipBarrier.label>
+  <!-- EN: Psychically crafted defensive barrier that generates large amounts of psychic heat in order to sustain itself. -->
+  <VPE_GuardianSkipBarrier.description>TODO</VPE_GuardianSkipBarrier.description>
+  
+  <!-- EN: psychic healing -->
+  <VPE_Healing.label>TODO</VPE_Healing.label>
+  <!-- EN: Psychically-induced healing boost. -->
+  <VPE_Healing.description>TODO</VPE_Healing.description>
+  
+  <!-- EN: psychic immunity -->
+  <VPE_Immunity.label>TODO</VPE_Immunity.label>
+  <!-- EN: Psychically-induced immunity boost. -->
+  <VPE_Immunity.description>TODO</VPE_Immunity.description>
+  
+  <!-- EN: psychic overshield -->
+  <VPE_Overshield.label>TODO</VPE_Overshield.label>
+  <!-- EN: Psychically-induced personal skipbarrier. Impenetrable by ranged projectiles. -->
+  <VPE_Overshield.description>TODO</VPE_Overshield.description>
+  
+  <!-- EN: regenerating -->
+  <VPE_Regenerating.label>TODO</VPE_Regenerating.label>
+  <!-- EN: Regenerating wounds, new and old. -->
+  <VPE_Regenerating.description>TODO</VPE_Regenerating.description>
+  <!-- EN: {0} in the {1} -->
+  <VPE_Regenerating.labelNounPretty>TODO</VPE_Regenerating.labelNounPretty>
+  
+  <!-- EN: psychic regeneration coma -->
+  <VPE_RegrowLimbs.label>TODO</VPE_RegrowLimbs.label>
+  <!-- EN: Psychically-induced tissue regeneration, which can close open wounds and regenerate missing body parts. -->
+  <VPE_RegrowLimbs.description>TODO</VPE_RegrowLimbs.description>
+  
+</LanguageData>

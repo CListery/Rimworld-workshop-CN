@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: bend probability -->
+  <VPE_BendProbability.label>TODO</VPE_BendProbability.label>
+  <!-- EN: Creates a ripple of cosmic scale that will force something to happen. -->
+  <VPE_BendProbability.description>TODO</VPE_BendProbability.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_BendProbability.jobReportString>TODO</VPE_BendProbability.jobReportString>
+  <!-- EN: bend probability -->
+  <VPE_BendProbability.verbProperties.label>TODO</VPE_BendProbability.verbProperties.label>
+  
+  <!-- EN: health swap -->
+  <VPE_HealthSwap.label>TODO</VPE_HealthSwap.label>
+  <!-- EN: Through the law of equivalent exchange, returns the primary target’s vitality to its origin, transferring all foreign objects and injuries to the secondary target. -->
+  <VPE_HealthSwap.description>TODO</VPE_HealthSwap.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_HealthSwap.jobReportString>TODO</VPE_HealthSwap.jobReportString>
+  <!-- EN: health swap -->
+  <VPE_HealthSwap.verbProperties.label>TODO</VPE_HealthSwap.verbProperties.label>
+  
+  <!-- EN: heat focus -->
+  <VPE_HeatFocus.label>TODO</VPE_HeatFocus.label>
+  <!-- EN: Initiates harmonic meditation which converts all accumulated heat in psyfocus after 10 seconds. Can neither overcharge psyfocus nor heat dump. -->
+  <VPE_HeatFocus.description>TODO</VPE_HeatFocus.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_HeatFocus.jobReportString>TODO</VPE_HeatFocus.jobReportString>
+  <!-- EN: heat focus -->
+  <VPE_HeatFocus.verbProperties.label>TODO</VPE_HeatFocus.verbProperties.label>
+  
+  <!-- EN: location swap -->
+  <VPE_LocationSwap.label>TODO</VPE_LocationSwap.label>
+  <!-- EN: Using precision skipgates, swaps the positions of the caster and a visible target. -->
+  <VPE_LocationSwap.description>TODO</VPE_LocationSwap.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_LocationSwap.jobReportString>TODO</VPE_LocationSwap.jobReportString>
+  <!-- EN: location swap -->
+  <VPE_LocationSwap.verbProperties.label>TODO</VPE_LocationSwap.verbProperties.label>
+  
+  <!-- EN: luck transfer -->
+  <VPE_LuckTransfer.label>TODO</VPE_LuckTransfer.label>
+  <!-- EN: Creates a rift in karmic balance by shifting the negative karma from the first target onto the second target, as well as receiving their positive karma. Only affects combat and the duration scales with the first target’s psychic sensitivity. -->
+  <VPE_LuckTransfer.description>TODO</VPE_LuckTransfer.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_LuckTransfer.jobReportString>TODO</VPE_LuckTransfer.jobReportString>
+  <!-- EN: luck transfer -->
+  <VPE_LuckTransfer.verbProperties.label>TODO</VPE_LuckTransfer.verbProperties.label>
+  
+  <!-- EN: mind control -->
+  <VPE_Mindcontrol.label>TODO</VPE_Mindcontrol.label>
+  <!-- EN: Psychically dominate a target for a brief period, scaling with their psychic sensitivity, giving the caster a second body. However, it’s difficult being two people at once. -->
+  <VPE_Mindcontrol.description>TODO</VPE_Mindcontrol.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Mindcontrol.jobReportString>TODO</VPE_Mindcontrol.jobReportString>
+  <!-- EN: mind control -->
+  <VPE_Mindcontrol.verbProperties.label>TODO</VPE_Mindcontrol.verbProperties.label>
+  
+  <!-- EN: psychic guidance -->
+  <VPE_PsychicGuidance.label>TODO</VPE_PsychicGuidance.label>
+  <!-- EN: Dampens the caster’s sight, hearing, movement and manipulation in exchange for overcharging the target’s own physical abilities. -->
+  <VPE_PsychicGuidance.description>TODO</VPE_PsychicGuidance.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_PsychicGuidance.jobReportString>TODO</VPE_PsychicGuidance.jobReportString>
+  <!-- EN: psychic guidance -->
+  <VPE_PsychicGuidance.verbProperties.label>TODO</VPE_PsychicGuidance.verbProperties.label>
+  
+  <!-- EN: skillroll -->
+  <VPE_SkillRoll.label>TODO</VPE_SkillRoll.label>
+  <!-- EN: Initiates a shift in the target’s knowledge and accumulated skills, attempting to rebalance them somewhat chaotically with some beneficial guidance. The strain puts the caster in a coma. -->
+  <VPE_SkillRoll.description>TODO</VPE_SkillRoll.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_SkillRoll.jobReportString>TODO</VPE_SkillRoll.jobReportString>
+  <!-- EN: skillroll -->
+  <VPE_SkillRoll.verbProperties.label>TODO</VPE_SkillRoll.verbProperties.label>
+  
+  <!-- EN: transmutation -->
+  <VPE_Transmutation.label>TODO</VPE_Transmutation.label>
+  <!-- EN: Through the law of equivalent exchange, converts a targeted (stack of) item(s) into an item of equal or lesser value. Completely unpredictable. -->
+  <VPE_Transmutation.description>TODO</VPE_Transmutation.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Transmutation.jobReportString>TODO</VPE_Transmutation.jobReportString>
+  <!-- EN: transmutation -->
+  <VPE_Transmutation.verbProperties.label>TODO</VPE_Transmutation.verbProperties.label>
+  
+  <!-- EN: transmute stone -->
+  <VPE_TransmuteStone.label>TODO</VPE_TransmuteStone.label>
+  <!-- EN: Designates an area of stone which will have its minerals swapped out for a single, randomized type from an underground strata. -->
+  <VPE_TransmuteStone.description>TODO</VPE_TransmuteStone.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_TransmuteStone.jobReportString>TODO</VPE_TransmuteStone.jobReportString>
+  <!-- EN: transmute stone -->
+  <VPE_TransmuteStone.verbProperties.label>TODO</VPE_TransmuteStone.verbProperties.label>
+  
+</LanguageData>

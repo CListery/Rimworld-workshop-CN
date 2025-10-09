@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VPE_WordofTrust.label>信任圣言</VPE_WordofTrust.label>
+  <VPE_WordofTrust.description>通过灵能暗示与囚犯对话，降低其对招募的抗拒心理。此灵能技能仅能降低囚犯抵抗值，无法直接完成招募。</VPE_WordofTrust.description>
+
+  <VPE_WordofProductivity.label>生产力圣言</VPE_WordofProductivity.label>
+  <VPE_WordofProductivity.description>通过激发新陈代谢的激励性话语，使受术目标在未来数日内成为更高效的社会成员。此举被视为敌对行为，持续时间受目标灵能敏感度影响。</VPE_WordofProductivity.description>
+
+  <VPE_BlindingPulse.label>致盲脉冲</VPE_BlindingPulse.label>
+  <VPE_BlindingPulse.description>通过干扰大脑视觉中枢，使目标点附近所有单位的视野模糊。持续半分钟，受灵能敏感度影响。</VPE_BlindingPulse.description>
+
+  <VPE_WordofAlliance.label>同盟圣言</VPE_WordofAlliance.label>
+  <VPE_WordofAlliance.description>运用灵能暗示向近距离目标传达友善言辞与利益承诺，诱使其改善关系。对敌对目标无效，效果随高灵能敏感度提升。</VPE_WordofAlliance.description>
+
+  <VPE_GroupLink.label>群体链接</VPE_GroupLink.label>
+  <VPE_GroupLink.description>在施法者周围创造灵能暗示领域，将范围内所有单位与施法者链接，使任一单体"圣言"类灵能技能同时影响所有被链接者。当被链接者脱离范围时效果终止。</VPE_GroupLink.description>
+
+  <VPE_WordofPain.label>痛苦圣言</VPE_WordofPain.label>
+  <VPE_WordofPain.description>通过干扰目标大脑痛觉中枢并过度刺激神经末梢引发剧痛，效果随目标灵能敏感度增强。</VPE_WordofPain.description>
+
+  <VPE_MindBreak.label>精神崩毁</VPE_MindBreak.label>
+  <VPE_MindBreak.description>运用凝聚谐波灵能噪音对目标实施脑叶切除，将其转化为永不安宁的奴仆。此举会严重激怒其原属派系。</VPE_MindBreak.description>
+
+  <VPE_WordofProtection.label>防护圣言</VPE_WordofProtection.label>
+  <VPE_WordofProtection.description>运用谐波灵能噪音物理重构目标身体结构，提升其耐久性与伤害抗性。效果持久且随施法者灵能敏感度增强。</VPE_WordofProtection.description>
+
+  <VPE_DrainPsyessence.label>灵质汲取</VPE_DrainPsyessence.label>
+  <VPE_DrainPsyessence.description>针对倒地的灵能天赋者，通过强烈谐波灵能噪音将其肉体液化转化为灵质，供施法者吸收以提升自身灵能积累。灵能崩解的最后时刻将被数公里内所有生物感知，导致与各派系的外交关系恶化。</VPE_DrainPsyessence.description>
+
+  <VPE_MassHallucination.label>群体幻象</VPE_MassHallucination.label>
+  <VPE_MassHallucination.description>通过制造大规模灵能暗示，使附近单位深信当前所处环境已达理想极致。施法者将陷入昏迷，效果持续五天。</VPE_MassHallucination.description>
+
+</LanguageData>

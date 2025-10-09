@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: eltex meteor -->
+  <VPE_EltexMeteor.label>TODO</VPE_EltexMeteor.label>
+  <!-- EN: A location of an eltex meteor, highly desired by the empire. Travelling here will allow you to obtain eltex that can be used to craft psycasting gear. -->
+  <VPE_EltexMeteor.description>TODO</VPE_EltexMeteor.description>
+  <!-- EN: Hostile activity detected. -->
+  <VPE_EltexMeteor.mainPartAllThreatsLabel>TODO</VPE_EltexMeteor.mainPartAllThreatsLabel>
+  
+</LanguageData>

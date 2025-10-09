@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VPE_Empath.label>共情者</VPE_Empath.label>
+  <VPE_Empath.description>共情者灵能专精于以不同方式提升他人情绪状态。</VPE_Empath.description>
+
+  <VPE_Skipmaster.label>瞬移大师</VPE_Skipmaster.label>
+  <VPE_Skipmaster.description>瞬移大师灵能专精于运用瞬移门改变战局或殖民地生活轨迹。</VPE_Skipmaster.description>
+
+  <VPE_Conflagrator.label>纵火者</VPE_Conflagrator.label>
+  <VPE_Conflagrator.description>纵火者之道专注于操控火焰、热能及能量以消灭敌人。</VPE_Conflagrator.description>
+
+  <VPE_Protector.label>守护者</VPE_Protector.label>
+  <VPE_Protector.description>守护者之道致力于为成员提供援助与防护，阻止死亡发生并使您能从险境中安然脱身。</VPE_Protector.description>
+
+  <VPE_Warlord.label>战争领主</VPE_Warlord.label>
+  <VPE_Warlord.description>战争领主之道专注于提升灵能者自身的作战能力——所有战争领主灵能技能均需对自身施放。</VPE_Warlord.description>
+
+  <VPE_Chronopath.label>时驭者</VPE_Chronopath.label>
+  <VPE_Chronopath.description>时驭者之道专注于操控时间，可加速物体老化、促进植物生长或使成员恢复青春。</VPE_Chronopath.description>
+
+  <VPE_Archotechist.label>灵械师</VPE_Archotechist.label>
+  <VPE_Archotechist.description>灵械师之道是帝国系灵能者的专属路径，可传播精神错乱、运用灵能冲击击倒不法之徒、向他人转移神经热负荷，并在战斗中利用神经热。</VPE_Archotechist.description>
+
+  <VPE_Necropath.label>死灵师</VPE_Necropath.label>
+  <VPE_Necropath.description>死灵师之道专注于散播恐惧与死亡，同时从死亡与尸体中汲取力量。您可复活阵亡盟友、阻止其死亡，并召唤骷髅军团为事业而战。</VPE_Necropath.description>
+
+  <VPE_Staticlord.label>静电领主</VPE_Staticlord.label>
+  <VPE_Staticlord.description>静电领主之道专注于用电能轰击敌人、瘫痪电子设备并驾驭风暴本身。</VPE_Staticlord.description>
+
+  <VPE_Archon.label>权术宗师</VPE_Archon.label>
+  <VPE_Archon.description>权术宗师之道乃灵能领袖的专属路径，可为整个殖民地提供多样增益，同时实行铁腕统治。此路径还能汲取敌方灵能者的力量来提升自身灵能等级。</VPE_Archon.description>
+
+  <VPE_Frostshaper.label>霜铸师</VPE_Frostshaper.label>
+  <VPE_Frostshaper.description>霜铸师之道精于操控自然元素（尤其是寒冰）以创造优势。不仅能冻结减速敌人，还可使用多种功能型灵能：用冰砖构筑庇护所，或制造兼具临时冷藏与陷阱功能的冰晶。</VPE_Frostshaper.description>
+
+  <VPE_Wildspeaker.label>荒野低语者</VPE_Wildspeaker.label>
+  <VPE_Wildspeaker.description>荒野低语者之道是部落系灵能者的专属路径，专注于驾驭自然与动物以实现防御与生存。</VPE_Wildspeaker.description>
+
+  <VPE_Harmonist.label>调和者</VPE_Harmonist.label>
+  <VPE_Harmonist.description>调和者精于操纵宇宙平衡法则。其能力从非单纯的增益或减益，总需付出相应代价。</VPE_Harmonist.description>
+
+  <VPE_Technomancer.label>科技巫师</VPE_Technomancer.label>
+  <VPE_Technomancer.description>科技巫师是技术、知识与研究的大师，能运用灵能辅助概念探索，并为小型构装体注入生命以协助作战。</VPE_Technomancer.description>
+
+  <VPE_Nightstalker.label>夜行者</VPE_Nightstalker.label>
+  <VPE_Nightstalker.description>夜行者是暗影中的战士，在阴影笼罩下可获得大量战斗增益。</VPE_Nightstalker.description>
+
+</LanguageData>
