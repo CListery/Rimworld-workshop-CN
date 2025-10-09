@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+	<VEF.Hire>雇佣{0}</VEF.Hire>
+	<VEF.HireDesc>雇佣一些{0}来协助殖民地事务，例如参与防御。</VEF.HireDesc>
+	<VEF.AvailableSilver>可用白银：{0}</VEF.AvailableSilver>
+	<VEF.Value>价值</VEF.Value>
+	<VEF.ChooseNumberOfUnits>您希望雇佣多少该单位？</VEF.ChooseNumberOfUnits>
+	<VEF.Breakdown>明细</VEF.Breakdown>
+	<VEF.DayAmount>雇佣天数</VEF.DayAmount>
+	<VEF.Cost>雇佣费用</VEF.Cost>
+	<VEF.RiskMult>风险系数</VEF.RiskMult>
+	<VEF.TotalPrice>总价</VEF.TotalPrice>
+	<VEF.HiringDesc>您可以雇佣{0}任意时长。同时只能有一份有效合同，且不可混合雇佣不同派系的单位。
+若雇佣的{0}在任务中死亡，未来一年内所有合同价格将按每名死者上浮5%。</VEF.HiringDesc>
+	<VEF.LongTerm>长期合同价格显著更高</VEF.LongTerm>
+	<VEF.ContractInfo>查看与{0}的合同</VEF.ContractInfo>
+	<VEF.PawnsList>已签约：</VEF.PawnsList>
+	<VEF.ContractTitle>与{0}的合同</VEF.ContractTitle>
+	<VEF.Spent>已支付白银：</VEF.Spent>
+	<VEF.TimeLeft>剩余时间：</VEF.TimeLeft>
+	<VEF.CancelContract>取消合同</VEF.CancelContract>
+	<VEF.NoRefund>取消合同不会退还已支付的白银。</VEF.NoRefund>
+	<VEF.Customize>自定义{0}</VEF.Customize>
+	<VEF.CustomizationTitle>{0}自定义设置</VEF.CustomizationTitle>
+	<VEF.Name>名称</VEF.Name>
+	<VEF.Cancel>取消</VEF.Cancel>
+	<VEF.AvailableContracts>可用合同：{0}</VEF.AvailableContracts>
+	<VEF.MechsSection>机械体</VEF.MechsSection>
+	<VEF.DoorLockDefault>默认</VEF.DoorLockDefault>
+	<VEF.DoorLockEveryone>所有人</VEF.DoorLockEveryone>
+	<VEF.DoorLockOnlyColonistsAndAnimals>仅殖民者与动物</VEF.DoorLockOnlyColonistsAndAnimals>
+	<VEF.DoorLockOnlyColonistsAndAnimalsAndFriendlies>仅殖民者、动物与友军</VEF.DoorLockOnlyColonistsAndAnimalsAndFriendlies>
+	<VEF.DoorLockOnlyDrafted>仅征召状态</VEF.DoorLockOnlyDrafted>
+	<VEF.DoorLockState>当前门锁策略"{0}"</VEF.DoorLockState>
+	<VEF.DoorLockStateDesc>点击更改当前门锁策略。</VEF.DoorLockStateDesc>
+	<VEF.DoorLockStatePowerOff>电力关闭，无法更改门锁策略。</VEF.DoorLockStatePowerOff>
+	<VEF.DraftHuntLabel>猎杀模式</VEF.DraftHuntLabel>
+	<VEF.HuntDescription>启用后角色将自动接战附近目标。\n\n可右键点击此按钮为选中角色切换所有技能的自动开火状态。</VEF.HuntDescription>
+	<VEF.QuestChainTooltip>此任务是任务链的一环。完成它可能触发后续任务。\n\n{0}\n\n{1}</VEF.QuestChainTooltip>
+	<VEF.CommandAttackMovingBaseDesc>攻击此{0}。</VEF.CommandAttackMovingBaseDesc>
+	<VFE.ChangeVisualLabel>更换外观</VFE.ChangeVisualLabel>
+	<VFE.ChangeVisualDesc>为建筑或物品设定特定外观。</VFE.ChangeVisualDesc>
+</LanguageData>

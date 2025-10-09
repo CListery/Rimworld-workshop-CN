@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<VFECore.IsToo>过于</VFECore.IsToo>
+	<VFECore.Advanced>先进</VFECore.Advanced>
+	<VFECore.Primitive>原始</VFECore.Primitive>
+	<VFECore.StatsReport_Powered>需供电</VFECore.StatsReport_Powered>
+	<VFECore.StatsReport_Unpowered>无需供电</VFECore.StatsReport_Unpowered>
+	<VEF_RangeAttackSpeedFactor>远程攻击速度系数</VEF_RangeAttackSpeedFactor>
+
+</LanguageData>

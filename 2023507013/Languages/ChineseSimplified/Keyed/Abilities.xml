@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<VFEA.AbilityDisableReasonCooldown>{0} 冷却时间剩余 {1}</VFEA.AbilityDisableReasonCooldown>
+	<VFEA.AbilityDisableReasonGeneral>{0} 未满足使用条件</VFEA.AbilityDisableReasonGeneral>
+	<VFEA.AbilityStatsPower>能量消耗</VFEA.AbilityStatsPower>
+	<VFEA.AbilityStatsDuration>持续时间</VFEA.AbilityStatsDuration>
+	<VFEA.TargetMustBeHostile>目标必须是敌对单位</VFEA.TargetMustBeHostile>
+	<VFEA.MinRadius>最小作用半径</VFEA.MinRadius>
+	<VFEA.RClickToAuto>右键点击开启自动施放。</VFEA.RClickToAuto>
+	<VFEA.RClickToNoAuto>右键点击关闭自动施放。</VFEA.RClickToNoAuto>
+	<VEF_DisableCorpseDecaying>禁用尸体腐化</VEF_DisableCorpseDecaying>
+	<VEF_DisableCorpseDecayingDesc>禁用该动物的持续尸体腐化能力。</VEF_DisableCorpseDecayingDesc>
+	<VEF_EnableCorpseDecaying>启用尸体腐化</VEF_EnableCorpseDecaying>
+	<VEF_EnableCorpseDecayingDesc>启用该动物的持续尸体腐化能力。</VEF_EnableCorpseDecayingDesc>
+	<VEF_DisableDigging>禁用挖掘觅食</VEF_DisableDigging>
+	<VEF_DisableDiggingDesc>禁用该动物通过挖掘地形获取食物的能力。</VEF_DisableDiggingDesc>
+	<VEF_EnableDigging>启用挖掘觅食</VEF_EnableDigging>
+	<VEF_EnableDiggingDesc>启用该动物通过挖掘地形获取食物的能力。</VEF_EnableDiggingDesc>
+	<VEF_DisableGas>禁用气体生成</VEF_DisableGas>
+	<VEF_DisableGasDesc>禁用该动物产生气体的能力。</VEF_DisableGasDesc>
+	<VEF_EnableGas>启用气体生成</VEF_EnableGas>
+	<VEF_EnableGasDesc>启用该动物产生气体的能力。</VEF_EnableGasDesc>
+</LanguageData>

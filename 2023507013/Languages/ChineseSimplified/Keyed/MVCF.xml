@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <MVCF.Toggle>切换{0}</MVCF.Toggle>
+    <MVCF.ToggleUsing>切换自动使用{0}</MVCF.ToggleUsing>
+    <MVCF.ToggleAuto>切换自动使用模式</MVCF.ToggleAuto>
+    <MVCF.Cooldown>仍在冷却中。剩余{0}。</MVCF.Cooldown>
+    <MVCF.Setting>多动作战斗框架</MVCF.Setting>
+    <MVCF.Settings.Debug>开发者模式</MVCF.Settings.Debug>
+    <MVCF.Settings.LogLevel>日志级别：</MVCF.Settings.LogLevel>
+    <MVCF.Settings.LogLevel.None>无</MVCF.Settings.LogLevel.None>
+    <MVCF.Settings.LogLevel.Important>重要</MVCF.Settings.LogLevel.Important>
+    <MVCF.Settings.LogLevel.Info>信息</MVCF.Settings.LogLevel.Info>
+    <MVCF.Settings.LogLevel.Verbose>详细</MVCF.Settings.LogLevel.Verbose>
+    <MVCF.Settings.LogLevel.Silly>调试模式</MVCF.Settings.LogLevel.Silly>
+    <MVCF.Settings.LogLevel.Tick>游戏刻</MVCF.Settings.LogLevel.Tick>
+    <MVCF.ToggleAutoReload>切换征召时自动装填</MVCF.ToggleAutoReload>
+
+</LanguageData>

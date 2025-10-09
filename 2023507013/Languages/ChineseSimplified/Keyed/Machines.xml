@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <VFEMechForceRecharge>强制充能</VFEMechForceRecharge>
+  <VFEMechForceRechargeDesc>命令关联机器返回此平台进行充能，无论其当前电量如何。</VFEMechForceRechargeDesc>
+  <VFEMechAttachTurret>安装炮塔</VFEMechAttachTurret>
+  <VFEMechAttachTurretDesc>在此移动平台上建造炮塔。需要殖民者运送相当于该炮塔正常建造成本的资源。</VFEMechAttachTurretDesc>
+  <VFEMechMachineDied>机器已毁</VFEMechMachineDied>
+  <VFEMechMachineDiedDesc>您的一台机器已被摧毁！可在机械加工台拆卸其残骸。要重建需殖民者将以下部件运送至其平台：\n\n{0}</VFEMechMachineDiedDesc>
+  <VFEMechNoResources>资源不足</VFEMechNoResources>
+  <VFEMechNoTurret>无可用移动炮塔</VFEMechNoTurret>
+  <VFEMechReconstruct>重建所需资源：</VFEMechReconstruct>
+  <VFEMechTurretResources>建造炮塔所需资源：</VFEMechTurretResources>
+  <VFEMechLowerRange>缩小范围</VFEMechLowerRange>
+  <VFEMechLowerRangeDesc>减少此机器的移动格数。</VFEMechLowerRangeDesc>
+  <VFEMechRaiseRange>扩大范围</VFEMechRaiseRange>
+  <VFEMechRaiseRangeDesc>增加此机器的移动格数。</VFEMechRaiseRangeDesc>
+  <VFEMechStopMachine>停止机器</VFEMechStopMachine>
+  <VFEMechStopMachineDesc>中止此机器进程并强制其返回基地。</VFEMechStopMachineDesc>
+  <VFEMechStartMachine>启动机器</VFEMechStartMachine>
+  <VFEMechStartMachineDesc>启动此机器。</VFEMechStartMachineDesc>
+  <VFEMechMachineHitObstacle>机器遭遇障碍！</VFEMechMachineHitObstacle>
+  <VFEMechSetArea>设置区域</VFEMechSetArea>
+  <VFEMechSetAreaDesc>设置此平台所有关联机器的允许活动区域。</VFEMechSetAreaDesc>
+  <VFEMRideableMachineTip>此机器人可供骑乘。商队中的人员将骑乘最快的可用动物/机器人，提升整体行进速度。</VFEMRideableMachineTip>
+  <VFEM.CaravanMachineRanOutPower>{MACHINE_nameDef}电量耗尽，已被遗弃。</VFEM.CaravanMachineRanOutPower>
+  <VFEM.DroneGainsName>该无人机现更名为{0}。</VFEM.DroneGainsName>
+
+</LanguageData>

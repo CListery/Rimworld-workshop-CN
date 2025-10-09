@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <Reloading.Unload>卸载{GEAR_labelShort}</Reloading.Unload>
+    <Reloading.NoAmmo>无弹药</Reloading.NoAmmo>
+    <Reloading.Ammo>弹药：{0}/{1}</Reloading.Ammo>
+    <Reloading.Reload>为{GEAR}装填{AMMO_label}</Reloading.Reload>
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<VEF.Factions.Contraband_Booze_GiftWarning>赠送{ILLEGALTHING_label}违反{FACTION_name}法律。此举可能影响您与他们未来的关系</VEF.Factions.Contraband_Booze_GiftWarning>
+	<VEF.Factions.Contraband_Booze_GiftIllegalWarning>向{ILLEGALFACTION_name}赠送{ILLEGALTHING_label}违反{FACTION_name}法律。此举可能影响您与他们未来的关系</VEF.Factions.Contraband_Booze_GiftIllegalWarning>
+	<VEF.Factions.Contraband_Booze_SellWarning>出售{ILLEGALTHING_label}违反{FACTION_name}法律。此举可能影响您与他们未来的关系</VEF.Factions.Contraband_Booze_SellWarning>
+	<VEF.Factions.Contraband_Booze_SellIllegalWarning>向{ILLEGALFACTION_name}出售{ILLEGALTHING_label}违反{FACTION_name}法律。此举可能影响您与他们未来的关系</VEF.Factions.Contraband_Booze_SellIllegalWarning>
+	<VEF.Factions.Contraband_Booze_LetterLabel>{FACTION_name}震怒</VEF.Factions.Contraband_Booze_LetterLabel>
+	<VEF.Factions.Contraband_Booze_LetterDescGift>{FACTION_name}察觉您暗中赠送{ILLEGALTHING_label}的行为。此举被视为违法，双方关系已恶化</VEF.Factions.Contraband_Booze_LetterDescGift>
+	<VEF.Factions.Contraband_Booze_LetterDescSold>{FACTION_name}察觉您暗中出售{ILLEGALTHING_label}的行为。此举被视为违法，双方关系已恶化</VEF.Factions.Contraband_Booze_LetterDescSold>
+	<VEF.Factions.Contraband_Booze_LetterDescIllegalGift>{FACTION_name}察觉您暗中向{ILLEGALFACTION_name}赠送{ILLEGALTHING_label}的行为。此举被视为违法，双方关系已恶化</VEF.Factions.Contraband_Booze_LetterDescIllegalGift>
+	<VEF.Factions.Contraband_Booze_LetterDescIllegalSold>{FACTION_name}察觉您暗中向{ILLEGALFACTION_name}出售{ILLEGALTHING_label}的行为。此举被视为违法，双方关系已恶化</VEF.Factions.Contraband_Booze_LetterDescIllegalSold>
+	<VEF.Factions.Contraband_Booze_RelationInfo>与{FACTION_name}的友好度现为{1}。（变动{2}）</VEF.Factions.Contraband_Booze_RelationInfo>
+	<VEF.Factions.FactionDef_Description_Contraband>交易明细</VEF.Factions.FactionDef_Description_Contraband>
+	<VEF.Factions.FactionDef_Description_Positives>交易{0}获得的正面友好度</VEF.Factions.FactionDef_Description_Positives>
+	<VEF.Factions.FactionDef_Description_Negatives>交易{0}导致的负面友好度</VEF.Factions.FactionDef_Description_Negatives>
+</LanguageData>

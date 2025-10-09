@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<LanguageData>
+	<VGE_StatsReport_Over40>高于40℃</VGE_StatsReport_Over40>
+	<VGE_StatsReport_Below0>低于0℃</VGE_StatsReport_Below0>
+	<VGE_StatsReport_Armoured>装甲防护</VGE_StatsReport_Armoured>
+	<VGE_StatsReport_NoSunlight>无光照</VGE_StatsReport_NoSunlight>
+	<VGE_StatsReport_Water>水域环境</VGE_StatsReport_Water>
+	<VGE_StatsReport_NotWater>旱地环境</VGE_StatsReport_NotWater>
+	<VGE_StatsReport_Outside>户外环境</VGE_StatsReport_Outside>
+	<VGE_StatsReport_Inside>室内环境</VGE_StatsReport_Inside>
+	<VGE_StatsReport_InLight>光照强度大于50%</VGE_StatsReport_InLight>
+	<VGE_StatsReport_InDarkness>光照强度小于50%</VGE_StatsReport_InDarkness>
+	<VGE_StatsReport_InPain>处于疼痛状态</VGE_StatsReport_InPain>
+	<VGE_StatsReport_InPollution>污染地形中</VGE_StatsReport_InPollution>
+	<VGE_StatsReport_ColonyMap>殖民地地图内</VGE_StatsReport_ColonyMap>
+	<VGE_StatsReport_OutsideColonyMap>殖民地地图外</VGE_StatsReport_OutsideColonyMap>
+	<VGE_StatsReport_AnyLightSensitivity>畏光特性</VGE_StatsReport_AnyLightSensitivity>
+	<VGE_StatsReport_InVacuum>真空环境</VGE_StatsReport_InVacuum>
+	<VGE_StatsReport_InSpace>太空环境中</VGE_StatsReport_InSpace>
+	<VGE_StatsReport_InPlanet>行星环境中</VGE_StatsReport_InPlanet>
+	<VGE_EggPregnancy>{0}的卵已受精！产卵过程将持续直至产出受精卵。</VGE_EggPregnancy>
+	<VGE_EggPregnancyLabel>{0}已受精！</VGE_EggPregnancyLabel>
+	<VGE_EggLaid>{0}已产卵！请保持卵的温暖与安全。</VGE_EggLaid>
+	<VGE_EggLaidLabel>{0}已产卵！</VGE_EggLaidLabel>
+	<VGE_EggHatched>{0}已破壳而出！</VGE_EggHatched>
+	<VGE_EggHatchedLabel>{0} 已孵化！</VGE_EggHatchedLabel>
+	<VGE_Male_Egg>雄性个体不产卵</VGE_Male_Egg>
+	<VGE_PregnancyFactor>妊娠因子基因：{0}妊娠速度</VGE_PregnancyFactor>
+	<VGE_ForGenderOnly>仅{0}基因。</VGE_ForGenderOnly>
+</LanguageData>

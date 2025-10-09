@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<NocturnalAnimals.BodyClock>生物钟</NocturnalAnimals.BodyClock>
+	<NocturnalAnimals.BodyClock_Description>决定动物的睡眠与活动时间。\n\n昼行性动物夜晚睡眠白天活动，夜行性动物白天睡眠夜晚活动，晨昏性动物主要在黄昏时段活跃。</NocturnalAnimals.BodyClock_Description>
+	<NocturnalAnimals.BodyClock_Diurnal>昼行性</NocturnalAnimals.BodyClock_Diurnal>
+	<NocturnalAnimals.BodyClock_Nocturnal>夜行性</NocturnalAnimals.BodyClock_Nocturnal>
+	<NocturnalAnimals.BodyClock_Crepuscular>晨昏性</NocturnalAnimals.BodyClock_Crepuscular>
+	<VEF_AsexualHatched>{0} 已进行无性繁殖。</VEF_AsexualHatched>
+	<VEF_AsexualCloning>{0} 已自我克隆。</VEF_AsexualCloning>
+	<VEF_AsexualHatchedEgg>{0} 已产生孢子。</VEF_AsexualHatchedEgg>
+	<VEF_NotTameable>该生物不可驯服</VEF_NotTameable>
+	<VEF_TimeToMetamorphosis>蜕变剩余时间：{0}</VEF_TimeToMetamorphosis>
+	<VEF_WarningEggExplodes>警告，此卵孵化时会爆炸！</VEF_WarningEggExplodes>
+	<VEF_TimeToDie>动物消亡剩余时间：{0}</VEF_TimeToDie>
+	<VEF_DisableAnimal>禁用 {0}</VEF_DisableAnimal>
+	<VEF_StomachContents>已吞食{0}个生物</VEF_StomachContents>
+	<VEF_DigestionTime>将在{0}后消化</VEF_DigestionTime>
+	<VEF_TerrainsNeedsDiggable>需要可挖掘地形才能进行此操作</VEF_TerrainsNeedsDiggable>
+	<VEF_WhileCaravaning>商队行进时，每间隔以下时间产生{0}个{1}：</VEF_WhileCaravaning>
+	<!-- 模组设置 -->
+	<VCE_AffectsAllAnimalMods>这些动物行为设置将影响所有使用原版扩展框架代码的动物模组</VCE_AffectsAllAnimalMods>
+	<VCE_CorpseDecayingEffectOption>启用尸体腐化机制（例如：螺旋气体蛞蝓的效果）</VCE_CorpseDecayingEffectOption>
+	<VCE_DigWhenHungryOption>启用饥饿时挖掘机制（例如：霜螨挖掘尸体）</VCE_DigWhenHungryOption>
+	<VCE_DigPeriodicallyOption>允许动物周期性挖掘物品</VCE_DigPeriodicallyOption>
+	<VCE_AnimalParticlesOption>启用动物粒子效果（气体与污物）</VCE_AnimalParticlesOption>
+	<VCE_AsexualReproductionOption>启用无性繁殖</VCE_AsexualReproductionOption>
+	<VFE_AsexualReproductionDisabled>无性繁殖已通过模组设置禁用</VFE_AsexualReproductionDisabled>
+	<VCE_BlinkMechanicsOption>启用"闪现"机制（例如：瞬移猎犬）</VCE_BlinkMechanicsOption>
+	<VCE_BuildPeriodicallyOption>允许动物建造结构（例如：河狸筑坝）</VCE_BuildPeriodicallyOption>
+	<VCE_ChargeBatteriesOption>允许动物为附近电池充电或补充燃料</VCE_ChargeBatteriesOption>
+	<VCE_ExplodingEggsOption>允许动物产下会爆炸的卵（例如：龙蛋）</VCE_ExplodingEggsOption>
+	<VCE_HoveringOption>允许动物"悬浮"，无视地形移动消耗并具备水上行走能力</VCE_HoveringOption>
+	<VCE_GraphicChangingOption>允许动物改变外观（例如：变色牦牛）</VCE_GraphicChangingOption>
+	<VCE_EffecterOption>允许动物施加状态效果、精神状态或思绪</VCE_EffecterOption>
+	<VCE_RegenerationOption>启用生命值恢复（主动与被动）</VCE_RegenerationOption>
+	<VCE_ResurrectionOption>允许动物自动复活（例如：凤凰猫头鹰）</VCE_ResurrectionOption>
+	<VCE_UntameableOption>允许部分生物不可驯服</VCE_UntameableOption>
+	<VEF_AnimalsSearch>搜索：</VEF_AnimalsSearch>
+	<!-- 工作清单 -->
+	<VEF_BillRequiresMass>需要总质量{0}千克</VEF_BillRequiresMass>
+	
+</LanguageData>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 盾牌 -->
+	<VanillaFactionsExpanded.EquipShield>装备{0}作为盾牌</VanillaFactionsExpanded.EquipShield>
+	<VanillaFactionsExpanded.EquipWarningShieldUnusable>（与{0}不兼容）</VanillaFactionsExpanded.EquipWarningShieldUnusable>
+	<VanillaFactionsExpanded.EquipWarningShieldUnusableWithWeapon>（{0}将无法使用）</VanillaFactionsExpanded.EquipWarningShieldUnusableWithWeapon>
+	<VanillaFactionsExpanded.Protects>防护范围</VanillaFactionsExpanded.Protects>
+	<VanillaFactionsExpanded.Protects_Desc>该盾牌防护的身体部位。</VanillaFactionsExpanded.Protects_Desc>
+	<!-- 剧本组件 -->
+	<VanillaFactionsExpanded.ScenPart_ForcedFactionRelations>派系关系修正</VanillaFactionsExpanded.ScenPart_ForcedFactionRelations>
+	<VanillaFactionsExpanded.NumberRange>{0}至{1}</VanillaFactionsExpanded.NumberRange>
+	<VanillaFactionsExpanded.AllFactions>所有派系</VanillaFactionsExpanded.AllFactions>
+	<VanillaFactionsExpanded.AllFactionsIncludingHidden>包含隐藏派系的所有派系</VanillaFactionsExpanded.AllFactionsIncludingHidden>
+	<VanillaFactionsExpanded.AlwaysHostile>永久敌对</VanillaFactionsExpanded.AlwaysHostile>
+	<VanillaFactionsExpanded.AffectHiddenFactions>影响隐藏派系</VanillaFactionsExpanded.AffectHiddenFactions>
+	<VanillaFactionsExpanded.StartingGoodwill>初始关系</VanillaFactionsExpanded.StartingGoodwill>
+	<VanillaFactionsExpanded.NaturalGoodwill>自然关系</VanillaFactionsExpanded.NaturalGoodwill>
+	<!-- 属性显示条目 -->
+	<VanillaFactionsExpanded.UsableWithShield>可与盾牌同时使用</VanillaFactionsExpanded.UsableWithShield>
+	<VanillaFactionsExpanded.UsableWithShield_Desc>角色装备盾牌时是否仍可使用此武器。</VanillaFactionsExpanded.UsableWithShield_Desc>
+	<!-- 新派系生成 -->
+	<VanillaFactionsExpanded.FactionTitle>新派系：{FactionName}</VanillaFactionsExpanded.FactionTitle>
+	<VanillaFactionsExpanded.ModInfo>该派系由{ModName}添加，当前游戏中不存在。</VanillaFactionsExpanded.ModInfo>
+	<VanillaFactionsExpanded.AnUnknownMod>未知模组</VanillaFactionsExpanded.AnUnknownMod>
+	<VanillaFactionsExpanded.HiddenFactionInfo>此为隐藏派系，不会显示在派系列表中。</VanillaFactionsExpanded.HiddenFactionInfo>
+	<VanillaFactionsExpanded.RequiredFactionInfo>被{ModName}标记为必需派系。</VanillaFactionsExpanded.RequiredFactionInfo>
+	<VanillaFactionsExpanded.NonSpawningFactionInfo>该派系被标记为不自然生成，建议忽略。</VanillaFactionsExpanded.NonSpawningFactionInfo>
+	<VanillaFactionsExpanded.FactionSelectOption>请选择操作：</VanillaFactionsExpanded.FactionSelectOption>
+	<VanillaFactionsExpanded.FactionButtonAdd>添加派系</VanillaFactionsExpanded.FactionButtonAdd>
+	<VanillaFactionsExpanded.FactionButtonAddFull>添加派系及聚居点</VanillaFactionsExpanded.FactionButtonAddFull>
+	<VanillaFactionsExpanded.FactionButtonSkip>不执行任何操作</VanillaFactionsExpanded.FactionButtonSkip>
+	<VanillaFactionsExpanded.FactionButtonIgnore>不再询问此派系</VanillaFactionsExpanded.FactionButtonIgnore>
+	<VanillaFactionsExpanded.FactionMessageFailed>添加派系失败。</VanillaFactionsExpanded.FactionMessageFailed>
+	<VanillaFactionsExpanded.FactionMessageFailedFull>创建带聚居点的派系失败。</VanillaFactionsExpanded.FactionMessageFailedFull>
+	<VanillaFactionsExpanded.FactionMessageSuccessFull>已添加{FactionName}及{Amount}个聚居点。</VanillaFactionsExpanded.FactionMessageSuccessFull>
+	<VanillaFactionsExpanded.FactionMessageSuccess>已添加{FactionName}。</VanillaFactionsExpanded.FactionMessageSuccess>
+	<VanillaFactionsExpanded.FactionDiscoveryRequired>该派系被标记为必需项，必须添加到游戏中。</VanillaFactionsExpanded.FactionDiscoveryRequired>
+	<VanillaFactionsExpanded.FactionFailedMessage>生成此派系失败。建议重试，但可选择跳过。跳过可能导致问题。</VanillaFactionsExpanded.FactionFailedMessage>
+	<VanillaFactionsExpanded.FactionRequired>{FACTION}无法禁用{REQUIRED_multiple ? ，该类型派系至少需要{REQUIRED}个。 : 。}</VanillaFactionsExpanded.FactionRequired>
+	<VanillaFactionsExpanded.FactionRecommended>{REQUIRED_multiple ? 建议至少保留{REQUIRED}个{FACTION}类型派系，当前仅剩{COUNT}个。 : 建议启用{FACTION}。}</VanillaFactionsExpanded.FactionRecommended>
+	<VanillaFactionsExpanded.FactionSettlementsToSpawn>生成聚居点数量（推荐{0}个）：{1}</VanillaFactionsExpanded.FactionSettlementsToSpawn>
+	<VanillaFactionsExpanded.FactionMinDistance>与玩家基地最小距离（推荐{0}）：{1}</VanillaFactionsExpanded.FactionMinDistance>
+	<VanillaFactionsExpanded.FactionButtonSpawn>生成</VanillaFactionsExpanded.FactionButtonSpawn>
+	<VanillaFactionsExpanded.FactionButtonCancel>取消</VanillaFactionsExpanded.FactionButtonCancel>
+	<VSE.Reinforcements>增援部队</VSE.Reinforcements>
+	<VSE.ReinforcementsDesc>鉴于您的部队遭受损失，{FACTION_name}决定加强其袭击部队</VSE.ReinforcementsDesc>
+	<VSE.CostGoodwill>消耗：{0}点友好度</VSE.CostGoodwill>
+	<VWEL_ToggleHotshotLabel>武器预热</VWEL_ToggleHotshotLabel>
+	<VWEL_ToggleHotshotDesc>静止射击可使武器预热，提升射速。过热可能导致炸膛。</VWEL_ToggleHotshotDesc>
+	<VFE_DeepDrillNo>深钻井不能与{0}同时使用。</VFE_DeepDrillNo>
+	<VEF.TeleportTo>传送至{0}</VEF.TeleportTo>
+</LanguageData>

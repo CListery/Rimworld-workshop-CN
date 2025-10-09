@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VEF_GeneralTitle>常规</VEF_GeneralTitle>
+    <!-- CSG -->
+    <CSGTitle>自定义结构生成：</CSGTitle>
+    <CSGLog>启用结构生成调试日志：</CSGLog>
+    <!-- 可切换补丁 -->
+    <VEF_TPTitle>可切换补丁</VEF_TPTitle>
+    <NeedRestart>所有设置需重启才能生效</NeedRestart>
+    <XPatchFound>发现{0}个补丁</XPatchFound>
+    <!-- 天气伤害 -->
+    <VEF.WeatherDamages>天气伤害</VEF.WeatherDamages>
+    <VEF.EnableWeatherDamage>{0}</VEF.EnableWeatherDamage>
+    <!-- 派系发现 -->
+    <FDTitle>派系发现</FDTitle>
+    <NeedToBeInGame>需先加载存档</NeedToBeInGame>
+    <AskForPopUp>添加派系</AskForPopUp>
+    <AskForPopUpExplained>点击为每个派系选择是否加入当前游戏</AskForPopUpExplained>
+    <CanAddXFaction>当前存档可添加{0}个派系</CanAddXFaction>
+    <VEF.DisableModSourceReport>禁用模组来源报告</VEF.DisableModSourceReport>
+    <VEF.Shields.Search>搜索：</VEF.Shields.Search>
+    <VEF.Shields.ResetModSettingsToDefault>重置模组设置为默认值</VEF.Shields.ResetModSettingsToDefault>
+    <VEF.Shields.ExplanationTitle>设置武器是否可与盾牌同时使用。</VEF.Shields.ExplanationTitle>
+    <VEF.Shields.ShowMeleeWeapons>显示近战武器</VEF.Shields.ShowMeleeWeapons>
+    <VEF.Shields.ShowRangeWeapons>显示远程武器</VEF.Shields.ShowRangeWeapons>
+    <VEF_DisableTextureCaching>禁用纹理缓存</VEF_DisableTextureCaching>
+    <VEF_EnablePipeSystemNoStorageAlert>启用水管系统无存储警报</VEF_EnablePipeSystemNoStorageAlert>
+    <VEF_FactionDiscovery>派系发现</VEF_FactionDiscovery>
+    <VEF_CustomStructureGeneration>自定义结构生成：</VEF_CustomStructureGeneration>
+    <VEF_TextureVariations>纹理变体：</VEF_TextureVariations>
+    <VEF_VerboseLogging>详细日志记录</VEF_VerboseLogging>
+    <VEF_UnforbidMinedOres>自动解禁开采矿石</VEF_UnforbidMinedOres>
+    <VEF_Never>从不</VEF_Never>
+    <VEF_HomeArea>家园区域</VEF_HomeArea>
+    <VEF_Always>总是</VEF_Always>
+    <VEF_NeverDesc>永不解禁开采矿石（原版非人类角色默认行为，如动物与机械体）</VEF_NeverDesc>
+    <VEF_HomeAreaDesc>仅当在家园区域内开采时自动解禁矿石</VEF_HomeAreaDesc>
+    <VEF_AlwaysDesc>总是自动解禁开采矿石</VEF_AlwaysDesc>
+</LanguageData>

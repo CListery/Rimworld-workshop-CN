@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <!-- 自动钻探 -->
+  <VFE_ChunkToMine>钻探{0}</VFE_ChunkToMine>
+  <VFE_ChunkRandomMine>钻探随机岩块</VFE_ChunkRandomMine>
+  <VFE_ChooseMine>选择钻探岩块类型</VFE_ChooseMine>
+  <VFE_ChooseMineDesc>选择钻探岩块类型。可选择地图上任一岩石类型或随机类型</VFE_ChooseMineDesc>
+  <VFE_RandomRock>随机岩块</VFE_RandomRock>
+  <VFE_PleaseSelectOutput>选择机器产出</VFE_PleaseSelectOutput>
+  <VFE_NeedsWater>该建筑必须放置在水体上</VFE_NeedsWater>
+  <!-- 随机建筑外观 -->
+  <VFE_ChangeGraphic>随机外观</VFE_ChangeGraphic>
+  <VFE_ChangeGraphicDesc>在可用外观中随机切换此建筑图形</VFE_ChangeGraphicDesc>
+  <VFE_ChooseGraphic>选择外观</VFE_ChooseGraphic>
+  <VFE_ChooseGraphicDesc>通过菜单为此建筑选择所有可用外观</VFE_ChooseGraphicDesc>
+  <VFE_NoGraphics>此建筑无额外随机外观可选。某些模组作者未添加替代图形却加入了该组件类，这很反常</VFE_NoGraphics>
+  <!-- 随机建筑外观选项 -->
+  <!--<VFE_RandomOrSequentially>"更改外观"按钮随机切换图形（取消勾选则顺序切换）</VFE_RandomOrSequentially>-->
+  <VFE_HideRandomizeButton>隐藏"随机外观"与"选择外观"按钮</VFE_HideRandomizeButton>
+  <VFE_RandomBuildingsDontStartRandom>禁止随机外观建筑初始随机化</VFE_RandomBuildingsDontStartRandom>
+  <VFE.SwitchLightColor>切换灯光颜色</VFE.SwitchLightColor>
+  <VFE.SwitchLightColorDesc>更改当前灯光颜色。</VFE.SwitchLightColorDesc>
+  <VFE.ChangeColorTo>将颜色更改为{0}</VFE.ChangeColorTo>
+  <VFE.ColorSwitchPowerOff>电力关闭，无法切换颜色。</VFE.ColorSwitchPowerOff>
+
+  
+</LanguageData>
