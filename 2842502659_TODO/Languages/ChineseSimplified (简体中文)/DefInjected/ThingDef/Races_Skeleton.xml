@@ -1,13 +1,11 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: skeleton -->
-  <VPE_SummonedSkeleton.label>TODO</VPE_SummonedSkeleton.label>
+  <VPE_SummonedSkeleton.label>骷髅</VPE_SummonedSkeleton.label>
   <!-- EN: A psychically re-animated husk of a deceased individual. Extremely aggressive, but will soon wither away into nothing. -->
-  <VPE_SummonedSkeleton.description>TODO</VPE_SummonedSkeleton.description>
+  <VPE_SummonedSkeleton.description>通过灵能重新激活的死者躯壳。极具攻击性，但很快就会消散殆尽。</VPE_SummonedSkeleton.description>
   <!-- EN: left fist -->
-  <VPE_SummonedSkeleton.tools.left_fist.label>TODO</VPE_SummonedSkeleton.tools.left_fist.label>
+  <VPE_SummonedSkeleton.tools.left_fist.label>左拳</VPE_SummonedSkeleton.tools.left_fist.label>
   <!-- EN: right fist -->
-  <VPE_SummonedSkeleton.tools.right_fist.label>TODO</VPE_SummonedSkeleton.tools.right_fist.label>
-  
+  <VPE_SummonedSkeleton.tools.right_fist.label>右拳</VPE_SummonedSkeleton.tools.right_fist.label>
 </LanguageData>

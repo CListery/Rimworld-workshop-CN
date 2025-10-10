@@ -1,25 +1,23 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: metal body -->
-  <VPE_MetalBody.label>TODO</VPE_MetalBody.label>
+  <VPE_MetalBody.label>金属躯体</VPE_MetalBody.label>
   
   <!-- EN: metal head -->
-  <VPE_MetalHead.label>TODO</VPE_MetalHead.label>
+  <VPE_MetalHead.label>金属头部</VPE_MetalHead.label>
   
   <!-- EN: rocky body -->
-  <VPE_RockBody.label>TODO</VPE_RockBody.label>
+  <VPE_RockBody.label>岩石躯体</VPE_RockBody.label>
   
   <!-- EN: rocky head -->
-  <VPE_RockHead.label>TODO</VPE_RockHead.label>
+  <VPE_RockHead.label>岩石头部</VPE_RockHead.label>
   
   <!-- EN: skeletal arm -->
-  <VPE_SkeletalArm.label>TODO</VPE_SkeletalArm.label>
+  <VPE_SkeletalArm.label>骷髅手臂</VPE_SkeletalArm.label>
   
   <!-- EN: skeletal leg -->
-  <VPE_SkeletalLeg.label>TODO</VPE_SkeletalLeg.label>
+  <VPE_SkeletalLeg.label>骷髅腿</VPE_SkeletalLeg.label>
   
   <!-- EN: skull -->
-  <VPE_Skull.label>TODO</VPE_Skull.label>
-  
+  <VPE_Skull.label>颅骨</VPE_Skull.label>
 </LanguageData>

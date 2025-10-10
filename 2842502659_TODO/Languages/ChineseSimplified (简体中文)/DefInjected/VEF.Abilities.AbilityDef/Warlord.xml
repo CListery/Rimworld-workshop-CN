@@ -1,94 +1,92 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: adrenaline rush -->
-  <VPE_AdrenalineRush.label>TODO</VPE_AdrenalineRush.label>
+  <VPE_AdrenalineRush.label>肾上腺素爆发</VPE_AdrenalineRush.label>
   <!-- EN: Psychically induces a surge of adrenaline in the caster, blocking all pain and augmenting their sight, hearing and movement. Lasts roughly thirty seconds depending on the user’s psychic sensitivity. -->
-  <VPE_AdrenalineRush.description>TODO</VPE_AdrenalineRush.description>
+  <VPE_AdrenalineRush.description>灵能诱发施法者肾上腺素激增，阻断所有痛觉并增强视觉、听觉与移动能力。持续约三十秒，具体时长取决于使用者的灵能敏感度。</VPE_AdrenalineRush.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_AdrenalineRush.jobReportString>TODO</VPE_AdrenalineRush.jobReportString>
+  <VPE_AdrenalineRush.jobReportString>使用能力：{0}</VPE_AdrenalineRush.jobReportString>
   <!-- EN: adrenaline rush -->
-  <VPE_AdrenalineRush.verbProperties.label>TODO</VPE_AdrenalineRush.verbProperties.label>
+  <VPE_AdrenalineRush.verbProperties.label>肾上腺素爆发</VPE_AdrenalineRush.verbProperties.label>
   
   <!-- EN: beckon -->
-  <VPE_Beckon.label>TODO</VPE_Beckon.label>
+  <VPE_Beckon.label>召唤术</VPE_Beckon.label>
   <!-- EN: Psychically command the target to approach the caster. -->
-  <VPE_Beckon.description>TODO</VPE_Beckon.description>
+  <VPE_Beckon.description>灵能命令目标向施法者靠近。</VPE_Beckon.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Beckon.jobReportString>TODO</VPE_Beckon.jobReportString>
+  <VPE_Beckon.jobReportString>使用能力：{0}</VPE_Beckon.jobReportString>
   <!-- EN: beckon -->
-  <VPE_Beckon.verbProperties.label>TODO</VPE_Beckon.verbProperties.label>
+  <VPE_Beckon.verbProperties.label>召唤术</VPE_Beckon.verbProperties.label>
   
   <!-- EN: blade focus -->
-  <VPE_BladeFocus.label>TODO</VPE_BladeFocus.label>
+  <VPE_BladeFocus.label>利刃专注</VPE_BladeFocus.label>
   <!-- EN: Psychically augments the muscle fibers, ligaments and joints in the caster’s arms, doubling their melee attack speed for roughly two minutes depending on their psychic sensitivity. -->
-  <VPE_BladeFocus.description>TODO</VPE_BladeFocus.description>
+  <VPE_BladeFocus.description>灵能增强施法者手臂的肌纤维、韧带与关节，使其近战攻击速度翻倍，持续约两分钟，具体时长取决于其灵能敏感度。</VPE_BladeFocus.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_BladeFocus.jobReportString>TODO</VPE_BladeFocus.jobReportString>
+  <VPE_BladeFocus.jobReportString>使用能力：{0}</VPE_BladeFocus.jobReportString>
   <!-- EN: blade focus -->
-  <VPE_BladeFocus.verbProperties.label>TODO</VPE_BladeFocus.verbProperties.label>
+  <VPE_BladeFocus.verbProperties.label>利刃专注</VPE_BladeFocus.verbProperties.label>
   
   <!-- EN: controlled frenzy -->
-  <VPE_ControlledFrenzy.label>TODO</VPE_ControlledFrenzy.label>
+  <VPE_ControlledFrenzy.label>可控狂怒</VPE_ControlledFrenzy.label>
   <!-- EN: Psychically augments the caster’s prowess and killing urges, doubling their damage output with all weapons. Each kill reduces the caster’s heat by 10 and resets the duration of the frenzy. -->
-  <VPE_ControlledFrenzy.description>TODO</VPE_ControlledFrenzy.description>
+  <VPE_ControlledFrenzy.description>灵能增强施法者的战斗技艺与杀戮欲望，使其所有武器伤害输出翻倍。每次击杀减少施法者10点热量并重置狂怒持续时间。</VPE_ControlledFrenzy.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_ControlledFrenzy.jobReportString>TODO</VPE_ControlledFrenzy.jobReportString>
+  <VPE_ControlledFrenzy.jobReportString>使用能力：{0}</VPE_ControlledFrenzy.jobReportString>
   <!-- EN: controlled frenzy -->
-  <VPE_ControlledFrenzy.verbProperties.label>TODO</VPE_ControlledFrenzy.verbProperties.label>
+  <VPE_ControlledFrenzy.verbProperties.label>可控狂怒</VPE_ControlledFrenzy.verbProperties.label>
   
   <!-- EN: firing focus -->
-  <VPE_FiringFocus.label>TODO</VPE_FiringFocus.label>
+  <VPE_FiringFocus.label>射击专注</VPE_FiringFocus.label>
   <!-- EN: Psychically augments the hands, eyes and reaction speed of the caster, reducing their ranged attack cooldown by 80% for roughly two minutes depending on their psychic sensitivity. -->
-  <VPE_FiringFocus.description>TODO</VPE_FiringFocus.description>
+  <VPE_FiringFocus.description>灵能增强施法者的手部、眼部与反应速度，使其远程攻击冷却时间减少80%，持续约两分钟，具体时长取决于其灵能敏感度。</VPE_FiringFocus.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_FiringFocus.jobReportString>TODO</VPE_FiringFocus.jobReportString>
+  <VPE_FiringFocus.jobReportString>使用能力：{0}</VPE_FiringFocus.jobReportString>
   <!-- EN: firing focus -->
-  <VPE_FiringFocus.verbProperties.label>TODO</VPE_FiringFocus.verbProperties.label>
+  <VPE_FiringFocus.verbProperties.label>射击专注</VPE_FiringFocus.verbProperties.label>
   
   <!-- EN: guided shot -->
-  <VPE_GuidedShot.label>TODO</VPE_GuidedShot.label>
+  <VPE_GuidedShot.label>制导射击</VPE_GuidedShot.label>
   <!-- EN: Projects a psychic aura for a few moments that allows the caster to alter the path of any bullet they fire, effectively doubling their weapon range and guaranteeing hits for the duration. Duration scales with psychic sensitivity of the caster. -->
-  <VPE_GuidedShot.description>TODO</VPE_GuidedShot.description>
+  <VPE_GuidedShot.description>短暂投射灵能光环，使施法者可改变发射子弹的轨迹，有效射程翻倍且持续时间内必中。持续时间随施法者灵能敏感度提升。</VPE_GuidedShot.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_GuidedShot.jobReportString>TODO</VPE_GuidedShot.jobReportString>
+  <VPE_GuidedShot.jobReportString>使用能力：{0}</VPE_GuidedShot.jobReportString>
   <!-- EN: guided shot -->
-  <VPE_GuidedShot.verbProperties.label>TODO</VPE_GuidedShot.verbProperties.label>
+  <VPE_GuidedShot.verbProperties.label>制导射击</VPE_GuidedShot.verbProperties.label>
   
   <!-- EN: killskip -->
-  <VPE_Killskip.label>TODO</VPE_Killskip.label>
+  <VPE_Killskip.label>杀戮跃迁</VPE_Killskip.label>
   <!-- EN: Teleports to the target and executes a melee strike, weakened or augmented by the caster’s melee skill. If the target is killed, teleports to the next closest enemy at no cost and attacks again, until there is nothing left to kill. -->
-  <VPE_Killskip.description>TODO</VPE_Killskip.description>
+  <VPE_Killskip.description>传送至目标处执行近战打击，效果受施法者近战技能削弱或增强。若目标被击杀，则无消耗传送至下一最近敌人并再次攻击，直至无剩余可击杀目标。</VPE_Killskip.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Killskip.jobReportString>TODO</VPE_Killskip.jobReportString>
+  <VPE_Killskip.jobReportString>使用能力：{0}</VPE_Killskip.jobReportString>
   <!-- EN: killskip -->
-  <VPE_Killskip.verbProperties.label>TODO</VPE_Killskip.verbProperties.label>
+  <VPE_Killskip.verbProperties.label>杀戮跃迁</VPE_Killskip.verbProperties.label>
   
   <!-- EN: mass beckon -->
-  <VPE_MassBeckon.label>TODO</VPE_MassBeckon.label>
+  <VPE_MassBeckon.label>群体召唤</VPE_MassBeckon.label>
   <!-- EN: Psychically command the targets within an area to approach the caster. -->
-  <VPE_MassBeckon.description>TODO</VPE_MassBeckon.description>
+  <VPE_MassBeckon.description>灵能命令区域内所有目标向施法者靠近。</VPE_MassBeckon.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_MassBeckon.jobReportString>TODO</VPE_MassBeckon.jobReportString>
+  <VPE_MassBeckon.jobReportString>使用能力：{0}</VPE_MassBeckon.jobReportString>
   <!-- EN: mass beckon -->
-  <VPE_MassBeckon.verbProperties.label>TODO</VPE_MassBeckon.verbProperties.label>
+  <VPE_MassBeckon.verbProperties.label>群体召唤</VPE_MassBeckon.verbProperties.label>
   
   <!-- EN: power leap -->
-  <VPE_PowerLeap.label>TODO</VPE_PowerLeap.label>
+  <VPE_PowerLeap.label>强力跳跃</VPE_PowerLeap.label>
   <!-- EN: Drastically augments the caster’s legs, feet and spine to be able to leap great distances and land without injury, the distance improving with the user’s psychic sensitivity. -->
-  <VPE_PowerLeap.description>TODO</VPE_PowerLeap.description>
+  <VPE_PowerLeap.description>大幅增强施法者腿部、足部与脊柱，使其可进行远距离跳跃且落地无伤，跳跃距离随使用者灵能敏感度提升。</VPE_PowerLeap.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_PowerLeap.jobReportString>TODO</VPE_PowerLeap.jobReportString>
+  <VPE_PowerLeap.jobReportString>使用能力：{0}</VPE_PowerLeap.jobReportString>
   <!-- EN: power leap -->
-  <VPE_PowerLeap.verbProperties.label>TODO</VPE_PowerLeap.verbProperties.label>
+  <VPE_PowerLeap.verbProperties.label>强力跳跃</VPE_PowerLeap.verbProperties.label>
   
   <!-- EN: speedboost -->
-  <VPE_SpeedBoost.label>TODO</VPE_SpeedBoost.label>
+  <VPE_SpeedBoost.label>速度激增</VPE_SpeedBoost.label>
   <!-- EN: Psychically augments the muscle fibers, ligaments and joints in the caster’s legs, tripling their movement speed for roughly two minutes depending on their psychic sensitivity. -->
-  <VPE_SpeedBoost.description>TODO</VPE_SpeedBoost.description>
+  <VPE_SpeedBoost.description>灵能增强施法者腿部的肌纤维、韧带与关节，使其移动速度提升至三倍，持续约两分钟，具体时长取决于其灵能敏感度。</VPE_SpeedBoost.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_SpeedBoost.jobReportString>TODO</VPE_SpeedBoost.jobReportString>
+  <VPE_SpeedBoost.jobReportString>使用能力：{0}</VPE_SpeedBoost.jobReportString>
   <!-- EN: speedboost -->
-  <VPE_SpeedBoost.verbProperties.label>TODO</VPE_SpeedBoost.verbProperties.label>
-  
+  <VPE_SpeedBoost.verbProperties.label>速度激增</VPE_SpeedBoost.verbProperties.label>
 </LanguageData>

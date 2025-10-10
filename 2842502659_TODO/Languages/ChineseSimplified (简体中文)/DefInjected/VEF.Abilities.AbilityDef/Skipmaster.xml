@@ -1,94 +1,92 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: chaos skip -->
-  <VPE_ChaosSkip.label>TODO</VPE_ChaosSkip.label>
+  <VPE_ChaosSkip.label>混沌跃迁</VPE_ChaosSkip.label>
   <!-- EN: Teleport the target to a random position from where he started, the distance scaling with the caster’s psychic sensitivity. Stuns the target for a second and is considered a hostile action. -->
-  <VPE_ChaosSkip.description>TODO</VPE_ChaosSkip.description>
+  <VPE_ChaosSkip.description>将目标传送至起始位置的随机方位，距离随施法者灵能敏感度提升。击晕目标一秒，被视为敌对行为。</VPE_ChaosSkip.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_ChaosSkip.jobReportString>TODO</VPE_ChaosSkip.jobReportString>
+  <VPE_ChaosSkip.jobReportString>使用能力：{0}</VPE_ChaosSkip.jobReportString>
   <!-- EN: chaos skip -->
-  <VPE_ChaosSkip.verbProperties.label>TODO</VPE_ChaosSkip.verbProperties.label>
+  <VPE_ChaosSkip.verbProperties.label>混沌跃迁</VPE_ChaosSkip.verbProperties.label>
   
   <!-- EN: chunk skip -->
-  <VPE_Chunkskip.label>TODO</VPE_Chunkskip.label>
+  <VPE_Chunkskip.label>岩块跃迁</VPE_Chunkskip.label>
   <!-- EN: Skip the 5 chunks of rock or slag to scatter them near the target point. This is useful for producing cover during offensive operations. -->
-  <VPE_Chunkskip.description>TODO</VPE_Chunkskip.description>
+  <VPE_Chunkskip.description>跃迁5块岩石或矿渣至目标点附近散落。在进攻行动中制造掩体时尤为实用。</VPE_Chunkskip.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Chunkskip.jobReportString>TODO</VPE_Chunkskip.jobReportString>
+  <VPE_Chunkskip.jobReportString>使用能力：{0}</VPE_Chunkskip.jobReportString>
   <!-- EN: chunk skip -->
-  <VPE_Chunkskip.verbProperties.label>TODO</VPE_Chunkskip.verbProperties.label>
+  <VPE_Chunkskip.verbProperties.label>岩块跃迁</VPE_Chunkskip.verbProperties.label>
   
   <!-- EN: farskip -->
-  <VPE_Farskip.label>TODO</VPE_Farskip.label>
+  <VPE_Farskip.label>远距跃迁</VPE_Farskip.label>
   <!-- EN: Skip the caster, along with anyone standing near them, to a willing ally at a distant location. This can send people far across the planet, and the skipped people will always appear near a random ally on the target map and be stunned for a few seconds from the journey. -->
-  <VPE_Farskip.description>TODO</VPE_Farskip.description>
+  <VPE_Farskip.description>将施法者及附近人员跃迁至远方自愿接应的盟友处。可实现跨行星传送，被传送者总会出现在目标地图随机盟友附近，并因旅程眩晕数秒。</VPE_Farskip.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Farskip.jobReportString>TODO</VPE_Farskip.jobReportString>
+  <VPE_Farskip.jobReportString>使用能力：{0}</VPE_Farskip.jobReportString>
   <!-- EN: farskip -->
-  <VPE_Farskip.verbProperties.label>TODO</VPE_Farskip.verbProperties.label>
+  <VPE_Farskip.verbProperties.label>远距跃迁</VPE_Farskip.verbProperties.label>
   
   <!-- EN: mass chaos skip -->
-  <VPE_MassChaosSkip.label>TODO</VPE_MassChaosSkip.label>
+  <VPE_MassChaosSkip.label>群体混沌跃迁</VPE_MassChaosSkip.label>
   <!-- EN: Skip everyone near a target point to a random location nearby. Considered a nuisance as it can put allies in danger. -->
-  <VPE_MassChaosSkip.description>TODO</VPE_MassChaosSkip.description>
+  <VPE_MassChaosSkip.description>将目标点附近所有单位跃迁至邻近随机位置。可能使盟友陷入险境，被视为滋扰行为。</VPE_MassChaosSkip.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_MassChaosSkip.jobReportString>TODO</VPE_MassChaosSkip.jobReportString>
+  <VPE_MassChaosSkip.jobReportString>使用能力：{0}</VPE_MassChaosSkip.jobReportString>
   <!-- EN: mass chaos skip -->
-  <VPE_MassChaosSkip.verbProperties.label>TODO</VPE_MassChaosSkip.verbProperties.label>
+  <VPE_MassChaosSkip.verbProperties.label>群体混沌跃迁</VPE_MassChaosSkip.verbProperties.label>
   
   <!-- EN: skip -->
-  <VPE_Skip.label>TODO</VPE_Skip.label>
+  <VPE_Skip.label>精准跃迁</VPE_Skip.label>
   <!-- EN: Teleport the target to a desired position, the distance scaling with the caster’s psychic sensitivity, from his starting point. This is considered a hostile action. -->
-  <VPE_Skip.description>TODO</VPE_Skip.description>
+  <VPE_Skip.description>将目标从起始点传送至指定位置，距离随施法者灵能敏感度提升。被视为敌对行为。</VPE_Skip.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Skip.jobReportString>TODO</VPE_Skip.jobReportString>
+  <VPE_Skip.jobReportString>使用能力：{0}</VPE_Skip.jobReportString>
   <!-- EN: skip -->
-  <VPE_Skip.verbProperties.label>TODO</VPE_Skip.verbProperties.label>
+  <VPE_Skip.verbProperties.label>精准跃迁</VPE_Skip.verbProperties.label>
   
   <!-- EN: skipdoor -->
-  <VPE_Skipdoor.label>TODO</VPE_Skipdoor.label>
+  <VPE_Skipdoor.label>跃迁门</VPE_Skipdoor.label>
   <!-- EN: Creates an opening to a network of skipgates which can be placed in any location with a permanent presence. The network is tied to a group’s collective consciousness, allowing others to use it and different psycasters can add to it. However, the entry points are sensitive to physical disturbances which can cause them to collapse. -->
-  <VPE_Skipdoor.description>TODO</VPE_Skipdoor.description>
+  <VPE_Skipdoor.description>创建通往跃迁门网络的入口，可部署于任何永久存在的地点。网络与群体集体意识绑定，允许他人使用且不同灵能者可扩展网络。但入口对物理扰动敏感，可能导致崩塌。</VPE_Skipdoor.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Skipdoor.jobReportString>TODO</VPE_Skipdoor.jobReportString>
+  <VPE_Skipdoor.jobReportString>使用能力：{0}</VPE_Skipdoor.jobReportString>
   <!-- EN: skipdoor -->
-  <VPE_Skipdoor.verbProperties.label>TODO</VPE_Skipdoor.verbProperties.label>
+  <VPE_Skipdoor.verbProperties.label>跃迁门</VPE_Skipdoor.verbProperties.label>
   
   <!-- EN: smokepop -->
-  <VPE_Smokepop.label>TODO</VPE_Smokepop.label>
+  <VPE_Smokepop.label>烟幕迸发</VPE_Smokepop.label>
   <!-- EN: Skip dust particles up from under the ground surface to form a thick cloud. This reduces the accuracy of any shot fired through it, and prevents turrets from locking on entirely. -->
-  <VPE_Smokepop.description>TODO</VPE_Smokepop.description>
+  <VPE_Smokepop.description>从地表下层跃迁尘埃粒子形成浓密烟云。降低所有穿透射击的精准度，并完全阻止炮塔锁定目标。</VPE_Smokepop.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Smokepop.jobReportString>TODO</VPE_Smokepop.jobReportString>
+  <VPE_Smokepop.jobReportString>使用能力：{0}</VPE_Smokepop.jobReportString>
   <!-- EN: smokepop -->
-  <VPE_Smokepop.verbProperties.label>TODO</VPE_Smokepop.verbProperties.label>
+  <VPE_Smokepop.verbProperties.label>烟幕迸发</VPE_Smokepop.verbProperties.label>
   
   <!-- EN: solar pinhole -->
-  <VPE_SolarPinhole.label>TODO</VPE_SolarPinhole.label>
+  <VPE_SolarPinhole.label>日冕微孔</VPE_SolarPinhole.label>
   <!-- EN: Generate a microscopic skipgate linked to the core of a nearby star for a few days. Solar material leaks through the pinprick in spacetime, illuminating and warming the surrounding area until it closes. The light is enough to work by, but not enough to grow plants. -->
-  <VPE_SolarPinhole.description>TODO</VPE_SolarPinhole.description>
+  <VPE_SolarPinhole.description>生成连接邻近恒星核心的微观跃迁门持续数日。太阳物质透过时空微孔渗漏，照亮并温暖周边区域直至孔洞闭合。光线足以维持工作照明，但不足以保证植物生长。</VPE_SolarPinhole.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_SolarPinhole.jobReportString>TODO</VPE_SolarPinhole.jobReportString>
+  <VPE_SolarPinhole.jobReportString>使用能力：{0}</VPE_SolarPinhole.jobReportString>
   <!-- EN: solar pinhole -->
-  <VPE_SolarPinhole.verbProperties.label>TODO</VPE_SolarPinhole.verbProperties.label>
+  <VPE_SolarPinhole.verbProperties.label>日冕微孔</VPE_SolarPinhole.verbProperties.label>
   
   <!-- EN: wall raise -->
-  <VPE_Wallraise.label>TODO</VPE_Wallraise.label>
+  <VPE_Wallraise.label>升墙术</VPE_Wallraise.label>
   <!-- EN: Form a temporary wall by skipping rubble and soil up from deep under the ground. Decent range and useful in blocking line of sight and movement for a few hours. -->
-  <VPE_Wallraise.description>TODO</VPE_Wallraise.description>
+  <VPE_Wallraise.description>通过从地底深层跃迁碎石与土壤形成临时墙体。有效射程可观，可阻挡视线与移动数小时。</VPE_Wallraise.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Wallraise.jobReportString>TODO</VPE_Wallraise.jobReportString>
+  <VPE_Wallraise.jobReportString>使用能力：{0}</VPE_Wallraise.jobReportString>
   <!-- EN: wall raise -->
-  <VPE_Wallraise.verbProperties.label>TODO</VPE_Wallraise.verbProperties.label>
+  <VPE_Wallraise.verbProperties.label>升墙术</VPE_Wallraise.verbProperties.label>
   
   <!-- EN: waterskip -->
-  <VPE_Waterskip.label>TODO</VPE_Waterskip.label>
+  <VPE_Waterskip.label>水跃术</VPE_Waterskip.label>
   <!-- EN: Douse a target in water, extinguishing fires and shorting any electrical structures. The water is archotechnologically skipped from distant bodies of water or underground aquifers, with the amount skipped scaling with psychic sensitivity. -->
-  <VPE_Waterskip.description>TODO</VPE_Waterskip.description>
+  <VPE_Waterskip.description>用水浸透目标，扑灭火焰并短路电子设备。水流通过远古科技从远方水体或地下蓄水层跃迁而来，水量随灵能敏感度提升。</VPE_Waterskip.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Waterskip.jobReportString>TODO</VPE_Waterskip.jobReportString>
+  <VPE_Waterskip.jobReportString>使用能力：{0}</VPE_Waterskip.jobReportString>
   <!-- EN: waterskip -->
-  <VPE_Waterskip.verbProperties.label>TODO</VPE_Waterskip.verbProperties.label>
-  
+  <VPE_Waterskip.verbProperties.label>水跃术</VPE_Waterskip.verbProperties.label>
 </LanguageData>

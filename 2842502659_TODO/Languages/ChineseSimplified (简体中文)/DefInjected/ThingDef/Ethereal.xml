@@ -1,46 +1,44 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: emerging -->
-  <VPE_BrambleSpawner.label>TODO</VPE_BrambleSpawner.label>
+  <VPE_BrambleSpawner.label>荆棘丛生</VPE_BrambleSpawner.label>
   
   <!-- EN: darkness -->
-  <VPE_Darkness.label>TODO</VPE_Darkness.label>
+  <VPE_Darkness.label>黑暗</VPE_Darkness.label>
   
   <!-- EN: decoy -->
-  <VPE_Decoy.label>TODO</VPE_Decoy.label>
+  <VPE_Decoy.label>诱饵</VPE_Decoy.label>
   
   <!-- EN: fire beam -->
-  <VPE_FireBeam.label>TODO</VPE_FireBeam.label>
+  <VPE_FireBeam.label>火焰光束</VPE_FireBeam.label>
   
   <!-- EN: fire tornado -->
-  <VPE_FireTornado.label>TODO</VPE_FireTornado.label>
+  <VPE_FireTornado.label>火焰龙卷</VPE_FireTornado.label>
   
   <!-- EN: hurricane maker -->
-  <VPE_HurricaneMaker.label>TODO</VPE_HurricaneMaker.label>
+  <VPE_HurricaneMaker.label>飓风制造者</VPE_HurricaneMaker.label>
   
   <!-- EN: flying -->
-  <VPE_JumpingPawn.label>TODO</VPE_JumpingPawn.label>
+  <VPE_JumpingPawn.label>飞行</VPE_JumpingPawn.label>
   
   <!-- EN: large shrineshield -->
-  <VPE_Shrineshield_Large.label>TODO</VPE_Shrineshield_Large.label>
+  <VPE_Shrineshield_Large.label>大型圣堂护盾</VPE_Shrineshield_Large.label>
   
   <!-- EN: small shrineshield -->
-  <VPE_Shrineshield_Small.label>TODO</VPE_Shrineshield_Small.label>
+  <VPE_Shrineshield_Small.label>小型圣堂护盾</VPE_Shrineshield_Small.label>
   
   <!-- EN: sky changer -->
-  <VPE_SkyChanger.label>TODO</VPE_SkyChanger.label>
+  <VPE_SkyChanger.label>天象变换器</VPE_SkyChanger.label>
   
   <!-- EN: time sphere -->
-  <VPE_TimeSphere.label>TODO</VPE_TimeSphere.label>
+  <VPE_TimeSphere.label>时间领域</VPE_TimeSphere.label>
   
   <!-- EN: emerging -->
-  <VPE_TreeSpawner.label>TODO</VPE_TreeSpawner.label>
+  <VPE_TreeSpawner.label>树木丛生</VPE_TreeSpawner.label>
   
   <!-- EN: vortex -->
-  <VPE_Vortex.label>TODO</VPE_Vortex.label>
+  <VPE_Vortex.label>漩涡</VPE_Vortex.label>
   
   <!-- EN: emerging -->
-  <VPE_WildPlantSpawner.label>TODO</VPE_WildPlantSpawner.label>
-  
+  <VPE_WildPlantSpawner.label>野生植物丛生</VPE_WildPlantSpawner.label>
 </LanguageData>

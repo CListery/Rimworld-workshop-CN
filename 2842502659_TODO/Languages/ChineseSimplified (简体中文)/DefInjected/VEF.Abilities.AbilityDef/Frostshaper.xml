@@ -1,94 +1,92 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: blizzard -->
-  <VPE_Blizzard.label>TODO</VPE_Blizzard.label>
+  <VPE_Blizzard.label>暴风雪</VPE_Blizzard.label>
   <!-- EN: Using differential-pressure skipgates, water-linked skipgates and nodes of psychic entropy, creates a swirling blizzard away from the caster. Those exposed to the tempest experience reduced sight, moving and manipulation, as well as hypothermia buildup and cutting cold. Duration scales with the caster’s psychic sensitivity and puts them in a coma. -->
-  <VPE_Blizzard.description>TODO</VPE_Blizzard.description>
+  <VPE_Blizzard.description>运用压差跃迁门、水联跃迁门与灵能熵节点，在远离施法者处制造旋转暴风雪。暴露于风暴者将遭受视野、移动与操作能力下降，并积累低温症与刺骨寒意。持续时间随施法者灵能敏感度提升，且会使施法者陷入昏迷。</VPE_Blizzard.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Blizzard.jobReportString>TODO</VPE_Blizzard.jobReportString>
+  <VPE_Blizzard.jobReportString>使用能力：{0}</VPE_Blizzard.jobReportString>
   <!-- EN: blizzard -->
-  <VPE_Blizzard.verbProperties.label>TODO</VPE_Blizzard.verbProperties.label>
+  <VPE_Blizzard.verbProperties.label>暴风雪</VPE_Blizzard.verbProperties.label>
   
   <!-- EN: cold zone -->
-  <VPE_ColdZone.label>TODO</VPE_ColdZone.label>
+  <VPE_ColdZone.label>寒冰领域</VPE_ColdZone.label>
   <!-- EN: Cause an area to manifest nodes of psychic entropy for the next 24 hours, drastically lowering the temperature. -->
-  <VPE_ColdZone.description>TODO</VPE_ColdZone.description>
+  <VPE_ColdZone.description>使目标区域在接下来24小时内显现灵能熵节点，急剧降低温度。</VPE_ColdZone.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_ColdZone.jobReportString>TODO</VPE_ColdZone.jobReportString>
+  <VPE_ColdZone.jobReportString>使用能力：{0}</VPE_ColdZone.jobReportString>
   <!-- EN: cold zone -->
-  <VPE_ColdZone.verbProperties.label>TODO</VPE_ColdZone.verbProperties.label>
+  <VPE_ColdZone.verbProperties.label>寒冰领域</VPE_ColdZone.verbProperties.label>
   
   <!-- EN: frost ray -->
-  <VPE_FrostRay.label>TODO</VPE_FrostRay.label>
+  <VPE_FrostRay.label>寒霜射线</VPE_FrostRay.label>
   <!-- EN: Push forth a concentrated stream of psychic entropy for a few seconds, rapidly inducing cuts and hypothermia. The duration scales with the caster’s psychic sensitivity. -->
-  <VPE_FrostRay.description>TODO</VPE_FrostRay.description>
+  <VPE_FrostRay.description>持续数秒推进浓缩的灵能熵流，快速造成割伤与低温症。持续时间随施法者灵能敏感度提升。</VPE_FrostRay.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_FrostRay.jobReportString>TODO</VPE_FrostRay.jobReportString>
+  <VPE_FrostRay.jobReportString>使用能力：{0}</VPE_FrostRay.jobReportString>
   <!-- EN: frost ray -->
-  <VPE_FrostRay.verbProperties.label>TODO</VPE_FrostRay.verbProperties.label>
+  <VPE_FrostRay.verbProperties.label>寒霜射线</VPE_FrostRay.verbProperties.label>
   
   <!-- EN: ice block -->
-  <VPE_IceBlock.label>TODO</VPE_IceBlock.label>
+  <VPE_IceBlock.label>冰封禁制</VPE_IceBlock.label>
   <!-- EN: Combining nodes of psychic entropy and a skipgate linked to an ocean, creating a large block of ice to form in the target location. Fragile and can melt if the temperature is above freezing. -->
-  <VPE_IceBlock.description>TODO</VPE_IceBlock.description>
+  <VPE_IceBlock.description>结合灵能熵节点与连接海洋的跃迁门，在目标位置形成大型冰块。结构脆弱且在零上温度会融化。</VPE_IceBlock.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_IceBlock.jobReportString>TODO</VPE_IceBlock.jobReportString>
+  <VPE_IceBlock.jobReportString>使用能力：{0}</VPE_IceBlock.jobReportString>
   <!-- EN: ice block -->
-  <VPE_IceBlock.verbProperties.label>TODO</VPE_IceBlock.verbProperties.label>
+  <VPE_IceBlock.verbProperties.label>冰封禁制</VPE_IceBlock.verbProperties.label>
   
   <!-- EN: breathe ice -->
-  <VPE_IceBreath.label>TODO</VPE_IceBreath.label>
+  <VPE_IceBreath.label>冰霜吐息</VPE_IceBreath.label>
   <!-- EN: Breathe forward a stream of psychic entropy, the resulting cold cutting and inducing hypothermia scaling with the distance to the target. -->
-  <VPE_IceBreath.description>TODO</VPE_IceBreath.description>
+  <VPE_IceBreath.description>向前喷吐灵能熵流，产生的刺骨寒意与低温症效果随目标距离递增。</VPE_IceBreath.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_IceBreath.jobReportString>TODO</VPE_IceBreath.jobReportString>
+  <VPE_IceBreath.jobReportString>使用能力：{0}</VPE_IceBreath.jobReportString>
   <!-- EN: breathe ice -->
-  <VPE_IceBreath.verbProperties.label>TODO</VPE_IceBreath.verbProperties.label>
+  <VPE_IceBreath.verbProperties.label>冰霜吐息</VPE_IceBreath.verbProperties.label>
   
   <!-- EN: ice crystal -->
-  <VPE_IceCrystal.label>TODO</VPE_IceCrystal.label>
+  <VPE_IceCrystal.label>冰晶术</VPE_IceCrystal.label>
   <!-- EN: Creates a node of psychic entropy in the form of a crystal, sapping the heat from the room for the next 5 days. -->
-  <VPE_IceCrystal.description>TODO</VPE_IceCrystal.description>
+  <VPE_IceCrystal.description>创造晶体形态的灵能熵节点，在接下来5天内持续吸收室内热量。</VPE_IceCrystal.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_IceCrystal.jobReportString>TODO</VPE_IceCrystal.jobReportString>
+  <VPE_IceCrystal.jobReportString>使用能力：{0}</VPE_IceCrystal.jobReportString>
   <!-- EN: ice crystal -->
-  <VPE_IceCrystal.verbProperties.label>TODO</VPE_IceCrystal.verbProperties.label>
+  <VPE_IceCrystal.verbProperties.label>冰晶术</VPE_IceCrystal.verbProperties.label>
   
   <!-- EN: ice shield -->
-  <VPE_IceShield.label>TODO</VPE_IceShield.label>
+  <VPE_IceShield.label>寒冰护盾</VPE_IceShield.label>
   <!-- EN: Creates an aura of psychic entropy around the target for a time, preventing them from experiencing cold and inducing hypothermia on any who try to attack them in melee. Duration scales with psychic sensitivity of the caster. -->
-  <VPE_IceShield.description>TODO</VPE_IceShield.description>
+  <VPE_IceShield.description>在目标周围创造持续一段时间的灵能熵光环，使其免受寒冷影响并对任何近战攻击者施加低温症。持续时间随施法者灵能敏感度提升。</VPE_IceShield.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_IceShield.jobReportString>TODO</VPE_IceShield.jobReportString>
+  <VPE_IceShield.jobReportString>使用能力：{0}</VPE_IceShield.jobReportString>
   <!-- EN: ice shield -->
-  <VPE_IceShield.verbProperties.label>TODO</VPE_IceShield.verbProperties.label>
+  <VPE_IceShield.verbProperties.label>寒冰护盾</VPE_IceShield.verbProperties.label>
   
   <!-- EN: ice spike -->
-  <VPE_IceSpike.label>TODO</VPE_IceSpike.label>
+  <VPE_IceSpike.label>冰刺术</VPE_IceSpike.label>
   <!-- EN: Condenses vapor with psychic entropy into an icicle launched at a target, the damage and accuracy scaling with psychic sensitivity. -->
-  <VPE_IceSpike.description>TODO</VPE_IceSpike.description>
+  <VPE_IceSpike.description>用灵能熵凝结水汽形成冰锥射向目标，伤害与精准度随灵能敏感度提升。</VPE_IceSpike.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_IceSpike.jobReportString>TODO</VPE_IceSpike.jobReportString>
+  <VPE_IceSpike.jobReportString>使用能力：{0}</VPE_IceSpike.jobReportString>
   <!-- EN: ice spike -->
-  <VPE_IceSpike.verbProperties.label>TODO</VPE_IceSpike.verbProperties.label>
+  <VPE_IceSpike.verbProperties.label>冰刺术</VPE_IceSpike.verbProperties.label>
   
   <!-- EN: ice wall -->
-  <VPE_IceWall.label>TODO</VPE_IceWall.label>
+  <VPE_IceWall.label>冰墙术</VPE_IceWall.label>
   <!-- EN: Combining nodes of psychic entropy and miniature skipgates linked to an ocean, creating a circular wall of ice to form around the caster. Fragile and can melt if the temperature is above freezing. -->
-  <VPE_IceWall.description>TODO</VPE_IceWall.description>
+  <VPE_IceWall.description>结合灵能熵节点与连接海洋的微型跃迁门，在施法者周围形成环形冰墙。结构脆弱且在零上温度会融化。</VPE_IceWall.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_IceWall.jobReportString>TODO</VPE_IceWall.jobReportString>
+  <VPE_IceWall.jobReportString>使用能力：{0}</VPE_IceWall.jobReportString>
   <!-- EN: ice wall -->
-  <VPE_IceWall.verbProperties.label>TODO</VPE_IceWall.verbProperties.label>
+  <VPE_IceWall.verbProperties.label>冰墙术</VPE_IceWall.verbProperties.label>
   
   <!-- EN: snap freeze -->
-  <VPE_SnapFreeze.label>TODO</VPE_SnapFreeze.label>
+  <VPE_SnapFreeze.label>急速冻结</VPE_SnapFreeze.label>
   <!-- EN: Creates motes of psychic entropy and miniature skipgates to water reservoirs above all the targets in a small area, encasing them in ice. Victims will experience hypothermia but the ice can melt prematurely if the temperature is above freezing. -->
-  <VPE_SnapFreeze.description>TODO</VPE_SnapFreeze.description>
+  <VPE_SnapFreeze.description>在小范围内所有目标上方创造灵能熵微粒与通往水库的微型跃迁门，将其封入冰中。受害者将遭受低温症，但若环境温度在零上则冰封可能提前融化。</VPE_SnapFreeze.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_SnapFreeze.jobReportString>TODO</VPE_SnapFreeze.jobReportString>
+  <VPE_SnapFreeze.jobReportString>使用能力：{0}</VPE_SnapFreeze.jobReportString>
   <!-- EN: snap freeze -->
-  <VPE_SnapFreeze.verbProperties.label>TODO</VPE_SnapFreeze.verbProperties.label>
-  
+  <VPE_SnapFreeze.verbProperties.label>急速冻结</VPE_SnapFreeze.verbProperties.label>
 </LanguageData>

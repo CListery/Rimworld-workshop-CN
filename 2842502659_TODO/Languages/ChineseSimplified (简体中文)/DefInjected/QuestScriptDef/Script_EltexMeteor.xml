@@ -1,17 +1,15 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN:
     <li>questDescription->A large meteorite has struck ground nearby. It has left behind a lump of eltex. Eltex can be used to create psyfocus-enhancing gear, or sold to the Empire to gain honor.\nYou can send a mining party to retrieve it, but chances are if you wait long enough, someone else will lay claim to it.</li>
   -->
-  <VPE_EltexMeteor.questDescriptionRules.rulesStrings>TODO</VPE_EltexMeteor.questDescriptionRules.rulesStrings>
+  <VPE_EltexMeteor.questDescriptionRules.rulesStrings>任务描述->一颗巨大的陨石坠落在附近。它留下了一块灵质。灵质可用于制造提升灵能聚焦的装备，或出售给帝国以获取荣誉。\n你可以派遣一支采矿队去回收它，但如果你等待太久，很可能会有其他人将其据为己有。</VPE_EltexMeteor.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->Eltex Meteor</li>
   -->
-  <VPE_EltexMeteor.questNameRules.rulesStrings>TODO</VPE_EltexMeteor.questNameRules.rulesStrings>
+  <VPE_EltexMeteor.questNameRules.rulesStrings>任务名称->灵质陨石</VPE_EltexMeteor.questNameRules.rulesStrings>
   <!-- EN: Quest expired: [resolvedQuestName] -->
-  <VPE_EltexMeteor.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>TODO</VPE_EltexMeteor.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <VPE_EltexMeteor.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>任务已过期：[resolvedQuestName]</VPE_EltexMeteor.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
   <!-- EN: Others have mined the Eltex meteor. The quest [resolvedQuestName] has expired. -->
-  <VPE_EltexMeteor.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</VPE_EltexMeteor.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
-  
+  <VPE_EltexMeteor.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>其他人已开采了灵质陨石。任务[resolvedQuestName]已过期。</VPE_EltexMeteor.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 </LanguageData>

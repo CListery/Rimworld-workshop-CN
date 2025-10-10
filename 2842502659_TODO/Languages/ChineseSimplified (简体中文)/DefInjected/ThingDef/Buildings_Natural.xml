@@ -1,9 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: eltex ore -->
-  <VPE_EltexOre.label>TODO</VPE_EltexOre.label>
+  <VPE_EltexOre.label>灵质矿石</VPE_EltexOre.label>
   <!-- EN: Rock containing bits of eltex. -->
-  <VPE_EltexOre.description>TODO</VPE_EltexOre.description>
-  
+  <VPE_EltexOre.description>含有灵质碎片的岩石。</VPE_EltexOre.description>
 </LanguageData>

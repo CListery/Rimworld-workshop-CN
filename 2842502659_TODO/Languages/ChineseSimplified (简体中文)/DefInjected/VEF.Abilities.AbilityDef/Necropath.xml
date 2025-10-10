@@ -1,94 +1,92 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: consume bodies -->
-  <VPE_ConsumeBodies.label>TODO</VPE_ConsumeBodies.label>
+  <VPE_ConsumeBodies.label>尸体汲取</VPE_ConsumeBodies.label>
   <!-- EN: Psychically strips all remaining life force from nearby humanoid corpses and stores the essence as a permanent stacking buffer to neural heat. -->
-  <VPE_ConsumeBodies.description>TODO</VPE_ConsumeBodies.description>
+  <VPE_ConsumeBodies.description>灵能剥离附近类人尸体的残余生命力，并将精华储存为神经热的永久叠加缓冲。</VPE_ConsumeBodies.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_ConsumeBodies.jobReportString>TODO</VPE_ConsumeBodies.jobReportString>
+  <VPE_ConsumeBodies.jobReportString>使用能力：{0}</VPE_ConsumeBodies.jobReportString>
   <!-- EN: consume bodies -->
-  <VPE_ConsumeBodies.verbProperties.label>TODO</VPE_ConsumeBodies.verbProperties.label>
+  <VPE_ConsumeBodies.verbProperties.label>尸体汲取</VPE_ConsumeBodies.verbProperties.label>
   
   <!-- EN: corpsetalk -->
-  <VPE_Corpsetalk.label>TODO</VPE_Corpsetalk.label>
+  <VPE_Corpsetalk.label>尸语术</VPE_Corpsetalk.label>
   <!-- EN: Target a corpse and temporarily appropriate the victim’s skills to make up for the caster’s deficiencies. Effect lasts for a season before returning to normal. -->
-  <VPE_Corpsetalk.description>TODO</VPE_Corpsetalk.description>
+  <VPE_Corpsetalk.description>以尸体为目标，暂时挪用受害者的技能以弥补施法者自身不足。效果持续一季后恢复正常。</VPE_Corpsetalk.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Corpsetalk.jobReportString>TODO</VPE_Corpsetalk.jobReportString>
+  <VPE_Corpsetalk.jobReportString>使用能力：{0}</VPE_Corpsetalk.jobReportString>
   <!-- EN: corpsetalk -->
-  <VPE_Corpsetalk.verbProperties.label>TODO</VPE_Corpsetalk.verbProperties.label>
+  <VPE_Corpsetalk.verbProperties.label>尸语术</VPE_Corpsetalk.verbProperties.label>
   
   <!-- EN: deathshield -->
-  <VPE_Deathshield.label>TODO</VPE_Deathshield.label>
+  <VPE_Deathshield.label>死亡护盾</VPE_Deathshield.label>
   <!-- EN: Locks the touched target’s life force in place for a day, preventing them from dying. After this period, they can die from accumulated wounds, blood loss, or missing limbs or organs. -->
-  <VPE_Deathshield.description>TODO</VPE_Deathshield.description>
+  <VPE_Deathshield.description>锁定被接触目标的生命力持续一天，阻止其死亡。此期间结束后，他们仍可能因累积创伤、失血或缺肢少器官而死亡。</VPE_Deathshield.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Deathshield.jobReportString>TODO</VPE_Deathshield.jobReportString>
+  <VPE_Deathshield.jobReportString>使用能力：{0}</VPE_Deathshield.jobReportString>
   <!-- EN: deathshield -->
-  <VPE_Deathshield.verbProperties.label>TODO</VPE_Deathshield.verbProperties.label>
+  <VPE_Deathshield.verbProperties.label>死亡护盾</VPE_Deathshield.verbProperties.label>
   
   <!-- EN: enthrall -->
-  <VPE_Enthrall.label>TODO</VPE_Enthrall.label>
+  <VPE_Enthrall.label>骸骨奴役</VPE_Enthrall.label>
   <!-- EN: Psychically strips the deceased target’s life force and infuses it directly into their bones, animating them for a full day. The only remaining instinct is to inflict pain on the caster’s enemies. -->
-  <VPE_Enthrall.description>TODO</VPE_Enthrall.description>
+  <VPE_Enthrall.description>灵能剥离死亡目标的生命力并直接注入其骨骼，使其活化一整天。唯一残留的本能是向施法者的敌人施加痛苦。</VPE_Enthrall.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Enthrall.jobReportString>TODO</VPE_Enthrall.jobReportString>
+  <VPE_Enthrall.jobReportString>使用能力：{0}</VPE_Enthrall.jobReportString>
   <!-- EN: enthrall -->
-  <VPE_Enthrall.verbProperties.label>TODO</VPE_Enthrall.verbProperties.label>
+  <VPE_Enthrall.verbProperties.label>骸骨奴役</VPE_Enthrall.verbProperties.label>
   
   <!-- EN: ghostwalk -->
-  <VPE_Ghostwalk.label>TODO</VPE_Ghostwalk.label>
+  <VPE_Ghostwalk.label>幽灵步</VPE_Ghostwalk.label>
   <!-- EN: Coats the caster in a layer of temporary psychic atrophy, allowing them to walk through structures unimpeded and without damaging anything. Duration scales with the caster’s psychic sensitivity. -->
-  <VPE_Ghostwalk.description>TODO</VPE_Ghostwalk.description>
+  <VPE_Ghostwalk.description>用临时灵能衰减层包裹施法者，使其可无障碍穿越建筑且不造成破坏。持续时间随施法者灵能敏感度提升。</VPE_Ghostwalk.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Ghostwalk.jobReportString>TODO</VPE_Ghostwalk.jobReportString>
+  <VPE_Ghostwalk.jobReportString>使用能力：{0}</VPE_Ghostwalk.jobReportString>
   <!-- EN: ghostwalk -->
-  <VPE_Ghostwalk.verbProperties.label>TODO</VPE_Ghostwalk.verbProperties.label>
+  <VPE_Ghostwalk.verbProperties.label>幽灵步</VPE_Ghostwalk.verbProperties.label>
   
   <!-- EN: liferot -->
-  <VPE_Liferot.label>TODO</VPE_Liferot.label>
+  <VPE_Liferot.label>生命腐朽</VPE_Liferot.label>
   <!-- EN: Psychically induces randomized mass necrosis in a target, exposing the afflicted body parts to infection and inducing vomiting. Duration scales with the target’s psychic sensitivity and is an overtly hostile action. -->
-  <VPE_Liferot.description>TODO</VPE_Liferot.description>
+  <VPE_Liferot.description>灵能诱发目标随机性大面积坏死，使受影响身体部位易受感染并引发呕吐。持续时间随目标灵能敏感度提升，属于公然敌对行为。</VPE_Liferot.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Liferot.jobReportString>TODO</VPE_Liferot.jobReportString>
+  <VPE_Liferot.jobReportString>使用能力：{0}</VPE_Liferot.jobReportString>
   <!-- EN: liferot -->
-  <VPE_Liferot.verbProperties.label>TODO</VPE_Liferot.verbProperties.label>
+  <VPE_Liferot.verbProperties.label>生命腐朽</VPE_Liferot.verbProperties.label>
   
   <!-- EN: paralysis pulse -->
-  <VPE_ParalysisPulse.label>TODO</VPE_ParalysisPulse.label>
+  <VPE_ParalysisPulse.label>麻痹脉冲</VPE_ParalysisPulse.label>
   <!-- EN: Emits a cloud of black particles from the caster, which afflicts all, caster included, within the area with paralytic abasia for a full day. The radius scales with the caster’s psychic sensitivity. -->
-  <VPE_ParalysisPulse.description>TODO</VPE_ParalysisPulse.description>
+  <VPE_ParalysisPulse.description>从施法者处释放黑色粒子云，使区域内所有单位（包括施法者）遭受全日瘫痪性失动症。作用半径随施法者灵能敏感度提升。</VPE_ParalysisPulse.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_ParalysisPulse.jobReportString>TODO</VPE_ParalysisPulse.jobReportString>
+  <VPE_ParalysisPulse.jobReportString>使用能力：{0}</VPE_ParalysisPulse.jobReportString>
   <!-- EN: paralysis pulse -->
-  <VPE_ParalysisPulse.verbProperties.label>TODO</VPE_ParalysisPulse.verbProperties.label>
+  <VPE_ParalysisPulse.verbProperties.label>麻痹脉冲</VPE_ParalysisPulse.verbProperties.label>
   
   <!-- EN: resurrect -->
-  <VPE_Resurrect.label>TODO</VPE_Resurrect.label>
+  <VPE_Resurrect.label>复活术</VPE_Resurrect.label>
   <!-- EN: By sacrificing a natural finger, the caster is able to imitate the effects of resurrector mech serum on any non-dessicated corpse, the psychic energy repairing broken-down tissues and kickstarting the body back to life. The target will be incapacitated and their allegiances will remain the same. The less preserved the body is, the more likely the target is to suffer from negative side effects. The long, intense concentration ends with the caster falling into a coma. -->
-  <VPE_Resurrect.description>TODO</VPE_Resurrect.description>
+  <VPE_Resurrect.description>通过牺牲一根自然手指，施法者可对任何未干燥的尸体模拟复活机械血清的效果，灵能修复坏死组织并重启生命活动。目标将陷入虚弱状态且阵营归属不变。尸体保存度越低，目标遭受负面副作用几率越高。长时间的强烈专注最终将使施法者陷入昏迷。</VPE_Resurrect.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_Resurrect.jobReportString>TODO</VPE_Resurrect.jobReportString>
+  <VPE_Resurrect.jobReportString>使用能力：{0}</VPE_Resurrect.jobReportString>
   <!-- EN: resurrect -->
-  <VPE_Resurrect.verbProperties.label>TODO</VPE_Resurrect.verbProperties.label>
+  <VPE_Resurrect.verbProperties.label>复活术</VPE_Resurrect.verbProperties.label>
   
   <!-- EN: steal vitality -->
-  <VPE_StealVitality.label>TODO</VPE_StealVitality.label>
+  <VPE_StealVitality.label>活力窃取</VPE_StealVitality.label>
   <!-- EN: Siphons vitality from a nearby source, transferring the target’s natural healing factor, movement speed, and consciousness to the caster for a full day. Considered an overtly hostile action. -->
-  <VPE_StealVitality.description>TODO</VPE_StealVitality.description>
+  <VPE_StealVitality.description>从附近来源汲取活力，将目标的自然愈合因子、移动速度与意识转移至施法者持续一整天。被视为公然敌对行为。</VPE_StealVitality.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_StealVitality.jobReportString>TODO</VPE_StealVitality.jobReportString>
+  <VPE_StealVitality.jobReportString>使用能力：{0}</VPE_StealVitality.jobReportString>
   <!-- EN: steal vitality -->
-  <VPE_StealVitality.verbProperties.label>TODO</VPE_StealVitality.verbProperties.label>
+  <VPE_StealVitality.verbProperties.label>活力窃取</VPE_StealVitality.verbProperties.label>
   
   <!-- EN: word of fear -->
-  <VPE_WordofFear.label>TODO</VPE_WordofFear.label>
+  <VPE_WordofFear.label>恐惧箴言</VPE_WordofFear.label>
   <!-- EN: Induces panic by overloading their flight response system for a duration scaling with their psychic sensitivity. Considered a hostile action. -->
-  <VPE_WordofFear.description>TODO</VPE_WordofFear.description>
+  <VPE_WordofFear.description>通过过载目标的逃避反应系统诱发恐慌，持续时间随其灵能敏感度提升。被视为敌对行为。</VPE_WordofFear.description>
   <!-- EN: Using ability: {0} -->
-  <VPE_WordofFear.jobReportString>TODO</VPE_WordofFear.jobReportString>
+  <VPE_WordofFear.jobReportString>使用能力：{0}</VPE_WordofFear.jobReportString>
   <!-- EN: word of fear -->
-  <VPE_WordofFear.verbProperties.label>TODO</VPE_WordofFear.verbProperties.label>
-  
+  <VPE_WordofFear.verbProperties.label>恐惧箴言</VPE_WordofFear.verbProperties.label>
 </LanguageData>

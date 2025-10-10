@@ -1,9 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: thrall -->
-  <VPE_Thrall.degreeDatas.thrall.label>TODO</VPE_Thrall.degreeDatas.thrall.label>
+  <VPE_Thrall.degreeDatas.thrall.label>傀儡</VPE_Thrall.degreeDatas.thrall.label>
   <!-- EN: Psychic enthrallment caused by incredibly strong mental influence. Thralls don't need to sleep or have recreation, but are unable to do skilled work and engage in social interactions. -->
-  <VPE_Thrall.degreeDatas.thrall.description>TODO</VPE_Thrall.degreeDatas.thrall.description>
-  
+  <VPE_Thrall.degreeDatas.thrall.description>由极强精神影响造成的灵能奴役状态。傀儡无需睡眠或娱乐，但无法从事技能工作或进行社交互动。</VPE_Thrall.degreeDatas.thrall.description>
 </LanguageData>

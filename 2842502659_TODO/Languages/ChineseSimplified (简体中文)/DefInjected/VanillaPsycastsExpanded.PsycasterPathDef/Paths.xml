@@ -6,108 +6,108 @@
   <!-- EN: Archon path is the path of a psychic leader, providing various buffs to the entire colony, but also ruling with an iron fist. It’s also a path that allows you to drain enemy psycasters and gain Psycast levels this way. -->
   <VPE_Archon.description>权术宗师之道乃灵能领袖的专属路径，可为整个殖民地提供多样增益，同时实行铁腕统治。此路径还能汲取敌方灵能者的力量来提升自身灵能等级。</VPE_Archon.description>
   <!-- EN: The path of kings, archons often occupy the highest seats in their local governments. Being able to easily bond with others, manipulate their enemies either through friendship or pain, with powerful archons strengthening themselves by draining the psyessence of other psycasters. -->
-  <VPE_Archon.tooltip>TODO</VPE_Archon.tooltip>
+  <VPE_Archon.tooltip>权术宗师乃王者之道，常居当地政府高位。他们善于建立人际纽带，能通过友谊或痛苦操控敌人，强大的宗师更可通过汲取其他灵能者的灵质来强化自身。</VPE_Archon.tooltip>
   
   <!-- EN: archotechist -->
   <VPE_Archotechist.label>灵械师</VPE_Archotechist.label>
   <!-- EN: Archotechist path is a special path locked only for Empire-based psycasters. It allows spreading insanity, using psychic shock to down any wrong-doers, and to offload neural heat to others, as well as use neural heat in combat. -->
   <VPE_Archotechist.description>灵械师之道是帝国系灵能者的专属路径，可传播精神错乱、运用灵能冲击击倒不法之徒、向他人转移神经热负荷，并在战斗中利用神经热。</VPE_Archotechist.description>
   <!-- EN: Imperials only -->
-  <VPE_Archotechist.lockedReason>TODO</VPE_Archotechist.lockedReason>
+  <VPE_Archotechist.lockedReason>仅限帝国阵营</VPE_Archotechist.lockedReason>
   <!-- EN: A path so mysterious only imperial scholars can confirm rumours, archotechists are able to tap into archotech engines and exert power so ridiculous and bizarre that it really makes one question their sanity. Archotechists can simply drive entire armies to insanity, and can even manipulate neural heat to mutilate their adversaries. -->
-  <VPE_Archotechist.tooltip>TODO</VPE_Archotechist.tooltip>
+  <VPE_Archotechist.tooltip>灵械师之道神秘莫测，唯有帝国学者能证实相关传闻。他们能连接灵械引擎，施展荒诞离奇的力量，令人质疑其神智。灵械师可驱使整支军队陷入疯狂，甚至操控神经热来摧残对手。</VPE_Archotechist.tooltip>
   
   <!-- EN: chronopath -->
   <VPE_Chronopath.label>时驭者</VPE_Chronopath.label>
   <!-- EN: Chronopath path is focused on manipulating time, making things older, completing growth of plants, or de-aging your pawns. -->
   <VPE_Chronopath.description>时驭者之道专注于操控时间，可加速物体老化、促进植物生长或使成员恢复青春。</VPE_Chronopath.description>
   <!-- EN: Chronopaths are rare and mysterious psycasters, capable of manipulating the fabric of time itself. By creating skipgates through time rather than space, chronopaths can have weapons assemble themselves, alter someone’s age at will, and even create bizarre timequakes that accelerate the time of everything around them by dozens of years. -->
-  <VPE_Chronopath.tooltip>TODO</VPE_Chronopath.tooltip>
+  <VPE_Chronopath.tooltip>时驭者是稀有而神秘的灵能者，能操控时间本质。通过创造时间（而非空间）瞬移门，他们可让武器自动组装、随意改变他人年龄，甚至引发诡异的时间激波，使周围万物加速衰老数十载。</VPE_Chronopath.tooltip>
   
   <!-- EN: conflagrator -->
-  <VPE_Conflagrator.label>TODO</VPE_Conflagrator.label>
+  <VPE_Conflagrator.label>纵火者</VPE_Conflagrator.label>
   <!-- EN: Conflagrator path is focused on manipulating fire, heat and energy to eliminate enemies. -->
-  <VPE_Conflagrator.description>TODO</VPE_Conflagrator.description>
+  <VPE_Conflagrator.description>纵火者之道专注于操控火焰、热能及能量以消灭敌人。</VPE_Conflagrator.description>
   <!-- EN: Conflagrators are the masters of flame, capable of eradicating entire regiments of enemy infantry using powerful fire tornadoes and explosions. Greatly respected across all psycaster paths, conflagrators bring fear, death and the stench of burnt meat wherever they go. -->
-  <VPE_Conflagrator.tooltip>TODO</VPE_Conflagrator.tooltip>
+  <VPE_Conflagrator.tooltip>纵火师是火焰主宰，能凭借烈焰龙卷与剧烈爆炸歼灭整支敌军步兵。在所有灵能流派中备受敬畏，纵火师所至之处必带来恐惧、死亡与焦肉腥臭。</VPE_Conflagrator.tooltip>
   
   <!-- EN: empath -->
   <VPE_Empath.label>共情者</VPE_Empath.label>
   <!-- EN: Empath psycasts are focused on enhancing the mood of others, one way or another. -->
   <VPE_Empath.description>共情者灵能专精于以不同方式提升他人情绪状态。</VPE_Empath.description>
   <!-- EN: Empaths are psycasters committed to serving their community and boosting their kin’s spirits. Known to inspire joy with but a few words, as well as snap people out of mental states, particularly powerful empaths can emit strong psychic soothes or even skip blood-related family members from across the globe. -->
-  <VPE_Empath.tooltip>TODO</VPE_Empath.tooltip>
+  <VPE_Empath.tooltip>共情者致力于服务社群、提振同胞士气。他们仅凭片语便能激发欢愉、破除精神异常，强大的共情者能释放强烈灵能抚慰，甚至跨越全球瞬移血亲。</VPE_Empath.tooltip>
   
   <!-- EN: frostshaper -->
-  <VPE_Frostshaper.label>TODO</VPE_Frostshaper.label>
+  <VPE_Frostshaper.label>霜铸师</VPE_Frostshaper.label>
   <!-- EN: Frostshaper is a path about manipulating the elements, particularly the cold, to your advantage. Not only you get to use the cold to freeze and slow enemies, frostshapers also gain access to many utility psycasts that either construct shelters out of ice blocks, or create cooling crystals that can be used both as a temporary fridge, and a trap. -->
-  <VPE_Frostshaper.description>TODO</VPE_Frostshaper.description>
+  <VPE_Frostshaper.description>霜铸师之道精于操控自然元素（尤其是寒冰）以创造优势。不仅能冻结减速敌人，还可使用多种功能型灵能：用冰砖构筑庇护所，或制造兼具临时冷藏与陷阱功能的冰晶。</VPE_Frostshaper.description>
   <!-- EN: Frostshapers are psycaster who devoted their life to pursue the cold embrace of frost. This makes them equally as deadly as conflagrators, capable of breathing freezing air and creating localised cold zones that freeze everything in seconds. Frostshapers can also create walls and obstacles out of ice, as well as summon crystals of pure entropy that plunge entire rooms into subzero temperatures. -->
-  <VPE_Frostshaper.tooltip>TODO</VPE_Frostshaper.tooltip>
+  <VPE_Frostshaper.tooltip>霜铸师是将生命奉献于寒冰拥抱的灵能者。其致命程度不亚于纵火师，可呼出冻息、创造局部极寒区域瞬间冻结万物，还能筑起冰墙障碍，召唤纯粹熵晶使整间房屋降至冰点以下。</VPE_Frostshaper.tooltip>
   
   <!-- EN: harmonist -->
-  <VPE_Harmonist.label>TODO</VPE_Harmonist.label>
+  <VPE_Harmonist.label>调和者</VPE_Harmonist.label>
   <!-- EN: Harmonists are all about manipulating the balance of the universe. Their abilities are never a clear benefit or a drawback, and they always come with a price one way or another. -->
-  <VPE_Harmonist.description>TODO</VPE_Harmonist.description>
+  <VPE_Harmonist.description>调和者精于操纵宇宙平衡法则。其能力从非单纯的增益或减益，总需付出相应代价。</VPE_Harmonist.description>
   <!-- EN: Harmonists alter the probability, luck and balance of the universe. They are able to peak under the veil and adjust the scales as they desire, controlling the minds of unsuspecting foes, changing what has happened,influencing what might happen or even overriding the personal history of others. -->
-  <VPE_Harmonist.tooltip>TODO</VPE_Harmonist.tooltip>
+  <VPE_Harmonist.tooltip>调和者篡改概率、运气与宇宙平衡。他们能窥探命运面纱并随意调整天平，操控毫无戒备的敌人心智，改变既定事实，影响未来可能，甚至覆写他人的个人历史。</VPE_Harmonist.tooltip>
   
   <!-- EN: necropath -->
-  <VPE_Necropath.label>TODO</VPE_Necropath.label>
+  <VPE_Necropath.label>死灵师</VPE_Necropath.label>
   <!-- EN: Necropath is a path focused on distributing fear and death, whilst also gaining from death and corpses. You can resurrect fallen allies, prohibit them from dying and raise hordes of skeletons to fight for your cause. -->
-  <VPE_Necropath.description>TODO</VPE_Necropath.description>
+  <VPE_Necropath.description>死灵师之道专注于散播恐惧与死亡，同时从死亡与尸体中汲取力量。您可复活阵亡盟友、阻止其死亡，并召唤骷髅军团为事业而战。</VPE_Necropath.description>
   <!-- EN: Masters of the dark arts, necropaths live to defy death itself. They can cast fear into the hearts of their enemies, emit a paralytic pulse to knock attackers down, rot away the flesh of living bodies and ultimately summon the dead - either through wicked enthrallment or sacred resurrection. -->
-  <VPE_Necropath.tooltip>TODO</VPE_Necropath.tooltip>
+  <VPE_Necropath.tooltip>死灵师是黑暗艺术大师，为挑战死亡本身而存在。他们能将恐惧植入敌心，释放麻痹脉冲击倒进攻者，腐蚀活体血肉，最终通过邪恶奴役或神圣复活召唤亡者。</VPE_Necropath.tooltip>
   
   <!-- EN: Nightstalker -->
-  <VPE_Nightstalker.label>TODO</VPE_Nightstalker.label>
+  <VPE_Nightstalker.label>夜行者</VPE_Nightstalker.label>
   <!-- EN: Nightstalkers are warriors of the dark, gaining many combat related benefits when shrouded in the shadows. -->
-  <VPE_Nightstalker.description>TODO</VPE_Nightstalker.description>
+  <VPE_Nightstalker.description>夜行者是暗影中的战士，在阴影笼罩下可获得大量战斗增益。</VPE_Nightstalker.description>
   <!-- EN: Silent assassins who strike from the shadows, nightstalkers move under the cover of darkness, gaining power from the absence of light. They are capable of skipping to wherever  darkness prevails and executing multiple, near-simultaneous strikes to their target’s heart. -->
-  <VPE_Nightstalker.tooltip>TODO</VPE_Nightstalker.tooltip>
+  <VPE_Nightstalker.tooltip>夜行者是暗影中出击的沉默刺客，借黑暗掩护行动，从无光环境中汲取力量。他们能瞬移至任何黑暗弥漫之处，对目标心脏发动近乎同步的连续致命打击。</VPE_Nightstalker.tooltip>
   
   <!-- EN: protector -->
-  <VPE_Protector.label>TODO</VPE_Protector.label>
+  <VPE_Protector.label>守护者</VPE_Protector.label>
   <!-- EN: Protector path is focused on providing aid and protection to your pawns, stopping them from dying and allowing you to escape from dangerous situations unscratched. -->
-  <VPE_Protector.description>TODO</VPE_Protector.description>
+  <VPE_Protector.description>守护者之道致力于为成员提供援助与防护，阻止死亡发生并使您能从险境中安然脱身。</VPE_Protector.description>
   <!-- EN: Protectors serve on the front lines, defending the brave soldiers from harm. Not only can they stop projectiles using powerful skipshields, but they can also help the body recover from wounds, as well as boost the natural regeneration and immunity of those in need. -->
-  <VPE_Protector.tooltip>TODO</VPE_Protector.tooltip>
+  <VPE_Protector.tooltip>守护者奋战于前线，护卫英勇士兵免受伤害。他们不仅能以瞬移护盾阻挡弹矢，还可助益伤口愈合，提升需要者的自然恢复力与免疫力。</VPE_Protector.tooltip>
   
   <!-- EN: skipmaster -->
-  <VPE_Skipmaster.label>TODO</VPE_Skipmaster.label>
+  <VPE_Skipmaster.label>瞬移大师</VPE_Skipmaster.label>
   <!-- EN: Skipmaster psycasts are focused on using skipgates to change the course of battle or the life of the colony. -->
-  <VPE_Skipmaster.description>TODO</VPE_Skipmaster.description>
+  <VPE_Skipmaster.description>瞬移大师灵能专精于运用瞬移门改变战局或殖民地生活轨迹。</VPE_Skipmaster.description>
   <!-- EN: Skipmasters often served the Empire by establishing convoluted skipdoor networks. Masters of logistics and bending space, they can skip people to desired locations and can even use skipgates for everyday chores - such as creating solar pinholes or skipping water to extinguish flames. -->
-  <VPE_Skipmaster.tooltip>TODO</VPE_Skipmaster.tooltip>
+  <VPE_Skipmaster.tooltip>瞬移大师常通过构建复杂瞬移门网络为帝国效力。作为物流与空间扭曲的大师，他们能将人员瞬移至目标地点，甚至将瞬移门用于日常事务——例如创造太阳针孔或瞬移水流扑灭火焰。</VPE_Skipmaster.tooltip>
   
   <!-- EN: staticlord -->
-  <VPE_Staticlord.label>TODO</VPE_Staticlord.label>
+  <VPE_Staticlord.label>静电领主</VPE_Staticlord.label>
   <!-- EN: Staticlord is a path focused on blasting enemies with electricity, disabling electronics and controlling the storm itself. -->
-  <VPE_Staticlord.description>TODO</VPE_Staticlord.description>
+  <VPE_Staticlord.description>静电领主之道专注于用电能轰击敌人、瘫痪电子设备并驾驭风暴本身。</VPE_Staticlord.description>
   <!-- EN: Lords of thunder and lightning, staticlords are excellent psycasters when it comes to controlling the flow of electricity and fighting against mechanoid swarms. They can summon powerful lightning bolts in many shapes and forms, as well as manipulate the weather to generate localised lightning storms and hurricanes. -->
-  <VPE_Staticlord.tooltip>TODO</VPE_Staticlord.tooltip>
+  <VPE_Staticlord.tooltip>静电领主是雷霆与闪电的主宰，在操控电流及对抗机械集群时表现出色。他们能召唤形态各异的强力闪电，操纵天气生成局部雷暴与飓风。</VPE_Staticlord.tooltip>
   
   <!-- EN: technomancer -->
-  <VPE_Technomancer.label>TODO</VPE_Technomancer.label>
+  <VPE_Technomancer.label>科技巫师</VPE_Technomancer.label>
   <!-- EN: Technomancers are masters of technology, knowledge and research, capable of using psychic energy to aid in concept exploration, but also to breathe life into small-scale constructs that can help and defend them. -->
-  <VPE_Technomancer.description>TODO</VPE_Technomancer.description>
+  <VPE_Technomancer.description>科技巫师是技术、知识与研究的大师，能运用灵能辅助概念探索，并为小型构装体注入生命以协助作战。</VPE_Technomancer.description>
   <!-- EN: Masters of knowledge and technology, technomancers can improve existing technology, generate infinite power, create constructs out of seemingly worthless materials as well as reverse engineer anything they can get their hands on. Especially powerful technomancers can even use eltex to create psyrings, essentially sharing their knowledge of the psycasting art with other amateur psycasters. -->
-  <VPE_Technomancer.tooltip>TODO</VPE_Technomancer.tooltip>
+  <VPE_Technomancer.tooltip>科技巫师是知识与技术的大师，可改进现有科技、生成无限能源、用废料制造构装体，并对任何到手的物品进行逆向工程。尤其强大者甚至能用灵质打造灵能戒指，将灵能技艺传授给灵能后辈。</VPE_Technomancer.tooltip>
   
   <!-- EN: warlord -->
-  <VPE_Warlord.label>TODO</VPE_Warlord.label>
+  <VPE_Warlord.label>战争领主</VPE_Warlord.label>
   <!-- EN: Warlord path is focused on upgrading the warfare capabilities of the Psycaster and psycaster alone - as all the Warlord psycasts are to an extent self-cast. -->
-  <VPE_Warlord.description>TODO</VPE_Warlord.description>
+  <VPE_Warlord.description>战争领主之道专注于提升灵能者自身的作战能力——所有战争领主灵能技能均需对自身施放。</VPE_Warlord.description>
   <!-- EN: Masters of warfare, warlords serve only themselves, able to improve their perception, reflexes, speed and stamina at will. Feared anywhere they go, a powerful warlord will never miss a shot and their blade will always find its target. -->
-  <VPE_Warlord.tooltip>TODO</VPE_Warlord.tooltip>
+  <VPE_Warlord.tooltip>战争领主是战争大师，仅服务于自身，能随意提升感知、反射、速度与耐力。所到之处人人畏惧，强大的领主弹无虚发，剑刃必中目标。</VPE_Warlord.tooltip>
   
   <!-- EN: wildspeaker -->
-  <VPE_Wildspeaker.label>TODO</VPE_Wildspeaker.label>
+  <VPE_Wildspeaker.label>荒野低语者</VPE_Wildspeaker.label>
   <!-- EN: Wildspeaker path is a special path locked only for Tribal-based psycasters. It’s all about controlling nature and animals for defense and survival. -->
-  <VPE_Wildspeaker.description>TODO</VPE_Wildspeaker.description>
+  <VPE_Wildspeaker.description>荒野低语者之道是部落系灵能者的专属路径，专注于驾驭自然与动物以实现防御与生存。</VPE_Wildspeaker.description>
   <!-- EN: Tribals only -->
-  <VPE_Wildspeaker.lockedReason>TODO</VPE_Wildspeaker.lockedReason>
+  <VPE_Wildspeaker.lockedReason>仅限部落阵营</VPE_Wildspeaker.lockedReason>
   <!-- EN: A secret path of the tribal communities, wildspeaking is the art of living in harmony with the forest and nature, and being able to summon the aid of the forest when needed. Tribal wildspeakers are known to control packs of territorial animals, be protected from all damage by an impenetrable shield, and they can also seem to make brambles and trees sprout out of the ground on a whim. -->
-  <VPE_Wildspeaker.tooltip>TODO</VPE_Wildspeaker.tooltip>
+  <VPE_Wildspeaker.tooltip>荒野低语者是部落社群的秘传之道，乃与森林自然和谐共生之术，可在需要时召唤森林援军。部落低语者以操控领地动物群著称，受不可穿透护盾全方位保护，甚至能随心令荆棘与树木破土而出。</VPE_Wildspeaker.tooltip>
   
 </LanguageData>

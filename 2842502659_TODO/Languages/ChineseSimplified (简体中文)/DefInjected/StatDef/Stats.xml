@@ -1,14 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: minimum neural heat -->
-  <VPE_PsychicEntropyMinimum.label>TODO</VPE_PsychicEntropyMinimum.label>
+  <VPE_PsychicEntropyMinimum.label>基础神经热</VPE_PsychicEntropyMinimum.label>
   <!-- EN: The minimum amount of neural heat. This is increased by maintaining certain psycasts, which give heat that never fades. -->
-  <VPE_PsychicEntropyMinimum.description>TODO</VPE_PsychicEntropyMinimum.description>
+  <VPE_PsychicEntropyMinimum.description>神经热的基础值。维持某些灵能效果会增加此值，这些效果产生的热量不会消退。</VPE_PsychicEntropyMinimum.description>
   
   <!-- EN: psyfocus cost factor -->
-  <VPE_PsyfocusCostFactor.label>TODO</VPE_PsyfocusCostFactor.label>
+  <VPE_PsyfocusCostFactor.label>灵能聚焦消耗系数</VPE_PsyfocusCostFactor.label>
   <!-- EN: A multiplier on psyfocus cost of psycasts. -->
-  <VPE_PsyfocusCostFactor.description>TODO</VPE_PsyfocusCostFactor.description>
-  
+  <VPE_PsyfocusCostFactor.description>灵能施放时灵能聚焦消耗的倍率。</VPE_PsyfocusCostFactor.description>
 </LanguageData>

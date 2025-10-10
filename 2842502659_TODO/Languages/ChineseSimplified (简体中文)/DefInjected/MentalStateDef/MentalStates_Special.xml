@@ -1,33 +1,31 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: fleeing -->
-  <VPE_Flee.label>TODO</VPE_Flee.label>
+  <VPE_Flee.label>奔逃</VPE_Flee.label>
   <!-- EN: Mental state: Fleeing -->
-  <VPE_Flee.baseInspectLine>TODO</VPE_Flee.baseInspectLine>
+  <VPE_Flee.baseInspectLine>精神状态：奔逃</VPE_Flee.baseInspectLine>
   <!-- EN: {0} is fleeing. -->
-  <VPE_Flee.beginLetter>TODO</VPE_Flee.beginLetter>
+  <VPE_Flee.beginLetter>{0}正在奔逃。</VPE_Flee.beginLetter>
   <!-- EN: flee -->
-  <VPE_Flee.beginLetterLabel>TODO</VPE_Flee.beginLetterLabel>
+  <VPE_Flee.beginLetterLabel>奔逃</VPE_Flee.beginLetterLabel>
   <!-- EN: {0} is no longer fleeing. -->
-  <VPE_Flee.recoveryMessage>TODO</VPE_Flee.recoveryMessage>
+  <VPE_Flee.recoveryMessage>{0}不再奔逃。</VPE_Flee.recoveryMessage>
   
   <!-- EN: rage -->
-  <VPE_Manhunter.label>TODO</VPE_Manhunter.label>
+  <VPE_Manhunter.label>狂暴</VPE_Manhunter.label>
   <!-- EN: Raging -->
-  <VPE_Manhunter.baseInspectLine>TODO</VPE_Manhunter.baseInspectLine>
+  <VPE_Manhunter.baseInspectLine>狂暴状态</VPE_Manhunter.baseInspectLine>
   <!-- EN: {0} is raging! -->
-  <VPE_Manhunter.beginLetter>TODO</VPE_Manhunter.beginLetter>
+  <VPE_Manhunter.beginLetter>{0}陷入狂暴！</VPE_Manhunter.beginLetter>
   <!-- EN: {0}'s rage has come to an end. -->
-  <VPE_Manhunter.recoveryMessage>TODO</VPE_Manhunter.recoveryMessage>
+  <VPE_Manhunter.recoveryMessage>{0}的狂暴状态已结束。</VPE_Manhunter.recoveryMessage>
   
   <!-- EN: territorial manhunter -->
-  <VPE_ManhunterTerritorial.label>TODO</VPE_ManhunterTerritorial.label>
+  <VPE_ManhunterTerritorial.label>领地狂暴</VPE_ManhunterTerritorial.label>
   <!-- EN: Maddened: Territorial Manhunter -->
-  <VPE_ManhunterTerritorial.baseInspectLine>TODO</VPE_ManhunterTerritorial.baseInspectLine>
+  <VPE_ManhunterTerritorial.baseInspectLine>疯狂状态：领地狂暴</VPE_ManhunterTerritorial.baseInspectLine>
   <!-- EN: {0} has become a territorial manhunter! -->
-  <VPE_ManhunterTerritorial.beginLetter>TODO</VPE_ManhunterTerritorial.beginLetter>
+  <VPE_ManhunterTerritorial.beginLetter>{0}已变为领地狂暴者！</VPE_ManhunterTerritorial.beginLetter>
   <!-- EN: {0}'s territorial defense instincts have come to an end. -->
-  <VPE_ManhunterTerritorial.recoveryMessage>TODO</VPE_ManhunterTerritorial.recoveryMessage>
-  
+  <VPE_ManhunterTerritorial.recoveryMessage>{0}的领地防卫本能已结束。</VPE_ManhunterTerritorial.recoveryMessage>
 </LanguageData>
