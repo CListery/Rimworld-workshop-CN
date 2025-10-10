@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: eltex dagger -->
+  <VPE_MeleeWeapon_EltexDagger.label>灵质匕首</VPE_MeleeWeapon_EltexDagger.label>
+  <!-- EN: A medieval dagger threaded with psychic focusing materials. While it enhances the wielder’s psychic sensitivity and neural heat dissipation, it also serves as an excellent melee weapon, as it follows the same idea as any other knife: A handle for holding and a sharp edge for cutting. -->
+  <VPE_MeleeWeapon_EltexDagger.description>一把编织了灵能聚焦材料的中世纪匕首。在提升持有者灵能敏感度与神经热消散能力的同时，它本身也是出色的近战武器——与其他刀具理念相通：握柄用于持握，利刃用于切割。</VPE_MeleeWeapon_EltexDagger.description>
+  <!-- EN: handle -->
+  <VPE_MeleeWeapon_EltexDagger.tools.handle.label>握柄</VPE_MeleeWeapon_EltexDagger.tools.handle.label>
+  <!-- EN: point -->
+  <VPE_MeleeWeapon_EltexDagger.tools.point.label>锋尖</VPE_MeleeWeapon_EltexDagger.tools.point.label>
+  <!-- EN: edge -->
+  <VPE_MeleeWeapon_EltexDagger.tools.edge.label>刃锋</VPE_MeleeWeapon_EltexDagger.tools.edge.label>
+  
+  <!-- EN: eltex mace -->
+  <VPE_MeleeWeapon_EltexMace.label>灵质钉头锤</VPE_MeleeWeapon_EltexMace.label>
+  <!-- EN: A medieval mace threaded with psychic focusing materials. While it enhances the wielder’s psychic sensitivity and neural heat dissipation, it also serves as an excellent melee weapon, engineered for efficient swinging and deadly impacts. -->
+  <VPE_MeleeWeapon_EltexMace.description>一把编织了灵能聚焦材料的中世纪钉头锤。在提升持有者灵能敏感度与神经热消散能力的同时，它本身也是出色的近战武器，专为高效挥动与致命打击而设计。</VPE_MeleeWeapon_EltexMace.description>
+  <!-- EN: handle -->
+  <VPE_MeleeWeapon_EltexMace.tools.handle.label>握柄</VPE_MeleeWeapon_EltexMace.tools.handle.label>
+  <!-- EN: head -->
+  <VPE_MeleeWeapon_EltexMace.tools.head.label>锤头</VPE_MeleeWeapon_EltexMace.tools.head.label>
+  
+  <!-- EN: eltex sword -->
+  <VPE_MeleeWeapon_EltexSword.label>灵质长剑</VPE_MeleeWeapon_EltexSword.label>
+  <!-- EN: A medieval sword threaded with psychic focusing materials. While it enhances the wielder’s psychic sensitivity and neural heat dissipation, it also serves as an excellent melee weapon. Good for stabbing or slashing. It's light and nimble, which sometimes lets it beat bigger, heavier weapons. -->
+  <VPE_MeleeWeapon_EltexSword.description>一把编织了灵能聚焦材料的中世纪长剑。在提升持有者灵能敏感度与神经热消散能力的同时，它本身也是出色的近战武器，适于刺击与劈砍。其轻巧灵便的特性有时甚至能压制更庞大沉重的武器。</VPE_MeleeWeapon_EltexSword.description>
+  <!-- EN: handle -->
+  <VPE_MeleeWeapon_EltexSword.tools.handle.label>握柄</VPE_MeleeWeapon_EltexSword.tools.handle.label>
+  <!-- EN: point -->
+  <VPE_MeleeWeapon_EltexSword.tools.point.label>锋尖</VPE_MeleeWeapon_EltexSword.tools.point.label>
+  <!-- EN: edge -->
+  <VPE_MeleeWeapon_EltexSword.tools.edge.label>刃锋</VPE_MeleeWeapon_EltexSword.tools.edge.label>
+</LanguageData>

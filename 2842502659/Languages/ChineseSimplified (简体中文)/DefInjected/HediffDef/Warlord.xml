@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: psychic rush -->
+  <VPE_AdrenalineRush.label>灵能爆发</VPE_AdrenalineRush.label>
+  <!-- EN: Psychically induced adrenaline rush, increasing sight, hearing and movement capabilities. -->
+  <VPE_AdrenalineRush.description>灵能激发的肾上腺素激增，提升视觉、听觉和移动能力。</VPE_AdrenalineRush.description>
+  
+  <!-- EN: blade focus -->
+  <VPE_BladeFocus.label>利刃专注</VPE_BladeFocus.label>
+  <!-- EN: Psychically induced combat focus, greatly enhancing melee combat capabilities. -->
+  <VPE_BladeFocus.description>灵能激发的战斗专注，大幅增强近战能力。</VPE_BladeFocus.description>
+  
+  <!-- EN: psychic frenzy -->
+  <VPE_ControlledFrenzy.label>灵能狂乱</VPE_ControlledFrenzy.label>
+  <!-- EN: Temporary, psychically induced frenzy. The energy restores itself with each consecutive kill. -->
+  <VPE_ControlledFrenzy.description>暂时的、灵能激发的狂乱状态。每次连续击杀都会恢复能量。</VPE_ControlledFrenzy.description>
+  
+  <!-- EN: firing focus -->
+  <VPE_FiringFocus.label>射击专注</VPE_FiringFocus.label>
+  <!-- EN: Psychically induced combat focus, greatly enhancing ranged combat capabilities. -->
+  <VPE_FiringFocus.description>灵能激发的战斗专注，大幅增强远程战斗能力。</VPE_FiringFocus.description>
+  
+  <!-- EN: guided shot -->
+  <VPE_GuidedShot.label>制导射击</VPE_GuidedShot.label>
+  <!-- EN: Psychically induced insane accuracy. -->
+  <VPE_GuidedShot.description>灵能激发的极致精准度。</VPE_GuidedShot.description>
+  
+  <!-- EN: psychic agility -->
+  <VPE_SpeedBoost.label>灵能敏捷</VPE_SpeedBoost.label>
+  <!-- EN: Psychically induced agility boost, greatly increasing movement speed. -->
+  <VPE_SpeedBoost.description>灵能激发的敏捷提升，大幅增加移动速度。</VPE_SpeedBoost.description>
+</LanguageData>

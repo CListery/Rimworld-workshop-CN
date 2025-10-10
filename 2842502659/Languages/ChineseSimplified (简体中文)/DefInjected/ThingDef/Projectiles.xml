@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: ball lightning -->
+  <VPE_BallLightning.label>球状闪电</VPE_BallLightning.label>
+  
+  <!-- EN: bolt -->
+  <VPE_Bolt.label>闪电箭</VPE_Bolt.label>
+  <!-- EN: A bolt launched by a staticlord -->
+  <VPE_Bolt.description>静电领主发射的闪电箭</VPE_Bolt.description>
+  
+  <!-- EN: chain bolt -->
+  <VPE_ChainBolt.label>连锁闪电</VPE_ChainBolt.label>
+  
+  <!-- EN: eye blast -->
+  <VPE_EyeBlast.label>眼棱冲击</VPE_EyeBlast.label>
+  
+  <!-- EN: fire breath -->
+  <VPE_FireBreath.label>火焰吐息</VPE_FireBreath.label>
+  
+  <!-- EN: flameball -->
+  <VPE_Flameball.label>火球</VPE_Flameball.label>
+  <!-- EN: A ball of flame launched by a conflagrator -->
+  <VPE_Flameball.description>燃火者发射的火球</VPE_Flameball.description>
+  
+  <!-- EN: frost ray -->
+  <VPE_FrostRay.label>寒霜射线</VPE_FrostRay.label>
+  
+  <!-- EN: ice breathe -->
+  <VPE_IceBreathe.label>冰霜吐息</VPE_IceBreathe.label>
+  
+  <!-- EN: ice spike -->
+  <VPE_IceSpike.label>冰刺</VPE_IceSpike.label>
+  <!-- EN: A spike of ice launched by the frostshaper. -->
+  <VPE_IceSpike.description>霜铸者发射的冰刺</VPE_IceSpike.description>
+</LanguageData>

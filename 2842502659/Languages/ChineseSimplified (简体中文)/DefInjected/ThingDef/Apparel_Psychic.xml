@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: eltex cape -->
+  <VPE_Apparel_EltexCape.label>灵质斗篷</VPE_Apparel_EltexCape.label>
+  <!-- EN: A long cape of mystical design. It hangs over one side of the torso. Its special materials enhance the wearer's psychic sensitivity and dissipate neural heat. -->
+  <VPE_Apparel_EltexCape.description>一件设计神秘的长斗篷，悬垂于躯干一侧。其特殊材质能提升穿戴者的灵能敏感度并消散神经热。</VPE_Apparel_EltexCape.description>
+  
+  <!-- EN: eltex mask -->
+  <VPE_Apparel_EltexMask.label>灵质面具</VPE_Apparel_EltexMask.label>
+  <!-- EN: An artistically impressive mask emanating psychic energy. Hides the face of the wearer but provides little physical protection. Its special materials enhance the wearer's psychic sensitivity and dissipate neural heat. -->
+  <VPE_Apparel_EltexMask.description>一副散发灵能波动的艺术面具，能遮掩佩戴者面容但提供的物理防护有限。其特殊材质可提升佩戴者的灵能敏感度并消散神经热。</VPE_Apparel_EltexMask.description>
+</LanguageData>

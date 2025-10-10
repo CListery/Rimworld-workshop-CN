@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguagData>
+
+	<!-- EN: Target cannot be colonist. -->
+  <VPEP.TargetCannotBeSameFactionAsCaster>目标不能是殖民者。</VPEP.TargetCannotBeSameFactionAsCaster>
+	<!-- EN: Target must be prisoner or colonist. -->
+  <VPEP.TargetMustBeSameFactionAsCaster>目标必须是囚犯或殖民者。</VPEP.TargetMustBeSameFactionAsCaster>
+	<!-- EN: Target must be prisoner or slave. -->
+  <VPEP.TargetMustBePrisonerOrSlave>目标必须是囚犯或奴隶。</VPEP.TargetMustBePrisonerOrSlave>
+	<!-- EN: It was caused by the Degrade psycast. -->
+  <VPEP.DegradePsycast>这是由退化灵能导致的。</VPEP.DegradePsycast>
+	<!-- EN: Target must have brain leech from the caster. -->
+  <VPEP.TargetMustHaveBrainLeech>目标必须被施法者植入脑蛭。</VPEP.TargetMustHaveBrainLeech>
+	<!-- EN: Target is a puppet already. -->
+  <VPEP.TargetIsPuppetAlready>目标已是傀儡。</VPEP.TargetIsPuppetAlready>
+	<!-- EN: Cannot have more puppets due to the puppet limit. -->
+  <VPEP.CannotHaveMorePuppets>已达傀儡数量上限。</VPEP.CannotHaveMorePuppets>
+	<!-- EN: Puppets -->
+  <VPEP.Puppets>傀儡</VPEP.Puppets>
+	<!-- EN: A puppeteer can only sustain a puppet if there is enough psychic capacity to do so. Gain more psychic capacity to sustain more puppets by casting mind split, however bear in mind it will send the puppeteer and all their puppets into a {0} coma.\n\nPsychic capacity: {1} -->
+  <VPEP.PuppetsGizmoTip>操控者需足够灵能容量才能维持傀儡。通过施展意识分裂可提升灵能容量以维持更多傀儡，但请注意这将使操控者及其所有傀儡陷入{0}昏迷。\n\n当前灵能容量：{1}</VPEP.PuppetsGizmoTip>
+	<!-- EN: Current puppets: -->
+  <VPEP.PuppetsUsage>现有傀儡：</VPEP.PuppetsUsage>
+	<!-- EN: Target must be a puppet of the caster. -->
+  <VPEP.TargetMustBePuppetOfCaster>目标必须是施法者的傀儡。</VPEP.TargetMustBePuppetOfCaster>
+	<!-- EN: No puppets. -->
+  <VPEP.NoPuppets>暂无傀儡。</VPEP.NoPuppets>
+	<!-- EN: Mind jump -->
+  <VPEP.MindJumpTitle>意识跃迁</VPEP.MindJumpTitle>
+	<!-- EN: {Puppeteer_nameDef} has died. Before {Puppeteer_pronoun} died, {Puppeteer_pronoun} used the mind jump ability on {NewPuppeteer_nameDef}. Now {NewPuppeteer_nameDef} is a new puppeteer. -->
+  <VPEP.MindJumpText>{操控者姓名}已死亡。在{操控者代词}死前，{操控者代词}对{新操控者姓名}使用了意识跃迁能力。现在{新操控者姓名}成为新的操控者。</VPEP.MindJumpText>
+</LanguagData>

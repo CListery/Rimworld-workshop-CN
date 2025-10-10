@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: focus -->
+  <VPE_Focus.label>精神专注</VPE_Focus.label>
+  <!-- EN: Psychically focus the target's mind for a minute, boosting their sight, hearing and moving capacities. -->
+  <VPE_Focus.description>灵能聚焦目标心智持续一分钟，提升其视觉、听觉与移动能力。</VPE_Focus.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Focus.jobReportString>使用能力：{0}</VPE_Focus.jobReportString>
+  <!-- EN: focus -->
+  <VPE_Focus.verbProperties.label>精神专注</VPE_Focus.verbProperties.label>
+  
+  <!-- EN: guardian skipbarrier -->
+  <VPE_GuardianSkipbarrier.label>守护者跃迁屏障</VPE_GuardianSkipbarrier.label>
+  <!-- EN: Generate a spherical skipgate around the caster that sends all incoming ground-level projectiles to some distant place, lasting as long as they can manage the heat accumulation. People and items are not affected. It takes immense concentration to hold, as such the caster needs to be mindful of their steps. -->
+  <VPE_GuardianSkipbarrier.description>在施法者周围生成球形跃迁门，将所有 incoming 地面抛射物传送至远方，持续时间取决于施法者对热量积累的掌控能力。人员与物品不受影响。维持屏障需极大专注力，施法者需注意移动步伐。</VPE_GuardianSkipbarrier.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_GuardianSkipbarrier.jobReportString>使用能力：{0}</VPE_GuardianSkipbarrier.jobReportString>
+  <!-- EN: guardian skipbarrier -->
+  <VPE_GuardianSkipbarrier.verbProperties.label>守护者跃迁屏障</VPE_GuardianSkipbarrier.verbProperties.label>
+  
+  <!-- EN: invisibility -->
+  <VPE_Invisibility.label>隐形术</VPE_Invisibility.label>
+  <!-- EN: Psychically manipulate the visual centers of everyone nearby, rendering them unable to perceive a particular individual for a short time. -->
+  <VPE_Invisibility.description>灵能操控附近所有人的视觉中枢，使其短时间内无法感知特定个体。</VPE_Invisibility.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Invisibility.jobReportString>使用能力：{0}</VPE_Invisibility.jobReportString>
+  <!-- EN: invisibility -->
+  <VPE_Invisibility.verbProperties.label>隐形术</VPE_Invisibility.verbProperties.label>
+  
+  <!-- EN: overshield -->
+  <VPE_Overshield.label>过载护盾</VPE_Overshield.label>
+  <!-- EN: Generate a spherical skipgate on a target that sends all incoming ground-level projectiles to some distant place, the duration scaling with the target’s psychic sensitivity. People and items are not affected. -->
+  <VPE_Overshield.description>在目标身上生成球形跃迁门，将所有 incoming 地面抛射物传送至远方，持续时间随目标灵能敏感度提升。人员与物品不受影响。</VPE_Overshield.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Overshield.jobReportString>使用能力：{0}</VPE_Overshield.jobReportString>
+  <!-- EN: overshield -->
+  <VPE_Overshield.verbProperties.label>过载护盾</VPE_Overshield.verbProperties.label>
+  
+  <!-- EN: painblock -->
+  <VPE_Painblock.label>痛觉阻断</VPE_Painblock.label>
+  <!-- EN: Severely limit pain pathways in the target's brain for a couple of minutes. This can allow a person to move and act even with grievous injuries which would normally incapacitate them. -->
+  <VPE_Painblock.description>严重限制目标大脑痛觉传导通路数分钟。即使遭受通常会导致失能的重伤，目标仍可移动与行动。</VPE_Painblock.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Painblock.jobReportString>使用能力：{0}</VPE_Painblock.jobReportString>
+  <!-- EN: painblock -->
+  <VPE_Painblock.verbProperties.label>痛觉阻断</VPE_Painblock.verbProperties.label>
+  
+  <!-- EN: regrow limbs -->
+  <VPE_RegrowLimbs.label>肢体再生</VPE_RegrowLimbs.label>
+  <!-- EN: Induces a psychic, regenerative coma in the target that lasts for a full day. The psychic energy assists the target by slowly regrowing any missing limbs. -->
+  <VPE_RegrowLimbs.description>使目标陷入持续一整天的灵能再生昏迷。灵能会辅助目标缓慢再生任何缺失的肢体。</VPE_RegrowLimbs.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_RegrowLimbs.jobReportString>使用能力：{0}</VPE_RegrowLimbs.jobReportString>
+  <!-- EN: regrow limbs -->
+  <VPE_RegrowLimbs.verbProperties.label>肢体再生</VPE_RegrowLimbs.verbProperties.label>
+  
+  <!-- EN: skipshield -->
+  <VPE_Skipshield.label>跃迁护盾</VPE_Skipshield.label>
+  <!-- EN: Generate a spherical skipgate that sends all incoming and outgoing ground-level projectiles to some distant place. People and items are not affected. Duration scales with psychic sensitivity of the caster. -->
+  <VPE_Skipshield.description>生成球形跃迁门，将所有 incoming 与 outgoing 地面抛射物传送至远方。人员与物品不受影响。持续时间随施法者灵能敏感度提升。</VPE_Skipshield.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Skipshield.jobReportString>使用能力：{0}</VPE_Skipshield.jobReportString>
+  <!-- EN: skipshield -->
+  <VPE_Skipshield.verbProperties.label>跃迁护盾</VPE_Skipshield.verbProperties.label>
+  
+  <!-- EN: stabilize -->
+  <VPE_Stabilize.label>伤势稳定</VPE_Stabilize.label>
+  <!-- EN: Temporarily puts the target’s cardiovascular system in stasis, which prevents them from bleeding out for a time, scaling with the psychic sensitivity of the caster. -->
+  <VPE_Stabilize.description>暂时使目标心血管系统进入停滞状态，在一段时间内防止其失血致死，持续时间随施法者灵能敏感度提升。</VPE_Stabilize.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Stabilize.jobReportString>使用能力：{0}</VPE_Stabilize.jobReportString>
+  <!-- EN: stabilize -->
+  <VPE_Stabilize.verbProperties.label>伤势稳定</VPE_Stabilize.verbProperties.label>
+  
+  <!-- EN: word of healing -->
+  <VPE_WordofHealing.label>愈合箴言</VPE_WordofHealing.label>
+  <!-- EN: Psychically stimulates a person’s regenerative capabilities into overdrive, effectively tripling their natural healing factor for a few days. -->
+  <VPE_WordofHealing.description>灵能刺激目标再生能力进入超载状态，在数天内使其自然愈合因子提升至三倍效果。</VPE_WordofHealing.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_WordofHealing.jobReportString>使用能力：{0}</VPE_WordofHealing.jobReportString>
+  <!-- EN: word of healing -->
+  <VPE_WordofHealing.verbProperties.label>愈合箴言</VPE_WordofHealing.verbProperties.label>
+  
+  <!-- EN: word of immunity -->
+  <VPE_WordofImmunity.label>免疫箴言</VPE_WordofImmunity.label>
+  <!-- EN: Psychically stimulates a person’s immune system into overdrive, effectively nearly doubling their immunity gain speed for a few days. -->
+  <VPE_WordofImmunity.description>灵能刺激目标免疫系统进入超载状态，在数天内使其免疫力获取速度近乎翻倍。</VPE_WordofImmunity.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_WordofImmunity.jobReportString>使用能力：{0}</VPE_WordofImmunity.jobReportString>
+  <!-- EN: word of immunity -->
+  <VPE_WordofImmunity.verbProperties.label>免疫箴言</VPE_WordofImmunity.verbProperties.label>
+</LanguageData>

@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: conjure heat pearls -->
+  <VPE_ConjureHeatPearls.label>凝炼热熔珠</VPE_ConjureHeatPearls.label>
+  <!-- EN: Converts the caster’s neural heat into compressed metaphysical pearls. Completely harmless, but dumps a tremendous amount of neural heat into a small area when shattered. -->
+  <VPE_ConjureHeatPearls.description>将施法者的神经热转化为压缩的形而上珍珠。完全无害，但破碎时会将巨量神经热倾泻至小范围区域。</VPE_ConjureHeatPearls.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_ConjureHeatPearls.jobReportString>使用能力：{0}</VPE_ConjureHeatPearls.jobReportString>
+  <!-- EN: conjure heat pearls -->
+  <VPE_ConjureHeatPearls.verbProperties.label>凝炼热熔珠</VPE_ConjureHeatPearls.verbProperties.label>
+  
+  <!-- EN: craft psyring -->
+  <VPE_CraftPsyRing.label>锻造灵能指环</VPE_CraftPsyRing.label>
+  <!-- EN: Psychically alters the form of a piece of eltex into the shape of a ring, which is imbued with psycasting knowledge of the caster. When worn by another psycaster, this temporarily allows them to use this knowledge to perform the stored psycast without practice. -->
+  <VPE_CraftPsyRing.description>灵能改变灵质形态为指环，并灌注施法者的灵能知识。当其他灵能者佩戴时，可暂时凭借此知识直接施展封存的灵能而无需练习。</VPE_CraftPsyRing.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_CraftPsyRing.jobReportString>使用能力：{0}</VPE_CraftPsyRing.jobReportString>
+  <!-- EN: craft psyring -->
+  <VPE_CraftPsyRing.verbProperties.label>锻造灵能指环</VPE_CraftPsyRing.verbProperties.label>
+  
+  <!-- EN: enchant quality -->
+  <VPE_EnchantQuality.label>品质附魔</VPE_EnchantQuality.label>
+  <!-- EN: Psychically manipulate an object or structure to improve its overall quality. Maximum quality depends on psychic sensitivity. -->
+  <VPE_EnchantQuality.description>灵能操控物体或建筑以提升其整体品质。最高品质取决于灵能敏感度。</VPE_EnchantQuality.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_EnchantQuality.jobReportString>使用能力：{0}</VPE_EnchantQuality.jobReportString>
+  <!-- EN: enchant quality -->
+  <VPE_EnchantQuality.verbProperties.label>品质附魔</VPE_EnchantQuality.verbProperties.label>
+  
+  <!-- EN: haywire -->
+  <VPE_Haywire.label>系统干扰</VPE_Haywire.label>
+  <!-- EN: Subjects an area to psychic interference, temporarily reconfiguring up to 3 automated weapons systems to protect the caster and their allies. Duration scales with the caster’s psychic sensitivity. -->
+  <VPE_Haywire.description>对区域施加灵能干扰，临时重配置最多3个自动化武器系统以保护施法者及其盟友。持续时间随施法者灵能敏感度提升。</VPE_Haywire.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Haywire.jobReportString>使用能力：{0}</VPE_Haywire.jobReportString>
+  <!-- EN: haywire -->
+  <VPE_Haywire.verbProperties.label>系统干扰</VPE_Haywire.verbProperties.label>
+  
+  <!-- EN: mend -->
+  <VPE_Mend.label>器物修复</VPE_Mend.label>
+  <!-- EN: Psychically manipulate an object or structure to restore its condition. Requires high psychic sensitivity for any meaningful restoration. -->
+  <VPE_Mend.description>灵能操控物体或建筑以修复其状态。需要高灵能敏感度才能实现有效修复。</VPE_Mend.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Mend.jobReportString>使用能力：{0}</VPE_Mend.jobReportString>
+  <!-- EN: mend -->
+  <VPE_Mend.verbProperties.label>器物修复</VPE_Mend.verbProperties.label>
+  
+  <!-- EN: power -->
+  <VPE_Power.label>无限供能</VPE_Power.label>
+  <!-- EN: Metaphysically alters the designated equipment’s power input to extract energy directly from fluctuations in the quantum foam for a few days. Duration scales with psychic sensitivity. -->
+  <VPE_Power.description>从形而上学层面改变指定设备的能量输入，使其数日内直接从量子泡沫涨落中汲取能量。持续时间随灵能敏感度提升。</VPE_Power.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Power.jobReportString>使用能力：{0}</VPE_Power.jobReportString>
+  <!-- EN: power -->
+  <VPE_Power.verbProperties.label>无限供能</VPE_Power.verbProperties.label>
+  
+  <!-- EN: reverse engineer -->
+  <VPE_ReverseEngineer.label>逆向解析</VPE_ReverseEngineer.label>
+  <!-- EN: Psychically manipulate an object or structure to learn its history and principles, annihilating it in the process. Extremely taxing, resulting in the caster falling into a temporary coma. -->
+  <VPE_ReverseEngineer.description>灵能操控物体或建筑以洞悉其历史与原理，过程中会将其湮灭。极度耗费精力，将导致施法者陷入短暂昏迷。</VPE_ReverseEngineer.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_ReverseEngineer.jobReportString>使用能力：{0}</VPE_ReverseEngineer.jobReportString>
+  <!-- EN: reverse engineer -->
+  <VPE_ReverseEngineer.verbProperties.label>逆向解析</VPE_ReverseEngineer.verbProperties.label>
+  
+  <!-- EN: rock construct -->
+  <VPE_RockConstruct.label>岩石构装体</VPE_RockConstruct.label>
+  <!-- EN: Compresses a portion of the caster’s neural heat tolerance into metaphysical crystals, then implanting them into a stone chunk. Creates a construct capable of simple chores. Breaking the crystals restores heat tolerance. -->
+  <VPE_RockConstruct.description>将施法者部分神经热耐受力压缩为形而上晶体，随后植入岩石碎块。创造可执行简单杂务的构装体。破坏晶体可恢复热耐受力。</VPE_RockConstruct.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_RockConstruct.jobReportString>使用能力：{0}</VPE_RockConstruct.jobReportString>
+  <!-- EN: rock construct -->
+  <VPE_RockConstruct.verbProperties.label>岩石构装体</VPE_RockConstruct.verbProperties.label>
+  
+  <!-- EN: steel construct -->
+  <VPE_SteelConstruct.label>钢铁构装体</VPE_SteelConstruct.label>
+  <!-- EN: Compresses a portion of the caster’s neural heat tolerance into metaphysical crystals, then implanting them into steel slag. Creates a construct that guards the caster. Breaking the crystals restores heat tolerance. -->
+  <VPE_SteelConstruct.description>将施法者部分神经热耐受力压缩为形而上晶体，随后植入钢铁矿渣。创造守护施法者的构装体。破坏晶体可恢复热耐受力。</VPE_SteelConstruct.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_SteelConstruct.jobReportString>使用能力：{0}</VPE_SteelConstruct.jobReportString>
+  <!-- EN: steel construct -->
+  <VPE_SteelConstruct.verbProperties.label>钢铁构装体</VPE_SteelConstruct.verbProperties.label>
+  
+  <!-- EN: word of progress -->
+  <VPE_WordofProgress.label>精进箴言</VPE_WordofProgress.label>
+  <!-- EN: Speak words encouraging problem solving capabilities while psychically hypercharging the target’s mind with keen insight. The target will experience double research speed and intellectual skill gain for 5 days, scaling with their psychic sensitivity. -->
+  <VPE_WordofProgress.description>诉说激励问题解决能力之言，同时用灵能向目标心智灌注敏锐洞察力。目标将在5天内获得双倍研究速度与智力技能增益，效果随其灵能敏感度提升。</VPE_WordofProgress.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_WordofProgress.jobReportString>使用能力：{0}</VPE_WordofProgress.jobReportString>
+  <!-- EN: word of progress -->
+  <VPE_WordofProgress.verbProperties.label>精进箴言</VPE_WordofProgress.verbProperties.label>
+</LanguageData>

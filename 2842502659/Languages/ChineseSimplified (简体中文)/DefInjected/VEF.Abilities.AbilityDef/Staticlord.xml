@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: ball lightning -->
+  <VPE_BallLightning.label>球状闪电</VPE_BallLightning.label>
+  <!-- EN: The caster compresses a ball of condensed electricity which will slowly move to a designated location. A few seconds after release, it will start discharging into nearby surrounding targets with living bolts of electricity. -->
+  <VPE_BallLightning.description>施法者压缩一团浓缩电球，使其缓慢移动至指定位置。释放数秒后，电球开始向附近目标释放活性闪电束。</VPE_BallLightning.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_BallLightning.jobReportString>使用能力：{0}</VPE_BallLightning.jobReportString>
+  <!-- EN: ball lightning -->
+  <VPE_BallLightning.verbProperties.label>球状闪电</VPE_BallLightning.verbProperties.label>
+  
+  <!-- EN: bolt -->
+  <VPE_Bolt.label>闪电箭</VPE_Bolt.label>
+  <!-- EN: Hurls a weak bolt of electricity to strike a small target area, at a distance scaling with psychic sensitivity. Burns on direct hits and inflicts area EMP damage. -->
+  <VPE_Bolt.description>投掷一道弱效闪电束打击小范围目标区域，射程随灵能敏感度提升。直接命中造成烧伤并附带范围电磁脉冲伤害。</VPE_Bolt.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Bolt.jobReportString>使用能力：{0}</VPE_Bolt.jobReportString>
+  <!-- EN: bolt -->
+  <VPE_Bolt.verbProperties.label>闪电箭</VPE_Bolt.verbProperties.label>
+  
+  <!-- EN: chain bolt -->
+  <VPE_ChainBolt.label>连锁闪电</VPE_ChainBolt.label>
+  <!-- EN: Fires a living bolt of electricity at a target which can leak out onto nearby targets, the amount scaling with psychic sensitivity. Inflicts small burns and EMP damage. -->
+  <VPE_ChainBolt.description>向目标发射活性闪电束，可溅射至附近目标，溅射数量随灵能敏感度提升。造成轻微烧伤与电磁脉冲伤害。</VPE_ChainBolt.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_ChainBolt.jobReportString>使用能力：{0}</VPE_ChainBolt.jobReportString>
+  <!-- EN: chain bolt -->
+  <VPE_ChainBolt.verbProperties.label>连锁闪电</VPE_ChainBolt.verbProperties.label>
+  
+  <!-- EN: flashstorm -->
+  <VPE_Flashstorm.label>闪电磁暴</VPE_Flashstorm.label>
+  <!-- EN: Use concentrated differential-pressure skipgates in the atmosphere to generate a localized flashstorm. The storm will strike the area with lightning for some time before dissipating. -->
+  <VPE_Flashstorm.description>在大气层中部署集中的压差跃迁门以生成局部闪电磁暴。风暴将持续一段时间用雷电轰击该区域后消散。</VPE_Flashstorm.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Flashstorm.jobReportString>使用能力：{0}</VPE_Flashstorm.jobReportString>
+  <!-- EN: flashstorm -->
+  <VPE_Flashstorm.verbProperties.label>闪电磁暴</VPE_Flashstorm.verbProperties.label>
+  
+  <!-- EN: hurricane -->
+  <VPE_Hurricane.label>飓风召唤</VPE_Hurricane.label>
+  <!-- EN: The caster forcibly changes the weather - using widespread differential-pressure skipgates - to a downpour with hurricane-force winds, which lasts as long as the caster can manage the heat accumulation and can instantly stop at-will. Those outdoors will experience progressively severe limitations to sight, moving and manipulation to the point they come to a complete stop. -->
+  <VPE_Hurricane.description>施法者通过广域压差跃迁门强行改变天气为飓风级暴雨，持续时间取决于施法者对热量积累的掌控能力且可随时瞬间停止。户外单位将经历逐渐加剧的视野、移动与操作限制直至完全停滞。</VPE_Hurricane.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Hurricane.jobReportString>使用能力：{0}</VPE_Hurricane.jobReportString>
+  <!-- EN: hurricane -->
+  <VPE_Hurricane.verbProperties.label>飓风召唤</VPE_Hurricane.verbProperties.label>
+  
+  <!-- EN: recharge -->
+  <VPE_Recharge.label>充能术</VPE_Recharge.label>
+  <!-- EN: Carefully and delicately tunes a stream of electricity to a touched battery to charge it with 100kW or the equivalent of 100 Wd/s. The duration of charge depends on the caster’s psychic sensitivity. -->
+  <VPE_Recharge.description>精细调控电流为接触的电池充能，提供100kW功率或等效100Wd/s能量。充电时长取决于施法者灵能敏感度。</VPE_Recharge.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Recharge.jobReportString>使用能力：{0}</VPE_Recharge.jobReportString>
+  <!-- EN: recharge -->
+  <VPE_Recharge.verbProperties.label>充能术</VPE_Recharge.verbProperties.label>
+  
+  <!-- EN: static aura -->
+  <VPE_StaticAura.label>静电光环</VPE_StaticAura.label>
+  <!-- EN: The caster designates a nearby target to receive an aura of surging electricity, which will inflict EMP effects on anything foreign that they approach, including structures, pawns and electrical objects. -->
+  <VPE_StaticAura.description>施法者指定附近目标获得涌动电能光环，对其接近的任何外来物体（包括建筑、角色与电子设备）施加电磁脉冲效果。</VPE_StaticAura.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_StaticAura.jobReportString>使用能力：{0}</VPE_StaticAura.jobReportString>
+  <!-- EN: static aura -->
+  <VPE_StaticAura.verbProperties.label>静电光环</VPE_StaticAura.verbProperties.label>
+  
+  <!-- EN: static pulse -->
+  <VPE_StaticPulse.label>静电脉冲</VPE_StaticPulse.label>
+  <!-- EN: The caster dumps a massive amount of voltage into the surrounding air, causing an EMP blast in a huge radius which is otherwise harmless. -->
+  <VPE_StaticPulse.description>施法者向周围空气释放巨量电压，引发大范围无害的电磁脉冲爆炸。</VPE_StaticPulse.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_StaticPulse.jobReportString>使用能力：{0}</VPE_StaticPulse.jobReportString>
+  <!-- EN: static pulse -->
+  <VPE_StaticPulse.verbProperties.label>静电脉冲</VPE_StaticPulse.verbProperties.label>
+  
+  <!-- EN: thunderbolt -->
+  <VPE_Thunderbolt.label>天雷轰击</VPE_Thunderbolt.label>
+  <!-- EN: Summons a bolt of lightning to strike a target, inflicting burns on direct hits and a larger area EMP damage. The impact radius scales with the caster’s psychic sensitivity, up to a maximum of 12 cells. -->
+  <VPE_Thunderbolt.description>召唤闪电束轰击目标，直接命中造成烧伤并附带更大范围电磁脉冲伤害。冲击半径随施法者灵能敏感度提升，最大可达12格。</VPE_Thunderbolt.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Thunderbolt.jobReportString>使用能力：{0}</VPE_Thunderbolt.jobReportString>
+  <!-- EN: thunderbolt -->
+  <VPE_Thunderbolt.verbProperties.label>天雷轰击</VPE_Thunderbolt.verbProperties.label>
+  
+  <!-- EN: vortex -->
+  <VPE_Vortex.label>电磁漩涡</VPE_Vortex.label>
+  <!-- EN: Manifests a gaping vortex of high-voltage electricity - redirected via skipgate from a nebula storm - at a target area with a large effect. Severely hampers movement and manipulating proportionately, with the strongest effect at the center. -->
+  <VPE_Vortex.description>在目标区域显现高压电漩涡——通过跃迁门从星云风暴中重定向而来——产生大范围效果。按比例严重阻碍移动与操作能力，中心区域效果最强。</VPE_Vortex.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Vortex.jobReportString>使用能力：{0}</VPE_Vortex.jobReportString>
+  <!-- EN: vortex -->
+  <VPE_Vortex.verbProperties.label>电磁漩涡</VPE_Vortex.verbProperties.label>
+</LanguageData>

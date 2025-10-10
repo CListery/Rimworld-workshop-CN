@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: age sickness -->
+  <VPE_AgeSickness.label>衰老病</VPE_AgeSickness.label>
+  <!-- EN: Age-related psychic sickness greatly reducing manipulation and consciousness. -->
+  <VPE_AgeSickness.description>与年龄相关的灵能疾病，大幅降低操作能力和意识。</VPE_AgeSickness.description>
+  
+  <!-- EN: animal shield -->
+  <VPE_AnimalOvershield.label>动物护盾</VPE_AnimalOvershield.label>
+  <!-- EN: An overshield that protects the animal from any ranged attacks. -->
+  <VPE_AnimalOvershield.description>一种保护该动物免受任何远程攻击的过载护盾。</VPE_AnimalOvershield.description>
+  
+  <!-- EN: bliss -->
+  <VPE_Bliss.label>极乐</VPE_Bliss.label>
+  <!-- EN: Waves of serenity emanate deep from within, bringing peace of mind and lowering consciousness. -->
+  <VPE_Bliss.description>宁静的波动从内心深处散发出来，带来内心的平和并降低意识。</VPE_Bliss.description>
+  
+  <!-- EN: blizzard -->
+  <VPE_Blizzard.label>暴风雪</VPE_Blizzard.label>
+  <!-- EN: A huge wind with extreme snow that lowers sight, manipulation and movement speed. -->
+  <VPE_Blizzard.description>伴有极大量降雪的狂风，会降低视野、操作能力和移动速度。</VPE_Blizzard.description>
+  
+  <!-- EN: casting blizzard -->
+  <VPE_BlizzardSource.label>召唤暴风雪</VPE_BlizzardSource.label>
+  <!-- EN: This entity is casting blizzard. -->
+  <VPE_BlizzardSource.description>该实体正在召唤暴风雪。</VPE_BlizzardSource.description>
+  
+  <!-- EN: bodies consumed -->
+  <VPE_BodiesConsumed.label>已消耗尸体</VPE_BodiesConsumed.label>
+  <!-- EN: The amount of bodies that were consumed using the Consume Bodies psycast. Each body consumed increases a maximum neural heat by 1. -->
+  <VPE_BodiesConsumed.description>通过消耗尸体灵能所消耗的尸体数量。每消耗一具尸体，最大神经热增加1点。</VPE_BodiesConsumed.description>
+  
+  <!-- EN: corpse talk -->
+  <VPE_CorpseTalk.label>尸体对话</VPE_CorpseTalk.label>
+  <!-- EN: Psychically-induced link with a spirit of a deceased individual. -->
+  <VPE_CorpseTalk.description>与死者灵魂建立的灵能连接。</VPE_CorpseTalk.description>
+  
+  <!-- EN: darkvision -->
+  <VPE_Darkvision.label>黑暗视觉</VPE_Darkvision.label>
+  <!-- EN: Psychically-induced ability to see through the darkness and shadows. -->
+  <VPE_Darkvision.description>灵能激发的看穿黑暗与阴影的能力。</VPE_Darkvision.description>
+  
+  <!-- EN: darkvision -->
+  <VPE_Darkvision_Display.label>黑暗视觉</VPE_Darkvision_Display.label>
+  <!-- EN: Psychically-induced night vision. -->
+  <VPE_Darkvision_Display.description>灵能激发的夜视能力。</VPE_Darkvision_Display.description>
+  
+  <!-- EN: death shield -->
+  <VPE_DeathShield.label>死亡护盾</VPE_DeathShield.label>
+  <!-- EN: Psychically-induced immortality that lasts for one day. -->
+  <VPE_DeathShield.description>灵能激发的持续一天的不死状态。</VPE_DeathShield.description>
+  
+  <!-- EN: Essence of -->
+  <VPE_Essence.label>精华</VPE_Essence.label>
+  <!-- EN: Psychically-split fragment of someone's personality imbued in this very being. -->
+  <VPE_Essence.description>某人的人格通过灵能分裂出的碎片，已注入此存在体中。</VPE_Essence.description>
+  
+  <!-- EN: frost ray -->
+  <VPE_FrostRay.label>寒霜射线</VPE_FrostRay.label>
+  <!-- EN: A heavily damaging and freezing ray of frost. -->
+  <VPE_FrostRay.description>一种造成严重伤害并带有冻结效果的寒霜射线。</VPE_FrostRay.description>
+  
+  <!-- EN: psychic vitality -->
+  <VPE_GainedVitality.label>灵能活力</VPE_GainedVitality.label>
+  <!-- EN: Psychically-induced vitality stolen from another person. -->
+  <VPE_GainedVitality.description>从他人处窃取的、由灵能激发的活力。</VPE_GainedVitality.description>
+  
+  <!-- EN: ghostwalk -->
+  <VPE_Ghostwalk.label>幽灵步</VPE_Ghostwalk.label>
+  <!-- EN: Psychically-induced matter phasing. -->
+  <VPE_Ghostwalk.description>灵能激发的物质穿行能力。</VPE_Ghostwalk.description>
+  
+  <!-- EN: group link -->
+  <VPE_GroupLink.label>群体链接</VPE_GroupLink.label>
+  <!-- EN: Psychically-induced link between several entities. Any 'word of' psycast will resonate between all linked individuals. -->
+  <VPE_GroupLink.description>多个实体之间建立的灵能链接。任何"箴言"系灵能都将在所有链接个体间产生共鸣。</VPE_GroupLink.description>
+  
+  <!-- EN: hallucination -->
+  <VPE_Hallucination.label>幻觉</VPE_Hallucination.label>
+  <!-- EN: Strong psychic suggestion that reshapes reality in the eyes of the affected individuals, making them perceive their every day life as that of a luxury. -->
+  <VPE_Hallucination.description>强大的灵能暗示，在受影响者眼中重塑现实，让他们将自己的日常生活视为奢华生活。</VPE_Hallucination.description>
+  
+  <!-- EN: haywire -->
+  <VPE_Haywire.label>失控</VPE_Haywire.label>
+  <!-- EN: Psychically hacked programming that disrupts the IFF operations. -->
+  <VPE_Haywire.description>灵能入侵导致的程序错乱，扰乱了敌我识别系统的运作。</VPE_Haywire.description>
+  
+  <!-- EN: hurricane -->
+  <VPE_Hurricane.label>飓风</VPE_Hurricane.label>
+  <!-- EN: A hurricane is causing difficulty moving and seeing. -->
+  <VPE_Hurricane.description>飓风导致移动和视野受阻。</VPE_Hurricane.description>
+  
+  <!-- EN: frozen solid -->
+  <VPE_IceBlock.label>完全冻结</VPE_IceBlock.label>
+  <!-- EN: This entity is completely frozen in a block of ice, and will not be able to move until it melts. -->
+  <VPE_IceBlock.description>该实体被完全冻结在冰块中，在冰块融化前无法移动。</VPE_IceBlock.description>
+  
+  <!-- EN: ice shield -->
+  <VPE_IceShield.label>寒冰护盾</VPE_IceShield.label>
+  <!-- EN: A psychic shield that protects from hypothermia and freezer enemies that interact with it. -->
+  <VPE_IceShield.description>一种灵能护盾，可防护低温症并冻结与之交互的敌人。</VPE_IceShield.description>
+  
+  <!-- EN: powering -->
+  <VPE_InfinitePower.label>无限供能</VPE_InfinitePower.label>
+  <!-- EN: Generating infinite electricity supply to a given structure. -->
+  <VPE_InfinitePower.description>为指定结构提供无限的电力供应。</VPE_InfinitePower.description>
+  
+  <!-- EN: liferot -->
+  <VPE_Liferot.label>生命腐朽</VPE_Liferot.label>
+  <!-- EN: Psychically-induced mass necrosis, causing living and healthy limbs and organs to rot on the victim. -->
+  <VPE_Liferot.description>灵能引发的大面积坏死，导致受害者身上活生生的健康肢体和器官腐朽。</VPE_Liferot.description>
+  
+  <!-- EN: psychic weakness -->
+  <VPE_LostVitality.label>灵能虚弱</VPE_LostVitality.label>
+  <!-- EN: Psychically-induced weakness caused by vitality being stolen by another person. -->
+  <VPE_LostVitality.description>因活力被他人窃取而由灵能引发的虚弱状态。</VPE_LostVitality.description>
+  
+  <!-- EN: obscured -->
+  <VPE_Obscured.label>隐匿</VPE_Obscured.label>
+  <!-- EN: Psychically-induced invisibility. -->
+  <VPE_Obscured.description>灵能激发的隐形能力。</VPE_Obscured.description>
+  
+  <!-- EN: psychic productivity -->
+  <VPE_Productivity.label>灵能增效</VPE_Productivity.label>
+  <!-- EN: Psychically-induced improvement to work speed. -->
+  <VPE_Productivity.description>灵能激发的工作速度提升。</VPE_Productivity.description>
+  
+  <!-- EN: psychic protection -->
+  <VPE_Protection.label>灵能防护</VPE_Protection.label>
+  <!-- EN: Psychically-induced physical protection from incoming damage. -->
+  <VPE_Protection.description>灵能激发的对 incoming 伤害的物理防护。</VPE_Protection.description>
+  
+  <!-- EN: psychic drone -->
+  <VPE_PsychicDrone.label>灵能低语</VPE_PsychicDrone.label>
+  <!-- EN: A strong psychic force affecting every enemy humanlike in the area, making them feel more disturbed, terrified, and paranoid. -->
+  <VPE_PsychicDrone.description>一股强大的灵能力量，影响区域内所有类人敌人，使他们感到更加不安、恐惧和偏执。</VPE_PsychicDrone.description>
+  
+  <!-- EN: psychic pain -->
+  <VPE_PsychicPain.label>灵能痛楚</VPE_PsychicPain.label>
+  <!-- EN: Psychically-induced extreme physical pain. -->
+  <VPE_PsychicPain.description>灵能引发的极端肉体疼痛。</VPE_PsychicPain.description>
+  
+  <!-- EN: psychic soothe -->
+  <VPE_PsychicSoothe.label>灵能安抚</VPE_PsychicSoothe.label>
+  <!-- EN: Psychically-induced, self-satisfying perceptual distortions, giving a temporary mood boost. -->
+  <VPE_PsychicSoothe.description>灵能引发的、自我满足的感知扭曲，提供临时的情绪提升。</VPE_PsychicSoothe.description>
+  
+  <!-- EN: recharge -->
+  <VPE_Recharge.label>充能</VPE_Recharge.label>
+  <!-- EN: Electricity is being channeled to a nearby battery. -->
+  <VPE_Recharge.description>电力正被引导至附近的电池。</VPE_Recharge.description>
+  
+  <!-- EN: rot -->
+  <VPE_Rot.label>腐朽</VPE_Rot.label>
+  <!-- EN: A rot. -->
+  <VPE_Rot.description>一种腐朽效果。</VPE_Rot.description>
+  <!-- EN: Rotted away -->
+  <VPE_Rot.injuryProps.destroyedLabel>已腐朽殆尽</VPE_Rot.injuryProps.destroyedLabel>
+  <!-- EN: Rotted away -->
+  <VPE_Rot.injuryProps.destroyedOutLabel>已腐朽殆尽</VPE_Rot.injuryProps.destroyedOutLabel>
+  <!-- EN: a rot -->
+  <VPE_Rot.labelNoun>一次腐朽</VPE_Rot.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <VPE_Rot.labelNounPretty>{1}的{0}</VPE_Rot.labelNounPretty>
+  
+  <!-- EN: sacrificed -->
+  <VPE_Sacrificed.label>献祭</VPE_Sacrificed.label>
+  <!-- EN: Psychically-induced limb removal caused by a powerful psycast. This body part will not regrow under any circumstances, even after using powerful healing artifacts. -->
+  <VPE_Sacrificed.description>由强大灵能造成的灵能性肢体移除。此身体部位在任何情况下都无法再生，即使使用强大的治疗神器也是如此。</VPE_Sacrificed.description>
+  
+  <!-- EN: shadowfocus -->
+  <VPE_Shadowfocus.label>暗影专注</VPE_Shadowfocus.label>
+  <!-- EN: Psychically-induced increase to psychic sensitivity based on the lack of light around the psycaster. -->
+  <VPE_Shadowfocus.description>基于灵能施法者周围光照不足而由灵能激发的灵能敏感度提升。</VPE_Shadowfocus.description>
+  
+  <!-- EN: smartbuzz -->
+  <VPE_Smartbuzz.label>聪慧振奋</VPE_Smartbuzz.label>
+  <!-- EN: Psychically-induced feelings of clarity and curiosity. This improves research speed as well as skill gain speed. -->
+  <VPE_Smartbuzz.description>灵能激发的清晰感和好奇心。这能提高研究速度以及技能获取速度。</VPE_Smartbuzz.description>
+  
+  <!-- EN: vortex -->
+  <VPE_Vortex.label>电磁漩涡</VPE_Vortex.label>
+  <!-- EN: An electirical vortex is causing difficulty moving. -->
+  <VPE_Vortex.description>一个电磁漩涡导致移动困难。</VPE_Vortex.description>
+</LanguageData>

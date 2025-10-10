@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: eltex meteorite -->
+  <VPE_EltexMeteorite.label>灵质陨石</VPE_EltexMeteorite.label>
+  <!-- EN: Eltex Meteorite -->
+  <VPE_EltexMeteorite.letterLabel>灵质陨石</VPE_EltexMeteorite.letterLabel>
+  <!-- EN: A large meteorite has struck ground in the area. It has left behind a lump of eltex. Eltex can be used to create psyfocus-enhancing gear, or sold to the Empire to gain honor. -->
+  <VPE_EltexMeteorite.letterText>一块巨大的陨石坠落在该地区。它留下了一块灵质。灵质可用于制造提升灵能聚焦的装备，或出售给帝国以获取荣誉。</VPE_EltexMeteorite.letterText>
+</LanguageData>

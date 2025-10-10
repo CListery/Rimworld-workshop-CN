@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: neural heat blast -->
+  <VPE_NeuralHeatBlast.label>神经热爆</VPE_NeuralHeatBlast.label>
+  <!-- EN: {0} has been killed. -->
+  <VPE_NeuralHeatBlast.deathMessage>{0}已被杀死。</VPE_NeuralHeatBlast.deathMessage>
+  
+  <!-- EN: rot -->
+  <VPE_Rot.label>腐朽</VPE_Rot.label>
+  <!-- EN: {0} has been rotted to death. -->
+  <VPE_Rot.deathMessage>{0}已腐朽而死。</VPE_Rot.deathMessage>
+</LanguageData>

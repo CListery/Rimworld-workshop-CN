@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: animal allies -->
+  <VPE_AnimalAllies.label>动物盟友</VPE_AnimalAllies.label>
+  <!-- EN: Infuses a large area with harmonic life force that influences animal behavior, causing them to attack those hostile to the caster for a duration scaling with their psychic sensitivity. -->
+  <VPE_AnimalAllies.description>向大范围区域灌注谐波生命力，影响动物行为使其攻击施法者的敌对目标，持续时间随其灵能敏感度提升。</VPE_AnimalAllies.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_AnimalAllies.jobReportString>使用能力：{0}</VPE_AnimalAllies.jobReportString>
+  <!-- EN: animal allies -->
+  <VPE_AnimalAllies.verbProperties.label>动物盟友</VPE_AnimalAllies.verbProperties.label>
+  
+  <!-- EN: bramble maze -->
+  <VPE_BrambleMaze.label>荆棘迷宫</VPE_BrambleMaze.label>
+  <!-- EN: Infuses a fertile area with chaotic life energy, causing it to sprout shoots of brambles that wither after 12 hours. -->
+  <VPE_BrambleMaze.description>向肥沃区域灌注混沌生命能量，使其萌发荆棘丛，12小时后枯萎。</VPE_BrambleMaze.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_BrambleMaze.jobReportString>使用能力：{0}</VPE_BrambleMaze.jobReportString>
+  <!-- EN: bramble maze -->
+  <VPE_BrambleMaze.verbProperties.label>荆棘迷宫</VPE_BrambleMaze.verbProperties.label>
+  
+  <!-- EN: crop burst -->
+  <VPE_CropBurst.label>作物迸发</VPE_CropBurst.label>
+  <!-- EN: Infuses a fertile area with life energy, causing it to sprout plantable crops that finish growth in relation to the caster’s psychic sensitivity. -->
+  <VPE_CropBurst.description>向肥沃区域灌注生命能量，使其萌发可种植作物，成熟速度与施法者灵能敏感度相关。</VPE_CropBurst.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_CropBurst.jobReportString>使用能力：{0}</VPE_CropBurst.jobReportString>
+  <!-- EN: crop burst -->
+  <VPE_CropBurst.verbProperties.label>作物迸发</VPE_CropBurst.verbProperties.label>
+  
+  <!-- EN: essence transfer -->
+  <VPE_EssenceTransfer.label>精华转移</VPE_EssenceTransfer.label>
+  <!-- EN: Infuses the life force of another nearby person into a colony animal, linking them and putting the caster in a coma. Should the linked person die, the linked animal will go to their side and transfer their own harmonized life essence to them, dying upon completion. Should the linked animal die first, the effect is lost, and there can only be one link at a time. -->
+  <VPE_EssenceTransfer.description>将附近他人的生命力注入殖民地动物体内建立链接，并使施法者陷入昏迷。若被链接者死亡，链接动物将前往其身边转移自身谐波生命精华，完成后死亡。若链接动物先死亡则效果消失，且同时只能存在一个链接。</VPE_EssenceTransfer.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_EssenceTransfer.jobReportString>使用能力：{0}</VPE_EssenceTransfer.jobReportString>
+  <!-- EN: essence transfer -->
+  <VPE_EssenceTransfer.verbProperties.label>精华转移</VPE_EssenceTransfer.verbProperties.label>
+  
+  <!-- EN: manhunter pulse -->
+  <VPE_ManhunterPulse.label>狂暴脉冲</VPE_ManhunterPulse.label>
+  <!-- EN: Drive animals in a large area into a manhunting rage using a psychic pulse, lasting a minute. Considered a declaration of war if it affects the animals in a caravan. -->
+  <VPE_ManhunterPulse.description>使用灵能脉冲驱使大范围动物陷入狂暴猎杀状态，持续一分钟。若影响商队动物则视为宣战行为。</VPE_ManhunterPulse.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_ManhunterPulse.jobReportString>使用能力：{0}</VPE_ManhunterPulse.jobReportString>
+  <!-- EN: manhunter pulse -->
+  <VPE_ManhunterPulse.verbProperties.label>狂暴脉冲</VPE_ManhunterPulse.verbProperties.label>
+  
+  <!-- EN: shield animals -->
+  <VPE_ShieldAnimals.label>动物护盾</VPE_ShieldAnimals.label>
+  <!-- EN: Generates spherical skipgates on all colony animals in range that sends all incoming and outgoing ground-level projectiles to some distant place. People and items are not affected and the duration scales with the caster’s psychic sensitivity. -->
+  <VPE_ShieldAnimals.description>为范围内所有殖民地动物生成球形跃迁门，将所有 incoming 与 outgoing 地面抛射物传送至远方。人员与物品不受影响，持续时间随施法者灵能敏感度提升。</VPE_ShieldAnimals.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_ShieldAnimals.jobReportString>使用能力：{0}</VPE_ShieldAnimals.jobReportString>
+  <!-- EN: shield animals -->
+  <VPE_ShieldAnimals.verbProperties.label>动物护盾</VPE_ShieldAnimals.verbProperties.label>
+  
+  <!-- EN: shrineshield -->
+  <VPE_Shrineshield.label>圣堂护盾</VPE_Shrineshield.label>
+  <!-- EN: Generate a spherical skipgate on a nature shrine that sends any incoming and outgoing projectiles, including mortar shells, to some distant place. People and items are not affected and the size of the sphere depends on the size of the shrine, while duration scales with the caster’s psychic sensitivity. -->
+  <VPE_Shrineshield.description>在自然圣坛上生成球形跃迁门，将所有 incoming 与 outgoing 抛射物（包括迫击炮弹）传送至远方。人员与物品不受影响，护盾范围取决于圣坛尺寸，持续时间随施法者灵能敏感度提升。</VPE_Shrineshield.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Shrineshield.jobReportString>使用能力：{0}</VPE_Shrineshield.jobReportString>
+  <!-- EN: shrineshield -->
+  <VPE_Shrineshield.verbProperties.label>圣堂护盾</VPE_Shrineshield.verbProperties.label>
+  
+  <!-- EN: summon pack -->
+  <VPE_SummonPack.label>召唤兽群</VPE_SummonPack.label>
+  <!-- EN: Sends out a pulse of lifeforce into the region, inducing territorial manhunting aggression into numerous animals that will appear to defend the colony. Once all invaders are defeated, the animals will return to their homes. The relative strength of the creatures summoned is influenced by the caster’s psychic sensitivity. -->
+  <VPE_SummonPack.description>向区域释放生命能量脉冲，诱发大量动物出现领地狂暴以保卫殖民地。所有入侵者被击败后，动物将返回原栖息地。召唤生物的强度受施法者灵能敏感度影响。</VPE_SummonPack.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_SummonPack.jobReportString>使用能力：{0}</VPE_SummonPack.jobReportString>
+  <!-- EN: summon pack -->
+  <VPE_SummonPack.verbProperties.label>召唤兽群</VPE_SummonPack.verbProperties.label>
+  
+  <!-- EN: tree sprout -->
+  <VPE_TreeSprout.label>林木萌生</VPE_TreeSprout.label>
+  <!-- EN: Infuses a fertile area with potent life energy, causing it to sprout fully grown native trees. The effective radius scales with psychic sensitivity, up to a maximum of 8 tiles. -->
+  <VPE_TreeSprout.description>向肥沃区域灌注强效生命能量，使其萌发完全成熟的本地树木。有效半径随灵能敏感度提升，最大可达8格。</VPE_TreeSprout.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_TreeSprout.jobReportString>使用能力：{0}</VPE_TreeSprout.jobReportString>
+  <!-- EN: tree sprout -->
+  <VPE_TreeSprout.verbProperties.label>林木萌生</VPE_TreeSprout.verbProperties.label>
+  
+  <!-- EN: word of animals -->
+  <VPE_WordofAnimals.label>动物箴言</VPE_WordofAnimals.label>
+  <!-- EN: Soothe an animal using psychic suggestion, either calming a manhunting animal or taming them. Depending on the psychic sensitivity of the caster and the body size of an animal, the psycast may backfire and turn the animal manhunter. -->
+  <VPE_WordofAnimals.description>通过灵能暗示安抚动物，可平息狂暴动物或将其驯服。根据施法者灵能敏感度与动物体型，灵能可能反噬并使动物陷入狂暴。</VPE_WordofAnimals.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_WordofAnimals.jobReportString>使用能力：{0}</VPE_WordofAnimals.jobReportString>
+  <!-- EN: word of animals -->
+  <VPE_WordofAnimals.verbProperties.label>动物箴言</VPE_WordofAnimals.verbProperties.label>
+</LanguageData>

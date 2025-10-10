@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: breathe flame -->
+  <VPE_BreatheFlame.label>火焰吐息</VPE_BreatheFlame.label>
+  <!-- EN: Spews forth flammable liquid which immediately ignites, along with everything the flames touch. -->
+  <VPE_BreatheFlame.description>喷出立即点燃的可燃液体，火焰所及之物皆会起火。</VPE_BreatheFlame.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_BreatheFlame.jobReportString>使用能力：{0}</VPE_BreatheFlame.jobReportString>
+  <!-- EN: breathe flame -->
+  <VPE_BreatheFlame.verbProperties.label>火焰吐息</VPE_BreatheFlame.verbProperties.label>
+  
+  <!-- EN: explosion -->
+  <VPE_Explosion.label>爆破术</VPE_Explosion.label>
+  <!-- EN: Ignites a small amount of deepchem underneath the target area, which vents to the surface in an explosion. Burns the area and spills forth excess liquid. -->
+  <VPE_Explosion.description>引燃目标区域下方的少量深岩化学物质，使其以爆炸形式喷发至地表。焚烧该区域并溢出过量液体。</VPE_Explosion.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Explosion.jobReportString>使用能力：{0}</VPE_Explosion.jobReportString>
+  <!-- EN: explosion -->
+  <VPE_Explosion.verbProperties.label>爆破术</VPE_Explosion.verbProperties.label>
+  
+  <!-- EN: eye blast -->
+  <VPE_EyeBlast.label>眼棱冲击</VPE_EyeBlast.label>
+  <!-- EN: Emulating a star, the caster compresses highly energized gas which escapes in the desired direction, with damage scaling with psychic sensitivity. Ignites a small but distant area. -->
+  <VPE_EyeBlast.description>模拟恒星机制，施法者压缩高能气体使其向指定方向喷射，伤害随灵能敏感度提升。可点燃远处小范围区域。</VPE_EyeBlast.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_EyeBlast.jobReportString>使用能力：{0}</VPE_EyeBlast.jobReportString>
+  <!-- EN: eye blast -->
+  <VPE_EyeBlast.verbProperties.label>眼棱冲击</VPE_EyeBlast.verbProperties.label>
+  
+  <!-- EN: fire beam -->
+  <VPE_FireBeam.label>火焰光束</VPE_FireBeam.label>
+  <!-- EN: Attempts to recreate the power of a star inside a concentrated column of almost liquidized oxygen. The resulting emission of plasma is so powerful that only the most advanced weapons systems can hope to compare. The long, intense concentration ends with the caster falling into a coma. -->
+  <VPE_FireBeam.description>在近乎液化的氧柱中重铸恒星之力。产生的等离子喷射威力极其强大，唯有最先进的武器系统可堪比拟。长时间的强烈专注最终将使施法者陷入昏迷。</VPE_FireBeam.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_FireBeam.jobReportString>使用能力：{0}</VPE_FireBeam.jobReportString>
+  <!-- EN: fire beam -->
+  <VPE_FireBeam.verbProperties.label>火焰光束</VPE_FireBeam.verbProperties.label>
+  
+  <!-- EN: fire shield -->
+  <VPE_FireShield.label>火焰护盾</VPE_FireShield.label>
+  <!-- EN: Creates an aura of blazing flames around the target for a time, preventing them from immolation and igniting any who try to attack them in melee. Duration scales with the caster’s psychic sensitivity. -->
+  <VPE_FireShield.description>在目标周围创造持续一段时间的炽焰光环，使其免于焚身并点燃任何试图近战攻击者。持续时间随施法者灵能敏感度提升。</VPE_FireShield.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_FireShield.jobReportString>使用能力：{0}</VPE_FireShield.jobReportString>
+  <!-- EN: fire shield -->
+  <VPE_FireShield.verbProperties.label>火焰护盾</VPE_FireShield.verbProperties.label>
+  
+  <!-- EN: flameball -->
+  <VPE_Flameball.label>火球术</VPE_Flameball.label>
+  <!-- EN: Throw an orb of condensed flames, similar to a grenade, which explodes upon impact. The range scales with the caster’s psychic sensitivity. -->
+  <VPE_Flameball.description>投掷类似手榴弹的浓缩火球，撞击时爆炸。射程随施法者灵能敏感度提升。</VPE_Flameball.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_Flameball.jobReportString>使用能力：{0}</VPE_Flameball.jobReportString>
+  <!-- EN: flameball -->
+  <VPE_Flameball.verbProperties.label>火球术</VPE_Flameball.verbProperties.label>
+  
+  <!-- EN: fire tornado -->
+  <VPE_FlameTornado.label>火焰龙卷</VPE_FlameTornado.label>
+  <!-- EN: Attempts to recreate the power of a star inside a vortex of concentrated oxygen. The mess of reactions occurring creates flammable byproducts in its wake while also leaving its trajectory completely unpredictable. -->
+  <VPE_FlameTornado.description>在浓缩氧漩涡中重铸恒星之力。混乱的反应过程会产生易燃副产物，同时使其轨迹完全无法预测。</VPE_FlameTornado.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_FlameTornado.jobReportString>使用能力：{0}</VPE_FlameTornado.jobReportString>
+  <!-- EN: fire tornado -->
+  <VPE_FlameTornado.verbProperties.label>火焰龙卷</VPE_FlameTornado.verbProperties.label>
+  
+  <!-- EN: meteor shower -->
+  <VPE_MeteorShower.label>流星火雨</VPE_MeteorShower.label>
+  <!-- EN: Skips and immolates orbiting meteoroids to strike a designated area. The number of impacts scales with psychic sensitivity. -->
+  <VPE_MeteorShower.description>跃迁并点燃轨道陨石轰击指定区域。撞击数量随灵能敏感度提升。</VPE_MeteorShower.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_MeteorShower.jobReportString>使用能力：{0}</VPE_MeteorShower.jobReportString>
+  <!-- EN: meteor shower -->
+  <VPE_MeteorShower.verbProperties.label>流星火雨</VPE_MeteorShower.verbProperties.label>
+  
+  <!-- EN: extinguish flames -->
+  <VPE_QuenchFlames.label>灭火术</VPE_QuenchFlames.label>
+  <!-- EN: Converts a local deposit of deepchem into fire-retardant foam which sprays forth from the user in a large area. -->
+  <VPE_QuenchFlames.description>将本地深岩化学物质转化为阻燃泡沫，从使用者处向大范围喷洒。</VPE_QuenchFlames.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_QuenchFlames.jobReportString>使用能力：{0}</VPE_QuenchFlames.jobReportString>
+  <!-- EN: extinguish flames -->
+  <VPE_QuenchFlames.verbProperties.label>灭火术</VPE_QuenchFlames.verbProperties.label>
+  
+  <!-- EN: self explosion -->
+  <VPE_SelfExplosion.label>自爆术</VPE_SelfExplosion.label>
+  <!-- EN: Expels pressurized, flammable gas from the caster which immediately ignites. High chance of igniting those in the blast site, but does little damage without harming the caster. -->
+  <VPE_SelfExplosion.description>从施法者体内排出立即点燃的加压可燃气体。高概率点燃爆炸点周围目标，但几乎不造成伤害且不会伤及施法者自身。</VPE_SelfExplosion.description>
+  <!-- EN: Using ability: {0} -->
+  <VPE_SelfExplosion.jobReportString>使用能力：{0}</VPE_SelfExplosion.jobReportString>
+  <!-- EN: self explosion -->
+  <VPE_SelfExplosion.verbProperties.label>自爆术</VPE_SelfExplosion.verbProperties.label>
+</LanguageData>
